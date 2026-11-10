@@ -498,7 +498,7 @@
   "327663_primary_occ_01": {
     "crop_id": "327663_primary_occ_01",
     "artifact_key": "327663",
-    "motif_class": "five_pointed_star",
+    "motif_class": "six_pointed_star",
     "filename": "327663_primary_occ_01.jpg",
     "crop_box": null,
     "has_parent_metadata": true
@@ -506,7 +506,7 @@
   "327663_primary_occ_02": {
     "crop_id": "327663_primary_occ_02",
     "artifact_key": "327663",
-    "motif_class": "five_pointed_star",
+    "motif_class": "six_pointed_star",
     "filename": "327663_primary_occ_02.jpg",
     "crop_box": null,
     "has_parent_metadata": true
@@ -2002,7 +2002,7 @@
   "252560_primary_occ_01": {
     "crop_id": "252560_primary_occ_01",
     "artifact_key": "252560",
-    "motif_class": "six_pointed_star",
+    "motif_class": "eight_pointed_star",
     "filename": "252560_primary_occ_01.jpg",
     "crop_box": [
       444,
@@ -2038,7 +2038,7 @@
   "682963_primary_occ_01": {
     "crop_id": "682963_primary_occ_01",
     "artifact_key": "682963",
-    "motif_class": "six_pointed_star",
+    "motif_class": "eight_pointed_star",
     "filename": "682963_primary_occ_01.jpg",
     "crop_box": [
       397,

@@ -18,11 +18,11 @@ performance against which later dataset and representation changes will be compa
 ### Class Support
 
 | Class | Queries |
-|---|---:|
-| eight_pointed_star | 60 |
-| five_pointed_star | 18 |
-| rosette | 23 |
-| six_pointed_star | 6 |
+|---|--------:|
+| eight_pointed_star |      60 |
+| five_pointed_star |      15 |
+| rosette |      23 |
+| six_pointed_star |       9 |
 
 > The dataset is substantially imbalanced, particularly for
 > `six_pointed_star`. These results should therefore be interpreted as a
@@ -31,23 +31,23 @@ performance against which later dataset and representation changes will be compa
 ## Retrieval Results
 
 ### Overall Multi-Class (107 queries)
-|         **Method**         | Alpha |      Hit@1      |      Hit@5      |       MRR       |
-|----------------------------|-------|-----------------|-----------------|-----------------|
-| Latent Embeddings (DINOv2) | 0.00  | **0.760 ± 0.059** | **0.881 ± 0.054** | **0.813 ± 0.044** |
-| Hybrid Ensemble            | 0.25  | 0.708 ± 0.091 | 0.871 ± 0.054 | 0.784 ± 0.048 |
-| Hybrid Ensemble            | 0.50  | 0.550 ± 0.146 | 0.872 ± 0.044 | 0.708 ± 0.081 |
-| Hybrid Ensemble            | 0.75  | 0.450 ± 0.146 | 0.870 ± 0.028 | 0.637 ± 0.081 |
-| OpenCV Geometric Features  | 1.00  | 0.346 ± 0.078 | 0.805 ± 0.069 | 0.549 ± 0.059 |
+|         **Method**         | Alpha |      Hit@1      | Hit@5             | MRR               |
+|----------------------------|-------|-----------------|-------------------|-------------------|
+| Latent Embeddings (DINOv2) | 0.00  | **0.760 ± 0.059** | **0.899 ± 0.057** | **0.820 ± 0.043** |
+| Hybrid Ensemble            | 0.25  |  0.708 ± 0.091  |  0.899 ± 0.066  |  0.790 ± 0.051  |
+| Hybrid Ensemble            | 0.50  |  0.550 ± 0.146  |  0.890 ± 0.041  |  0.715 ± 0.083  |
+| Hybrid Ensemble            | 0.75  |  0.450 ± 0.146  |  0.879 ± 0.020  |  0.643 ± 0.079  |
+| OpenCV Geometric Features  | 1.00  |  0.346 ± 0.078  |  0.797 ± 0.077  |  0.547 ± 0.061  |
 
 
 ### Target: Eight-Pointed Star (60 queries)
 | **Method**                 | Alpha |      Hit@1      | Hit@5         |       MRR       |
 |----------------------------|-------|-----------------|---------------|-----------------|
-| Latent Embeddings (DINOv2) | 0.00  | 0.857 ± 0.074 | 0.985 ± 0.031 | 0.911 ± 0.050 |
-| Hybrid Ensemble            | 0.25  | **0.877 ± 0.121** | 0.985 ± 0.031 | **0.925 ± 0.073** |
-| Hybrid Ensemble            | 0.50  | 0.725 ± 0.138 | 0.986 ± 0.029 | 0.853 ± 0.079 |
-| Hybrid Ensemble            | 0.75  | 0.552 ± 0.204 | 0.986 ± 0.029 | 0.757 ± 0.113 |
-| OpenCV Geometric Features  | 1.00  | 0.475 ± 0.134 | 0.952 ± 0.066 | 0.673 ± 0.080 |
+| Latent Embeddings (DINOv2) | 0.00  |  0.857 ± 0.074  |  0.985 ± 0.031  |  0.911 ± 0.050  |
+| Hybrid Ensemble            | 0.25  | **0.877 ± 0.121** | 0.985 ± 0.031  | **0.925 ± 0.073** |
+| Hybrid Ensemble            | 0.50  |  0.725 ± 0.138  |  0.986 ± 0.029  |  0.853 ± 0.079  |
+| Hybrid Ensemble            | 0.75  |  0.552 ± 0.204  |  0.986 ± 0.029  |  0.757 ± 0.113  |
+| OpenCV Geometric Features  | 1.00  |  0.475 ± 0.134  |  0.952 ± 0.066  |  0.673 ± 0.080  |
 
 ## Multi-Class Discrimination
 
@@ -56,12 +56,12 @@ performance against which later dataset and representation changes will be compa
                     precision    recall  f1-score   support
 
 eight_pointed_star       0.80      0.85      0.82        60
- five_pointed_star       0.64      0.50      0.56        18
+ five_pointed_star       0.75      0.60      0.67        15
            rosette       0.91      0.87      0.89        23
-  six_pointed_star       0.25      0.17      0.20         6
+  six_pointed_star       0.17      0.11      0.13         9
 
          micro avg       0.78      0.76      0.77       107
-         macro avg       0.65      0.60      0.62       107
+         macro avg       0.66      0.61      0.63       107
       weighted avg       0.76      0.76      0.76       107
 ```
 ### Hybrid α = 0.25
@@ -69,13 +69,13 @@ eight_pointed_star       0.80      0.85      0.82        60
                     precision    recall  f1-score   support
 
 eight_pointed_star       0.73      0.87      0.79        60
- five_pointed_star       0.50      0.39      0.44        18
+ five_pointed_star       0.54      0.47      0.50        15
            rosette       0.85      0.74      0.79        23
-  six_pointed_star       0.00      0.00      0.00         6
+  six_pointed_star       0.00      0.00      0.00         9
 
          micro avg       0.72      0.71      0.71       107
-         macro avg       0.52      0.50      0.51       107
-      weighted avg       0.68      0.71      0.69       107
+         macro avg       0.53      0.52      0.52       107
+      weighted avg       0.67      0.71      0.69       107
 ```
 ## Confusion Matrices
 
@@ -91,7 +91,7 @@ eight_pointed_star       0.73      0.87      0.79        60
 
 Per-query disagreements between DINOv2 and the hybrid model are recorded in:
 
-`v0.2_baseline_error_analysis.json`
+[error_analysis.json](error_analysis.json)
 
 Each error is categorized as:
 
@@ -105,7 +105,7 @@ adds or removes useful discrimination.
 ## Baseline Findings
 
 1. **DINOv2 is currently the strongest general multi-class discriminator.**
-   It achieves Hit@1 = **0.760** and MRR = **0.813**.
+   It achieves Hit@1 = **0.760** and MRR = **0.820**.
 
 2. **Explicit geometry remains useful for the primary eight-pointed-star task.**
    Hybrid α = 0.25 improves target Hit@1 from **0.857 → 0.877** and
@@ -116,7 +116,7 @@ adds or removes useful discrimination.
    Hit@1 from **0.760 → 0.708**.
 
 4. **Six-pointed-star discrimination is currently unreliable.**
-   DINOv2 F1 = **0.20**, but only six queries are available, making dataset
+   DINOv2 F1 = **0.13**, but only nine queries are available, making dataset
    scarcity a major confounding factor.
 
 5. **Rosettes are already comparatively well separated**, while
@@ -135,3 +135,6 @@ representation, with priority given to:
 The same evaluation protocol will then be rerun to distinguish improvements
 caused by better dataset coverage from improvements caused by new geometric
 representations.
+
+**Annotation correction:** Three mislabeled crops in the original v0.1 dataset were corrected before rerunning this baseline.
+All reported metrics reflect the corrected annotations.

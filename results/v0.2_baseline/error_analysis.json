@@ -4,8 +4,8 @@
     "true_class": "eight_pointed_star",
     "fold": 1,
     "outcome": "both_wrong",
-    "dino_top1": "five_pointed_star/327663_primary_occ_02.jpg",
-    "dino_class": "five_pointed_star",
+    "dino_top1": "six_pointed_star/327663_primary_occ_02.jpg",
+    "dino_class": "six_pointed_star",
     "hybrid_top1": "six_pointed_star/321818_primary_occ_01.jpg",
     "hybrid_class": "six_pointed_star"
   },
@@ -14,19 +14,9 @@
     "true_class": "eight_pointed_star",
     "fold": 1,
     "outcome": "geometry_helped",
-    "dino_top1": "five_pointed_star/327663_primary_occ_02.jpg",
-    "dino_class": "five_pointed_star",
+    "dino_top1": "six_pointed_star/327663_primary_occ_02.jpg",
+    "dino_class": "six_pointed_star",
     "hybrid_top1": "eight_pointed_star/327664_primary_occ_01.jpg",
-    "hybrid_class": "eight_pointed_star"
-  },
-  {
-    "query": "five_pointed_star/393988_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 1,
-    "outcome": "both_wrong",
-    "dino_top1": "eight_pointed_star/450438_primary_occ_01.jpg",
-    "dino_class": "eight_pointed_star",
-    "hybrid_top1": "eight_pointed_star/450438_primary_occ_01.jpg",
     "hybrid_class": "eight_pointed_star"
   },
   {
@@ -80,6 +70,16 @@
     "hybrid_class": "five_pointed_star"
   },
   {
+    "query": "six_pointed_star/393988_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 1,
+    "outcome": "both_wrong",
+    "dino_top1": "eight_pointed_star/450438_primary_occ_01.jpg",
+    "dino_class": "eight_pointed_star",
+    "hybrid_top1": "eight_pointed_star/450438_primary_occ_01.jpg",
+    "hybrid_class": "eight_pointed_star"
+  },
+  {
     "query": "eight_pointed_star/13623_primary_occ_01.jpg",
     "true_class": "eight_pointed_star",
     "fold": 2,
@@ -110,26 +110,6 @@
     "hybrid_class": "eight_pointed_star"
   },
   {
-    "query": "five_pointed_star/327663_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "outcome": "both_wrong",
-    "dino_top1": "eight_pointed_star/327664_primary_occ_01.jpg",
-    "dino_class": "eight_pointed_star",
-    "hybrid_top1": "eight_pointed_star/327680_primary_occ_01.jpg",
-    "hybrid_class": "eight_pointed_star"
-  },
-  {
-    "query": "five_pointed_star/327663_primary_occ_02.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "outcome": "both_wrong",
-    "dino_top1": "eight_pointed_star/327227_primary_occ_01.jpg",
-    "dino_class": "eight_pointed_star",
-    "hybrid_top1": "eight_pointed_star/327682_primary_occ_01.jpg",
-    "hybrid_class": "eight_pointed_star"
-  },
-  {
     "query": "five_pointed_star/549700_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 2,
@@ -157,6 +137,26 @@
     "dino_top1": "eight_pointed_star/13897_primary_occ_01.jpg",
     "dino_class": "eight_pointed_star",
     "hybrid_top1": "eight_pointed_star/854569_primary_occ_01.jpg",
+    "hybrid_class": "eight_pointed_star"
+  },
+  {
+    "query": "six_pointed_star/327663_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 2,
+    "outcome": "both_wrong",
+    "dino_top1": "eight_pointed_star/327664_primary_occ_01.jpg",
+    "dino_class": "eight_pointed_star",
+    "hybrid_top1": "eight_pointed_star/327680_primary_occ_01.jpg",
+    "hybrid_class": "eight_pointed_star"
+  },
+  {
+    "query": "six_pointed_star/327663_primary_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 2,
+    "outcome": "both_wrong",
+    "dino_top1": "eight_pointed_star/327227_primary_occ_01.jpg",
+    "dino_class": "eight_pointed_star",
+    "hybrid_top1": "eight_pointed_star/327682_primary_occ_01.jpg",
     "hybrid_class": "eight_pointed_star"
   },
   {
@@ -226,8 +226,8 @@
     "outcome": "geometry_hurt",
     "dino_top1": "eight_pointed_star/323997_primary_occ_02.jpg",
     "dino_class": "eight_pointed_star",
-    "hybrid_top1": "five_pointed_star/327663_primary_occ_01.jpg",
-    "hybrid_class": "five_pointed_star"
+    "hybrid_top1": "six_pointed_star/327663_primary_occ_01.jpg",
+    "hybrid_class": "six_pointed_star"
   },
   {
     "query": "eight_pointed_star/659646_primary_occ_01.jpg",
