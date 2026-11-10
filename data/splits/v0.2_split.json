@@ -331,11 +331,11 @@
   "artifact_class_distribution": {
     "dev": {
       "eight_petal_rosette": 28,
-      "eight_pointed_star": 48,
-      "five_pointed_star": 35,
+      "eight_pointed_star": 50,
+      "five_pointed_star": 34,
       "negative_control": 37,
       "rosette_other": 28,
-      "six_pointed_star": 38,
+      "six_pointed_star": 37,
       "sunburst": 37
     },
     "test": {
@@ -351,8 +351,8 @@
   "crop_class_distribution": {
     "dev": {
       "eight_petal_rosette": 34,
-      "eight_pointed_star": 52,
-      "five_pointed_star": 42,
+      "eight_pointed_star": 54,
+      "five_pointed_star": 40,
       "negative_control": 50,
       "rosette_other": 31,
       "six_pointed_star": 41,
