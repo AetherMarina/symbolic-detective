@@ -18,11 +18,9 @@ PHASE_A_EXPERIMENTS = [
 
 PHASE_B_EXPERIMENTS = [
     "b01_harmonics_peaks",
-    "b02_peaks_pointedness",
-    "b03_pointedness_radius",
-    "b04_harmonics_peaks_pointedness",
-    "b05_all_features",
-    "b06_harmonics_pointedness"
+    "b02_peaks_radius",
+    "b03_harmonics_radius",
+    "b04_harmonics_peaks_radius"
 ]
 
 ALL_EXPERIMENTS = ["baseline"] + PHASE_A_EXPERIMENTS + PHASE_B_EXPERIMENTS

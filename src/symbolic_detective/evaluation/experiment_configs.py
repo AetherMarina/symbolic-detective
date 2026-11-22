@@ -10,11 +10,9 @@ PHASE_A_EXPERIMENTS = {
 # Phase B — Feature combinations
 PHASE_B_EXPERIMENTS = {
     "b01_harmonics_peaks": {"harmonics": True, "peaks": True},
-    "b02_peaks_pointedness": {"peaks": True, "pointedness": True},
-    "b03_pointedness_radius": {"pointedness": True, "radius": True},
-    "b04_harmonics_peaks_pointedness": {"harmonics": True, "peaks": True, "pointedness": True},
-    "b05_all_features": {"harmonics": True, "peaks": True, "pointedness": True, "radius": True, "central_structure": True},
-    "b06_harmonics_pointedness": {"harmonics": True, "pointedness": True}
+    "b02_peaks_radius": {"peaks": True, "radius": True},
+    "b03_harmonics_radius": {"harmonics": True, "radius": True},
+    "b04_harmonics_peaks_radius": {"harmonics": True, "peaks": True, "radius": True}
 }
 
 EXPERIMENTS = {**PHASE_A_EXPERIMENTS, **PHASE_B_EXPERIMENTS}
