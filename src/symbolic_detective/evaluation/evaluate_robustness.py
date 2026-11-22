@@ -120,12 +120,12 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
             if shape_cls is not None and shape_ret is not None and dino_f is not None:
                 all_clean_items.append({
                     "path": img, "class": cls_dir.name, "aid": aid,
-                    "shape_cls": shape_cls["feature_vector"], 
-                    "shape_ret": shape_ret["feature_vector"], 
+                    "shape_cls": shape_cls["feature_vector"],
+                    "shape_ret": shape_ret["feature_vector"],
                     "dino_vec": dino_f
                 })
 
-    print("\\nStratifying development cross-validation folds...")
+    print("\nStratifying development cross-validation folds...")
     artifact_to_class = {}
     for item in all_clean_items:
         if item["class"] != "negative_control":
@@ -141,12 +141,13 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
 
     print(f"Dataset extracted: {len(all_clean_items)} total crops.")
     print(f"Skipped test partition crops: {skipped_test_crops}")
-    print(f"Partitioned {len(queryable_aids)} valid dev artifacts into {k_folds} folds.\\n")
+    print(f"Partitioned {len(queryable_aids)} valid dev artifacts into {k_folds} folds.\n")
 
     corruptions = ["clean", "rotation_90", "blur_5x5", "blur_11x11", "low_light", "low_contrast", "occlusion_10"]
     methods = ["DINOv2", "Hybrid"]
 
     results = {c: {m: {"h1": [], "h5": [], "mrr": [], "acc": [], "macro_f1": []} for m in methods} for c in corruptions}
+    fallback_counts = {c: {"ret": 0, "cls": 0, "total": 0} for c in corruptions}
 
     for fold_idx, query_aids in enumerate(folds):
         query_aids_set = set(query_aids)
@@ -177,6 +178,7 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
                 }
 
                 for q_meta in queries_metadata:
+                    fallback_counts[corruption]["total"] += 1
                     seed_str = f"{q_meta['path'].name}_{corruption}_{rep_idx}"
                     stable_seed = int(hashlib.md5(seed_str.encode()).hexdigest(), 16) % (2 ** 32)
 
@@ -188,9 +190,16 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
                         if corruption != "clean":
                             image_input.unlink(missing_ok=True)
 
-                    if shape_cls is None or shape_ret is None or dino_f is None:
+                    if dino_f is None:
                         logger.warning(
-                            f"Feature extraction incomplete: image={q_meta['path'].name}, corruption={corruption}")
+                            f"DINOv2 extraction failed: image={q_meta['path'].name}, corruption={corruption}"
+                        )
+                    elif shape_cls is None or shape_ret is None:
+                        logger.info(
+                            f"Geometric extraction failed (DINOv2 fallback active): "
+                            f"image={q_meta['path'].name}, corruption={corruption}, "
+                            f"shape_cls_ok={shape_cls is not None}, shape_ret_ok={shape_ret is not None}"
+                        )
 
                     # --- DINOv2 (Baseline) ---
                     if dino_f is not None:
@@ -200,10 +209,15 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
                         }
                         scores_dino = rank_candidates(q_dino, corpus_scaled, 0.0, "shape_cls")
                         h1_d, h5_d, mrr_d = calculate_metrics(scores_dino, q_meta["class"])
-                        pred_d = predict_class(scores_dino, k=CLASSIFICATION_FROZEN_CONFIG["k"],
-                                               strategy=CLASSIFICATION_FROZEN_CONFIG["strategy"], score_key="s_hybrid",
-                                               dedup=True)
+                        pred_d = predict_class(
+                            scores_dino,
+                            k=CLASSIFICATION_FROZEN_CONFIG["k"],
+                            strategy=CLASSIFICATION_FROZEN_CONFIG["strategy"],
+                            score_key="s_hybrid",
+                            dedup=True
+                        )
                     else:
+                        scores_dino = None
                         h1_d, h5_d, mrr_d, pred_d = 0, 0.0, 0.0, "unknown"
 
                     rep_metrics["DINOv2"]["h1"].append(h1_d)
@@ -212,24 +226,43 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
                     rep_metrics["DINOv2"]["y_true"].append(q_meta["class"])
                     rep_metrics["DINOv2"]["y_pred"].append(pred_d)
 
-                    # --- Hybrid (Retrieval & Classification Configs) ---
-                    if dino_f is not None and shape_cls is not None and shape_ret is not None:
-                        s_cls = scalers["shape_cls"].transform([shape_cls["feature_vector"]])[0]
-                        s_ret = scalers["shape_ret"].transform([shape_ret["feature_vector"]])[0]
-                        q_hyb = {
-                            "path": str(q_meta["path"]), "class": q_meta["class"], "aid": q_meta["aid"],
-                            "dino_vec": dino_f, "shape_cls": s_cls, "shape_ret": s_ret
-                        }
+                    # --- Hybrid (with DINOv2-only fallback when geometric extraction fails) ---
+                    if dino_f is not None:
+                        # 1. Retrieval evaluation
+                        if shape_ret is not None:
+                            s_ret = scalers["shape_ret"].transform([shape_ret["feature_vector"]])[0]
+                            q_ret = {
+                                "path": str(q_meta["path"]), "class": q_meta["class"], "aid": q_meta["aid"],
+                                "dino_vec": dino_f, "shape_ret": s_ret
+                            }
+                            scores_ret = rank_candidates(
+                                q_ret, corpus_scaled, RETRIEVAL_FROZEN_CONFIG["alpha"], "shape_ret"
+                            )
+                            h1_h, h5_h, mrr_h = calculate_metrics(scores_ret, q_meta["class"])
+                        else:
+                            fallback_counts[corruption]["ret"] += 1
+                            h1_h, h5_h, mrr_h = h1_d, h5_d, mrr_d
 
-                        scores_ret = rank_candidates(q_hyb, corpus_scaled, RETRIEVAL_FROZEN_CONFIG["alpha"],
-                                                     "shape_ret")
-                        h1_h, h5_h, mrr_h = calculate_metrics(scores_ret, q_meta["class"])
-
-                        scores_cls = rank_candidates(q_hyb, corpus_scaled, CLASSIFICATION_FROZEN_CONFIG["alpha"],
-                                                     "shape_cls")
-                        pred_h = predict_class(scores_cls, k=CLASSIFICATION_FROZEN_CONFIG["k"],
-                                               strategy=CLASSIFICATION_FROZEN_CONFIG["strategy"], score_key="s_hybrid",
-                                               dedup=True)
+                        # 2. Classification evaluation
+                        if shape_cls is not None:
+                            s_cls = scalers["shape_cls"].transform([shape_cls["feature_vector"]])[0]
+                            q_cls = {
+                                "path": str(q_meta["path"]), "class": q_meta["class"], "aid": q_meta["aid"],
+                                "dino_vec": dino_f, "shape_cls": s_cls
+                            }
+                            scores_cls = rank_candidates(
+                                q_cls, corpus_scaled, CLASSIFICATION_FROZEN_CONFIG["alpha"], "shape_cls"
+                            )
+                            pred_h = predict_class(
+                                scores_cls,
+                                k=CLASSIFICATION_FROZEN_CONFIG["k"],
+                                strategy=CLASSIFICATION_FROZEN_CONFIG["strategy"],
+                                score_key="s_hybrid",
+                                dedup=True
+                            )
+                        else:
+                            fallback_counts[corruption]["cls"] += 1
+                            pred_h = pred_d
                     else:
                         h1_h, h5_h, mrr_h, pred_h = 0, 0.0, 0.0, "unknown"
 
@@ -276,7 +309,8 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
     print(
         f"| {'Condition':<15} | {'Method':<10} | {'R-Hit@1':<8} | {'R-Hit@5':<8} | {'R-MRR':<8} | {'C-Acc':<8} | {'C-F1':<8} | {'Δ Hit@1':<8} | {'Δ Hit@5':<8} | {'Δ MRR':<8} | {'Δ Acc':<8} | {'Δ F1':<8} |")
     print(
-        "|" + "-" * 17 + "|" + "-" * 12 + "|" + "-" * 11 + "|" + "-" * 11 + "|" + "-" * 11 + "|" + "-" * 11 + "|" + "-" * 11 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|")
+        "|" + "-" * 17 + "|" + "-" * 12 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|" + "-" * 10 + "|"
+    )
     for corruption in corruptions:
         for m in methods:
             res = results[corruption][m]
@@ -299,7 +333,14 @@ def evaluate_robustness(data_dir: Path = DEFAULT_DATA_DIR,
                 f1_drop = f"{f1_m - clean_base[m]['macro_f1']:+.3f}"
 
             print(
-                f"| {corruption:<15} | {m:<10} | {h1_m:.3f}   | {h5_m:.3f}   | {mrr_m:.3f}   | {acc_m:.3f}   | {f1_m:.3f}   | {h1_drop:<8} | {h5_drop:<8} | {mrr_drop:<8} | {acc_drop:<8} | {f1_drop:<8} |")
+                f"| {corruption:<15} | {m:<10} | {h1_m:.3f}    | {h5_m:.3f}    | {mrr_m:.3f}    | {acc_m:.3f}    | {f1_m:.3f}    | {h1_drop:<8} | {h5_drop:<8} | {mrr_drop:<8} | {acc_drop:<8} | {f1_drop:<8} |"
+            )
+
+    print("\n### Geometric Extraction Fallback Summary (DINOv2-Only)")
+    for corruption in corruptions:
+        fc = fallback_counts[corruption]
+        if fc["total"] > 0:
+            print(f"- {corruption:<15}: Retrieval fallbacks = {fc['ret']}/{fc['total']} | Classification fallbacks = {fc['cls']}/{fc['total']}")
 
 
 if __name__ == "__main__":
