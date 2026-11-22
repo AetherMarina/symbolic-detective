@@ -45,10 +45,205 @@
     }
   },
   {
-    "query": "eight_petal_rosette/4636_primary_occ_01.jpg",
+    "query": "eight_petal_rosette/446104_primary_occ_01.jpg",
     "true_class": "eight_petal_rosette",
     "fold": 1,
     "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/452208_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/452208_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "rosette_other",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/658923_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/658923_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/13623_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
+      "majority_k3": "negative_control",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "negative_control",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/13627_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/13627_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/327289_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/europeana_2022502__KAMRA_267099_occ_04.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/europeana_2022502__KAMRA_267099_occ_04.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/544559_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/545928_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "five_pointed_star/545928_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "rosette_other",
       "majority_k3": "rosette_other",
@@ -60,156 +255,6 @@
     }
   },
   {
-    "query": "eight_petal_rosette/4636_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_pointed_star/156380_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/156380_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_pointed_star/156380_primary_occ_02.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/321628_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/327227_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/327289_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/327289_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
     "query": "five_pointed_star/553080_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 1,
@@ -240,18 +285,33 @@
     }
   },
   {
-    "query": "five_pointed_star/europeana_2022502__KAMRA_267105_occ_01.jpg",
+    "query": "five_pointed_star/europeana_2022502__KAMRA_267099_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2022502__KAMRA_267099_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 1,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
       "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
     }
   },
   {
@@ -303,15 +363,30 @@
     "query": "rosette_other/246095_primary_occ_01.jpg",
     "true_class": "rosette_other",
     "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "rosette_other/246095_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 1,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_petal_rosette",
       "majority_k3": "eight_petal_rosette",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
     }
   },
   {
@@ -320,11 +395,11 @@
     "fold": 1,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
       "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
+      "weighted_k3": "six_pointed_star",
       "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "eight_petal_rosette"
     }
@@ -338,10 +413,10 @@
       "top1_k1": "rosette_other",
       "majority_k3": "rosette_other",
       "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
+      "majority_k7": "rosette_other",
       "weighted_k3": "rosette_other",
       "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "weighted_k7": "rosette_other"
     }
   },
   {
@@ -352,7 +427,7 @@
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
       "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
+      "majority_k5": "eight_pointed_star",
       "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
       "weighted_k5": "eight_petal_rosette",
@@ -370,42 +445,42 @@
       "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
+      "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "six_pointed_star/501876_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
+    "query": "rosette_other/324777_primary_occ_01.jpg",
+    "true_class": "rosette_other",
     "fold": 1,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "sunburst",
-      "majority_k3": "sunburst",
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "six_pointed_star/445177_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "six_pointed_star",
       "majority_k5": "eight_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_318_marc_nli_004009657_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
+      "majority_k7": "eight_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_318_marc_nli_004009657_occ_01.jpg",
+    "query": "six_pointed_star/445177_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.25,
@@ -420,52 +495,67 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_318_marc_nli_004023265_occ_01.jpg",
+    "query": "six_pointed_star/447371_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "six_pointed_star"
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_01.jpg",
+    "query": "six_pointed_star/447371_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_02.jpg",
+    "query": "six_pointed_star/66500_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/66500_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/767_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.0,
@@ -480,7 +570,7 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_02.jpg",
+    "query": "six_pointed_star/767_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.25,
@@ -495,7 +585,7 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Kossovo_20_occ_01.jpg",
+    "query": "six_pointed_star/europeana_1091_item_XKYDIUVNVR22HHSQBRXIP6KL6V2MCGO3_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 1,
     "alpha": 0.0,
@@ -507,21 +597,6 @@
       "weighted_k3": "five_pointed_star",
       "weighted_k5": "five_pointed_star",
       "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Kossovo_20_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
     }
   },
   {
@@ -540,63 +615,33 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_01.jpg",
-    "true_class": "six_pointed_star",
+    "query": "sunburst/453435_primary_occ_01.jpg",
+    "true_class": "sunburst",
     "fold": 1,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
     }
   },
   {
-    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_01.jpg",
-    "true_class": "six_pointed_star",
+    "query": "sunburst/453435_primary_occ_01.jpg",
+    "true_class": "sunburst",
     "fold": 1,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_02.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 1,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_02.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 1,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "sunburst",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "rosette_other"
     }
   },
   {
@@ -605,7 +650,97 @@
     "fold": 1,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "sunburst",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "sunburst/52487_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "sunburst",
+      "majority_k3": "negative_control",
+      "majority_k5": "negative_control",
+      "majority_k7": "negative_control",
+      "weighted_k3": "negative_control",
+      "weighted_k5": "negative_control",
+      "weighted_k7": "negative_control"
+    }
+  },
+  {
+    "query": "sunburst/549461_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "sunburst/549461_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "sunburst/europeana_2064107_Museu_ProvidedCHO_Museum_of_English_Rural_Life__University_of_Reading_859_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 1,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/europeana_2064107_Museu_ProvidedCHO_Museum_of_English_Rural_Life__University_of_Reading_859_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 1,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/241382_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
       "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
@@ -615,48 +750,78 @@
     }
   },
   {
-    "query": "sunburst/52487_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 1,
+    "query": "eight_petal_rosette/241382_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
+      "top1_k1": "rosette_other",
       "majority_k3": "eight_petal_rosette",
-      "majority_k5": "negative_control",
+      "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "negative_control",
+      "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "sunburst/65107_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 1,
+    "query": "eight_petal_rosette/241612_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "eight_pointed_star"
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "sunburst/65107_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 1,
+    "query": "eight_petal_rosette/241612_primary_occ_02.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/324329_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "negative_control"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/4636_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
     }
   },
   {
@@ -726,11 +891,11 @@
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
       "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
     }
   },
@@ -765,67 +930,7 @@
     }
   },
   {
-    "query": "eight_pointed_star/europeana_2022502__KAMRA_267099_occ_04.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/europeana_2022502__KAMRA_267099_occ_04.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_865523_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "eight_pointed_star/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_865523_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "five_pointed_star/33779_primary_occ_01.jpg",
+    "query": "five_pointed_star/22318_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 2,
     "alpha": 0.0,
@@ -840,247 +945,127 @@
     }
   },
   {
-    "query": "five_pointed_star/33779_primary_occ_01.jpg",
+    "query": "five_pointed_star/22318_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/33779_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
       "top1_k1": "six_pointed_star",
       "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
       "majority_k7": "five_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
+      "weighted_k5": "six_pointed_star",
       "weighted_k7": "five_pointed_star"
     }
   },
   {
-    "query": "five_pointed_star/545928_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "five_pointed_star/545928_primary_occ_01.jpg",
+    "query": "five_pointed_star/33779_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 2,
     "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_15502_MK_180619_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "six_pointed_star",
       "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
+      "majority_k5": "five_pointed_star",
       "majority_k7": "six_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_15502_MK_180619_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_15502_MK_9813a_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_15502_MK_9813a_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_2021802_LIMIS_1145533846_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_2021802_LIMIS_1145533846_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_2022502__KAMRA_267099_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_2022502__KAMRA_267099_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_2058632_df089c07_7a6a_8c31_bd8f_a85bf19a3f03_media_a3748c78_7263_025e_a404_287b6b0e5ea8_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
       "weighted_k5": "five_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
   {
-    "query": "five_pointed_star/europeana_2058632_df089c07_7a6a_8c31_bd8f_a85bf19a3f03_media_a3748c78_7263_025e_a404_287b6b0e5ea8_occ_01.jpg",
+    "query": "five_pointed_star/europeana_15502_MK_9813a_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_15502_MK_9813a_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2021802_LIMIS_1145533846_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2021802_LIMIS_1145533846_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 2,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
       "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
   {
-    "query": "rosette_other/241517_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/241517_primary_occ_01.jpg",
-    "true_class": "rosette_other",
+    "query": "five_pointed_star/europeana_2048128_252820_occ_01.jpg",
+    "true_class": "five_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "rosette_other/444589_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/444589_primary_occ_01.jpg",
+    "query": "rosette_other/322615_primary_occ_01.jpg",
     "true_class": "rosette_other",
     "fold": 2,
     "alpha": 0.25,
@@ -1095,6 +1080,66 @@
     }
   },
   {
+    "query": "rosette_other/325517_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "rosette_other/327547_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 2,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/444589_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/444589_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 2,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
     "query": "rosette_other/453400_primary_occ_01.jpg",
     "true_class": "rosette_other",
     "fold": 2,
@@ -1125,33 +1170,33 @@
     }
   },
   {
-    "query": "rosette_other/456088_primary_occ_01.jpg",
-    "true_class": "rosette_other",
+    "query": "six_pointed_star/447257_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "top1_k1": "negative_control",
+      "majority_k3": "negative_control",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "negative_control",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/447371_primary_occ_01.jpg",
+    "query": "six_pointed_star/447257_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
       "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "eight_pointed_star",
       "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
@@ -1170,138 +1215,138 @@
     }
   },
   {
-    "query": "six_pointed_star/682963_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/682963_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/cma_124775_occ_01.jpg",
+    "query": "six_pointed_star/europeana_15510_EMK_4_562_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "eight_petal_rosette",
       "majority_k3": "eight_petal_rosette",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "six_pointed_star/cma_124775_occ_01.jpg",
+    "query": "six_pointed_star/europeana_15510_EMK_4_562_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
+      "top1_k1": "sunburst",
       "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
+      "majority_k5": "sunburst",
       "majority_k7": "rosette_other",
       "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
+      "weighted_k5": "sunburst",
       "weighted_k7": "rosette_other"
     }
   },
   {
-    "query": "six_pointed_star/cma_167666_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 2,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_1091_item_XKYDIUVNVR22HHSQBRXIP6KL6V2MCGO3_occ_01.jpg",
+    "query": "six_pointed_star/europeana_2021802_LIMIS_531416699_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_283_1216_C_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
       "majority_k3": "five_pointed_star",
       "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
+      "majority_k7": "five_pointed_star",
       "weighted_k3": "five_pointed_star",
       "weighted_k5": "five_pointed_star",
       "weighted_k7": "five_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_1091_item_XKYDIUVNVR22HHSQBRXIP6KL6V2MCGO3_occ_01.jpg",
+    "query": "six_pointed_star/europeana_283_1216_C_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "sunburst",
-      "majority_k3": "sunburst",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "six_pointed_star"
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "five_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_2021802_LIMIS_531416699_occ_01.jpg",
+    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/europeana_2021802_LIMIS_531416699_occ_01.jpg",
+    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 2,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 2,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 2,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
     }
   },
   {
@@ -1311,71 +1356,56 @@
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
+      "majority_k3": "sunburst",
       "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
+      "majority_k7": "sunburst",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "sunburst"
     }
   },
   {
-    "query": "sunburst/3239_primary_occ_01.jpg",
+    "query": "sunburst/446122_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 2,
     "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "sunburst/446122_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 2,
+    "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "rosette_other",
       "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "sunburst/3239_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
       "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "sunburst/446122_primary_occ_01.jpg",
+    "query": "sunburst/559118_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 2,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "sunburst/446122_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 2,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "rosette_other",
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "sunburst",
       "majority_k7": "rosette_other",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
       "weighted_k7": "rosette_other"
     }
   },
@@ -1395,42 +1425,12 @@
     }
   },
   {
-    "query": "eight_petal_rosette/241554_primary_occ_01.jpg",
+    "query": "eight_petal_rosette/322628_primary_occ_01.jpg",
     "true_class": "eight_petal_rosette",
     "fold": 3,
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/241554_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/251816_primary_occ_03.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "sunburst",
       "majority_k3": "rosette_other",
       "majority_k5": "rosette_other",
       "majority_k7": "rosette_other",
@@ -1440,18 +1440,18 @@
     }
   },
   {
-    "query": "eight_petal_rosette/251816_primary_occ_03.jpg",
+    "query": "eight_petal_rosette/322628_primary_occ_01.jpg",
     "true_class": "eight_petal_rosette",
     "fold": 3,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
+      "majority_k3": "rosette_other",
       "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
       "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
+      "weighted_k7": "rosette_other"
     }
   },
   {
@@ -1478,7 +1478,7 @@
       "top1_k1": "sunburst",
       "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
+      "majority_k7": "sunburst",
       "weighted_k3": "eight_petal_rosette",
       "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "eight_petal_rosette"
@@ -1520,13 +1520,43 @@
     "fold": 3,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "negative_control",
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
       "majority_k5": "negative_control",
       "majority_k7": "negative_control",
-      "weighted_k3": "negative_control",
+      "weighted_k3": "five_pointed_star",
       "weighted_k5": "negative_control",
       "weighted_k7": "negative_control"
+    }
+  },
+  {
+    "query": "eight_pointed_star/327680_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/327680_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
@@ -1567,30 +1597,30 @@
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
       "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
+      "majority_k5": "five_pointed_star",
       "majority_k7": "eight_pointed_star",
       "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/653024_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "six_pointed_star",
       "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "five_pointed_star/557847_primary_occ_03.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/560787_primary_occ_01.jpg",
+    "query": "five_pointed_star/551575_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 3,
     "alpha": 0.25,
@@ -1605,6 +1635,21 @@
     }
   },
   {
+    "query": "five_pointed_star/560787_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
     "query": "five_pointed_star/6058_primary_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 3,
@@ -1632,36 +1677,6 @@
       "weighted_k3": "eight_pointed_star",
       "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/6176_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/6176_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
     }
   },
   {
@@ -1673,10 +1688,10 @@
       "top1_k1": "negative_control",
       "majority_k3": "negative_control",
       "majority_k5": "negative_control",
-      "majority_k7": "eight_pointed_star",
+      "majority_k7": "negative_control",
       "weighted_k3": "negative_control",
       "weighted_k5": "negative_control",
-      "weighted_k7": "eight_pointed_star"
+      "weighted_k7": "negative_control"
     }
   },
   {
@@ -1686,10 +1701,10 @@
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
+      "majority_k3": "five_pointed_star",
       "majority_k5": "six_pointed_star",
       "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
       "weighted_k5": "six_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
@@ -1702,11 +1717,41 @@
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
       "majority_k3": "five_pointed_star",
-      "majority_k5": "eight_pointed_star",
+      "majority_k5": "six_pointed_star",
       "majority_k7": "eight_pointed_star",
       "weighted_k3": "five_pointed_star",
-      "weighted_k5": "eight_pointed_star",
+      "weighted_k5": "six_pointed_star",
       "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2058632_df089c07_7a6a_8c31_bd8f_a85bf19a3f03_media_a3748c78_7263_025e_a404_287b6b0e5ea8_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2058632_df089c07_7a6a_8c31_bd8f_a85bf19a3f03_media_a3748c78_7263_025e_a404_287b6b0e5ea8_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
     }
   },
   {
@@ -1725,21 +1770,6 @@
     }
   },
   {
-    "query": "rosette_other/242119_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
     "query": "rosette_other/243105_primary_occ_01.jpg",
     "true_class": "rosette_other",
     "fold": 3,
@@ -1747,10 +1777,10 @@
     "voting_predictions": {
       "top1_k1": "eight_petal_rosette",
       "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
+      "majority_k5": "rosette_other",
       "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
+      "weighted_k5": "rosette_other",
       "weighted_k7": "eight_petal_rosette"
     }
   },
@@ -1770,909 +1800,114 @@
     }
   },
   {
-    "query": "rosette_other/251816_primary_occ_01.jpg",
+    "query": "rosette_other/73374_primary_occ_01.jpg",
     "true_class": "rosette_other",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/251816_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/325517_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "rosette_other/325517_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "six_pointed_star/317466_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/317466_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/66500_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/66500_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/767_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/767_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_2021802_LIMIS_531426351_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_2021802_LIMIS_531426351_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_283_1216_C_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_283_1216_C_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/197461_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/197461_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/443098_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "negative_control",
-      "majority_k5": "negative_control",
-      "majority_k7": "negative_control",
-      "weighted_k3": "negative_control",
-      "weighted_k5": "negative_control",
-      "weighted_k7": "negative_control"
-    }
-  },
-  {
-    "query": "sunburst/443098_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "sunburst",
-      "majority_k5": "sunburst",
-      "majority_k7": "negative_control",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "sunburst",
-      "weighted_k7": "negative_control"
-    }
-  },
-  {
-    "query": "sunburst/443098_primary_occ_02.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "sunburst",
-      "majority_k5": "negative_control",
-      "majority_k7": "sunburst",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "negative_control",
-      "weighted_k7": "sunburst"
-    }
-  },
-  {
-    "query": "sunburst/443098_primary_occ_02.jpg",
-    "true_class": "sunburst",
-    "fold": 3,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "negative_control",
-      "majority_k5": "sunburst",
-      "majority_k7": "sunburst",
-      "weighted_k3": "negative_control",
-      "weighted_k5": "sunburst",
-      "weighted_k7": "sunburst"
-    }
-  },
-  {
-    "query": "sunburst/67301_primary_occ_01.jpg",
-    "true_class": "sunburst",
     "fold": 3,
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "sunburst",
       "majority_k3": "sunburst",
       "majority_k5": "sunburst",
-      "majority_k7": "eight_petal_rosette",
+      "majority_k7": "sunburst",
       "weighted_k3": "sunburst",
       "weighted_k5": "sunburst",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/322628_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/324766_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/324766_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/452208_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/452208_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/658923_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/658923_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/13627_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/13627_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/222169_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/222169_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/29144_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "eight_pointed_star/29160_primary_occ_01.jpg",
-    "true_class": "eight_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/554677_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "negative_control",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "negative_control"
-    }
-  },
-  {
-    "query": "five_pointed_star/554677_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "negative_control",
-      "majority_k5": "negative_control",
-      "majority_k7": "negative_control",
-      "weighted_k3": "negative_control",
-      "weighted_k5": "negative_control",
-      "weighted_k7": "negative_control"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_463_item_RZ2JBUB7UIN4U7353WABIGSBYRCVIUCT_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_463_item_RZ2JBUB7UIN4U7353WABIGSBYRCVIUCT_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_89_item_35PQX4WDUUBJHABTRZ6QCDK73DAXEXHT_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_916118_S_TEK_photo_TEKA0152367_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "rosette_other/451103_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/451103_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/451103_primary_occ_02.jpg",
-    "true_class": "rosette_other",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "rosette_other/451103_primary_occ_02.jpg",
-    "true_class": "rosette_other",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "weighted_k7": "sunburst"
     }
   },
   {
     "query": "rosette_other/73374_primary_occ_01.jpg",
     "true_class": "rosette_other",
-    "fold": 4,
-    "alpha": 0.0,
+    "fold": 3,
+    "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
       "majority_k5": "sunburst",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
+      "majority_k7": "sunburst",
+      "weighted_k3": "sunburst",
       "weighted_k5": "sunburst",
-      "weighted_k7": "eight_pointed_star"
+      "weighted_k7": "sunburst"
     }
   },
   {
-    "query": "rosette_other/73374_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 4,
+    "query": "six_pointed_star/445111_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "six_pointed_star/445111_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
       "majority_k3": "eight_pointed_star",
-      "majority_k5": "sunburst",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/501876_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/cma_124775_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "six_pointed_star",
       "majority_k7": "rosette_other",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "sunburst",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "six_pointed_star/252560_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/252560_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/321818_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/321818_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/445111_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/445111_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/453429_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/453429_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/454361_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
+      "weighted_k3": "eight_petal_rosette",
       "weighted_k5": "six_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/454361_primary_occ_01.jpg",
+    "query": "six_pointed_star/cma_124775_occ_01.jpg",
     "true_class": "six_pointed_star",
-    "fold": 4,
+    "fold": 3,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/456261_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/456261_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_pointed_star",
       "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/890783_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/890783_primary_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 4,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
   {
     "query": "six_pointed_star/europeana_318_marc_nli_004023266_occ_01.jpg",
     "true_class": "six_pointed_star",
-    "fold": 4,
+    "fold": 3,
     "alpha": 0.0,
     "voting_predictions": {
       "top1_k1": "six_pointed_star",
@@ -2685,8 +1920,398 @@
     }
   },
   {
-    "query": "sunburst/188074_primary_occ_01.jpg",
+    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Kossovo_20_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/197461_primary_occ_01.jpg",
     "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/197461_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/443098_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "sunburst",
+      "majority_k3": "sunburst",
+      "majority_k5": "negative_control",
+      "majority_k7": "negative_control",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "negative_control",
+      "weighted_k7": "negative_control"
+    }
+  },
+  {
+    "query": "sunburst/443098_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
+      "majority_k3": "negative_control",
+      "majority_k5": "sunburst",
+      "majority_k7": "sunburst",
+      "weighted_k3": "negative_control",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "sunburst/443098_primary_occ_02.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
+      "majority_k3": "sunburst",
+      "majority_k5": "sunburst",
+      "majority_k7": "sunburst",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "sunburst/443098_primary_occ_02.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
+      "majority_k3": "negative_control",
+      "majority_k5": "sunburst",
+      "majority_k7": "sunburst",
+      "weighted_k3": "negative_control",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "sunburst/717580_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 3,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/324766_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/324766_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "sunburst",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_pointed_star/156380_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "eight_pointed_star/156380_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "rosette_other",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "eight_pointed_star/156380_primary_occ_02.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/222169_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/222169_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/325627_primary_occ_02.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/682963_primary_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/europeana_15502_MK_GR_6984_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "eight_pointed_star/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_865523_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "eight_pointed_star/europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_865523_occ_01.jpg",
+    "true_class": "eight_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "five_pointed_star/27901_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
     "fold": 4,
     "alpha": 0.0,
     "voting_predictions": {
@@ -2700,16 +2325,361 @@
     }
   },
   {
+    "query": "five_pointed_star/550248_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/550248_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/6176_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/6176_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_15502_MK_180619_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_15502_MK_180619_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "rosette_other/241517_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/241517_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/451103_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/451103_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/451103_primary_occ_02.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/451103_primary_occ_02.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/456088_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "rosette_other",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "six_pointed_star/317466_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/317466_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/321818_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/321818_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/890783_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_2021802_LIMIS_531426351_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_2021802_LIMIS_531426351_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Druya_75_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Druya_75_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 4,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/188074_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 4,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
     "query": "sunburst/188074_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 4,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
-      "majority_k3": "sunburst",
+      "majority_k3": "eight_pointed_star",
       "majority_k5": "sunburst",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "sunburst",
+      "majority_k7": "sunburst",
+      "weighted_k3": "eight_pointed_star",
       "weighted_k5": "sunburst",
       "weighted_k7": "sunburst"
     }
@@ -2745,22 +2715,7 @@
     }
   },
   {
-    "query": "sunburst/453435_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 4,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "sunburst",
-      "majority_k3": "sunburst",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "sunburst/549461_primary_occ_01.jpg",
+    "query": "sunburst/3239_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 4,
     "alpha": 0.0,
@@ -2775,48 +2730,48 @@
     }
   },
   {
-    "query": "sunburst/549461_primary_occ_01.jpg",
+    "query": "sunburst/3239_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 4,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "sunburst",
-      "majority_k3": "sunburst",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "sunburst",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "sunburst/558991_primary_occ_01.jpg",
+    "query": "sunburst/65107_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 4,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "sunburst/558991_primary_occ_01.jpg",
+    "query": "sunburst/65107_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 4,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_petal_rosette"
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
@@ -2850,22 +2805,37 @@
     }
   },
   {
-    "query": "eight_petal_rosette/324329_primary_occ_01.jpg",
+    "query": "eight_petal_rosette/241554_primary_occ_01.jpg",
+    "true_class": "eight_petal_rosette",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "eight_petal_rosette/251816_primary_occ_03.jpg",
     "true_class": "eight_petal_rosette",
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "rosette_other",
+      "top1_k1": "sunburst",
       "majority_k3": "rosette_other",
-      "majority_k5": "negative_control",
-      "majority_k7": "negative_control",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
       "weighted_k3": "rosette_other",
-      "weighted_k5": "negative_control",
-      "weighted_k7": "negative_control"
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
     }
   },
   {
-    "query": "eight_petal_rosette/324329_primary_occ_01.jpg",
+    "query": "eight_petal_rosette/251816_primary_occ_03.jpg",
     "true_class": "eight_petal_rosette",
     "fold": 5,
     "alpha": 0.25,
@@ -2873,39 +2843,9 @@
       "top1_k1": "rosette_other",
       "majority_k3": "rosette_other",
       "majority_k5": "rosette_other",
-      "majority_k7": "negative_control",
+      "majority_k7": "rosette_other",
       "weighted_k3": "rosette_other",
       "weighted_k5": "rosette_other",
-      "weighted_k7": "negative_control"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/39341_primary_occ_02.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "rosette_other",
-      "majority_k7": "eight_petal_rosette",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "eight_petal_rosette"
-    }
-  },
-  {
-    "query": "eight_petal_rosette/446106_primary_occ_01.jpg",
-    "true_class": "eight_petal_rosette",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_petal_rosette",
-      "majority_k3": "eight_petal_rosette",
-      "majority_k5": "eight_petal_rosette",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "eight_petal_rosette",
-      "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "rosette_other"
     }
   },
@@ -2948,25 +2888,25 @@
       "top1_k1": "eight_petal_rosette",
       "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_petal_rosette",
-      "majority_k7": "five_pointed_star",
+      "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
       "weighted_k5": "eight_petal_rosette",
-      "weighted_k7": "eight_pointed_star"
+      "weighted_k7": "eight_petal_rosette"
     }
   },
   {
-    "query": "eight_pointed_star/653024_primary_occ_01.jpg",
+    "query": "eight_pointed_star/322352_primary_occ_01.jpg",
     "true_class": "eight_pointed_star",
     "fold": 5,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_pointed_star",
       "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
+      "weighted_k3": "eight_petal_rosette",
       "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "six_pointed_star"
+      "weighted_k7": "eight_pointed_star"
     }
   },
   {
@@ -2975,12 +2915,12 @@
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "six_pointed_star",
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
+      "majority_k5": "five_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
+      "weighted_k5": "five_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
@@ -2995,7 +2935,7 @@
       "majority_k5": "six_pointed_star",
       "majority_k7": "six_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
+      "weighted_k5": "five_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
@@ -3015,167 +2955,62 @@
     }
   },
   {
-    "query": "eight_pointed_star/europeana_15502_MK_R__343_occ_01.jpg",
-    "true_class": "eight_pointed_star",
+    "query": "five_pointed_star/557847_primary_occ_03.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "five_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "five_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/587620_primary_occ_01.jpg",
+    "true_class": "five_pointed_star",
     "fold": 5,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "five_pointed_star",
       "majority_k3": "five_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/22318_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
       "majority_k7": "five_pointed_star",
       "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
+      "weighted_k5": "six_pointed_star",
       "weighted_k7": "five_pointed_star"
     }
   },
   {
-    "query": "five_pointed_star/22318_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/27901_primary_occ_01.jpg",
+    "query": "five_pointed_star/europeana_2022502__KAMRA_267105_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/327663_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/327663_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/327663_primary_occ_02.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/327663_primary_occ_02.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/550248_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/550248_primary_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "five_pointed_star/europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696_occ_01.jpg",
-    "true_class": "five_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
+      "top1_k1": "five_pointed_star",
       "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
+      "majority_k5": "six_pointed_star",
       "majority_k7": "six_pointed_star",
       "weighted_k3": "six_pointed_star",
-      "weighted_k5": "eight_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_2022502__KAMRA_267105_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
   },
@@ -3183,6 +3018,21 @@
     "query": "five_pointed_star/europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696_occ_01.jpg",
     "true_class": "five_pointed_star",
     "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 5,
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "eight_pointed_star",
@@ -3192,6 +3042,36 @@
       "weighted_k3": "eight_pointed_star",
       "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_463_item_RZ2JBUB7UIN4U7353WABIGSBYRCVIUCT_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
+    }
+  },
+  {
+    "query": "five_pointed_star/europeana_463_item_RZ2JBUB7UIN4U7353WABIGSBYRCVIUCT_occ_01.jpg",
+    "true_class": "five_pointed_star",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "six_pointed_star",
+      "majority_k7": "six_pointed_star",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "six_pointed_star",
+      "weighted_k7": "six_pointed_star"
     }
   },
   {
@@ -3215,11 +3095,56 @@
     "fold": 5,
     "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "sunburst",
+      "top1_k1": "eight_petal_rosette",
       "majority_k3": "eight_petal_rosette",
       "majority_k5": "eight_petal_rosette",
       "majority_k7": "eight_petal_rosette",
       "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "rosette_other/251816_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "rosette_other",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "rosette_other/251816_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "rosette_other",
+      "majority_k7": "rosette_other",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "rosette_other"
+    }
+  },
+  {
+    "query": "rosette_other/323973_primary_occ_01.jpg",
+    "true_class": "rosette_other",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "rosette_other",
       "weighted_k5": "eight_petal_rosette",
       "weighted_k7": "eight_petal_rosette"
     }
@@ -3240,36 +3165,6 @@
     }
   },
   {
-    "query": "rosette_other/324777_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "rosette_other/324777_primary_occ_01.jpg",
-    "true_class": "rosette_other",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
     "query": "rosette_other/324778_primary_occ_01.jpg",
     "true_class": "rosette_other",
     "fold": 5,
@@ -3300,31 +3195,76 @@
     }
   },
   {
-    "query": "six_pointed_star/445072_primary_occ_01.jpg",
+    "query": "six_pointed_star/327663_primary_occ_01.jpg",
     "true_class": "six_pointed_star",
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
       "majority_k7": "eight_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
     }
   },
   {
-    "query": "six_pointed_star/447257_primary_occ_01.jpg",
+    "query": "six_pointed_star/327663_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/327663_primary_occ_02.jpg",
     "true_class": "six_pointed_star",
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "negative_control",
-      "majority_k3": "six_pointed_star",
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/327663_primary_occ_02.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "six_pointed_star/452893_primary_occ_01.jpg",
+    "true_class": "six_pointed_star",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "five_pointed_star",
+      "majority_k3": "five_pointed_star",
       "majority_k5": "six_pointed_star",
       "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
+      "weighted_k3": "five_pointed_star",
       "weighted_k5": "six_pointed_star",
       "weighted_k7": "six_pointed_star"
     }
@@ -3336,11 +3276,11 @@
     "alpha": 0.25,
     "voting_predictions": {
       "top1_k1": "six_pointed_star",
-      "majority_k3": "negative_control",
-      "majority_k5": "negative_control",
+      "majority_k3": "six_pointed_star",
+      "majority_k5": "five_pointed_star",
       "majority_k7": "five_pointed_star",
-      "weighted_k3": "negative_control",
-      "weighted_k5": "negative_control",
+      "weighted_k3": "six_pointed_star",
+      "weighted_k5": "five_pointed_star",
       "weighted_k7": "five_pointed_star"
     }
   },
@@ -3350,11 +3290,11 @@
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
+      "top1_k1": "six_pointed_star",
+      "majority_k3": "eight_pointed_star",
       "majority_k5": "eight_pointed_star",
       "majority_k7": "eight_pointed_star",
-      "weighted_k3": "five_pointed_star",
+      "weighted_k3": "eight_pointed_star",
       "weighted_k5": "eight_pointed_star",
       "weighted_k7": "eight_pointed_star"
     }
@@ -3375,8 +3315,68 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_15510_EMK_4_562_occ_01.jpg",
-    "true_class": "six_pointed_star",
+    "query": "sunburst/24007_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "sunburst",
+      "majority_k5": "sunburst",
+      "majority_k7": "sunburst",
+      "weighted_k3": "sunburst",
+      "weighted_k5": "sunburst",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "sunburst/24007_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "rosette_other",
+      "majority_k7": "sunburst",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "rosette_other",
+      "weighted_k7": "sunburst"
+    }
+  },
+  {
+    "query": "sunburst/2911_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 5,
+    "alpha": 0.0,
+    "voting_predictions": {
+      "top1_k1": "rosette_other",
+      "majority_k3": "rosette_other",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "rosette_other",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/2911_primary_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "eight_pointed_star",
+      "majority_k3": "eight_pointed_star",
+      "majority_k5": "eight_pointed_star",
+      "majority_k7": "eight_pointed_star",
+      "weighted_k3": "eight_pointed_star",
+      "weighted_k5": "eight_pointed_star",
+      "weighted_k7": "eight_pointed_star"
+    }
+  },
+  {
+    "query": "sunburst/558991_primary_occ_01.jpg",
+    "true_class": "sunburst",
     "fold": 5,
     "alpha": 0.0,
     "voting_predictions": {
@@ -3390,153 +3390,33 @@
     }
   },
   {
-    "query": "six_pointed_star/europeana_15510_EMK_4_562_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Druya_75_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "five_pointed_star",
-      "majority_k3": "five_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "five_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "six_pointed_star/europeana_693_https___ttp_jhn_ngo_ttp_Druya_75_occ_01.jpg",
-    "true_class": "six_pointed_star",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "five_pointed_star",
-      "majority_k7": "five_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "five_pointed_star",
-      "weighted_k7": "five_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/24007_primary_occ_01.jpg",
+    "query": "sunburst/558991_primary_occ_01.jpg",
     "true_class": "sunburst",
     "fold": 5,
-    "alpha": 0.0,
+    "alpha": 0.25,
     "voting_predictions": {
-      "top1_k1": "rosette_other",
+      "top1_k1": "eight_petal_rosette",
+      "majority_k3": "eight_petal_rosette",
+      "majority_k5": "eight_petal_rosette",
+      "majority_k7": "eight_petal_rosette",
+      "weighted_k3": "eight_petal_rosette",
+      "weighted_k5": "eight_petal_rosette",
+      "weighted_k7": "eight_petal_rosette"
+    }
+  },
+  {
+    "query": "sunburst/europeana_168_item_AIUX42XP2HXUCFKZAFJE4YTCN6TQU32F_occ_01.jpg",
+    "true_class": "sunburst",
+    "fold": 5,
+    "alpha": 0.25,
+    "voting_predictions": {
+      "top1_k1": "negative_control",
       "majority_k3": "sunburst",
-      "majority_k5": "sunburst",
-      "majority_k7": "rosette_other",
+      "majority_k5": "negative_control",
+      "majority_k7": "sunburst",
       "weighted_k3": "sunburst",
-      "weighted_k5": "sunburst",
+      "weighted_k5": "negative_control",
       "weighted_k7": "sunburst"
-    }
-  },
-  {
-    "query": "sunburst/24007_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "sunburst/2911_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "sunburst/2911_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "eight_pointed_star",
-      "majority_k3": "eight_pointed_star",
-      "majority_k5": "eight_pointed_star",
-      "majority_k7": "eight_pointed_star",
-      "weighted_k3": "eight_pointed_star",
-      "weighted_k5": "eight_pointed_star",
-      "weighted_k7": "eight_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/717580_primary_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "rosette_other",
-      "majority_k3": "rosette_other",
-      "majority_k5": "rosette_other",
-      "majority_k7": "rosette_other",
-      "weighted_k3": "rosette_other",
-      "weighted_k5": "rosette_other",
-      "weighted_k7": "rosette_other"
-    }
-  },
-  {
-    "query": "sunburst/europeana_2064107_Museu_ProvidedCHO_Museum_of_English_Rural_Life__University_of_Reading_859_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.0,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
-    }
-  },
-  {
-    "query": "sunburst/europeana_2064107_Museu_ProvidedCHO_Museum_of_English_Rural_Life__University_of_Reading_859_occ_01.jpg",
-    "true_class": "sunburst",
-    "fold": 5,
-    "alpha": 0.25,
-    "voting_predictions": {
-      "top1_k1": "six_pointed_star",
-      "majority_k3": "six_pointed_star",
-      "majority_k5": "six_pointed_star",
-      "majority_k7": "six_pointed_star",
-      "weighted_k3": "six_pointed_star",
-      "weighted_k5": "six_pointed_star",
-      "weighted_k7": "six_pointed_star"
     }
   }
 ]

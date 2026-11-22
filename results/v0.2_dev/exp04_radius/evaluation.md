@@ -21,9 +21,9 @@ Introduced `compute_radius_features()`, which:
 
 The descriptor is defined as:
 
-\[
+$
 \text{radius ratio} = \frac{\text{median valley radius}}{\text{median peak radius}}
-\]
+$
 
 Lower values indicate deeper radial indentations, while values closer to 1.0 indicate shallower indentations or approximately circular shapes.
 
@@ -51,75 +51,91 @@ Results are reported as **mean ± standard deviation across five cross-validatio
 
 | α | Metric | Baseline (Mean ± SD) | Radius (Mean ± SD) | Δ |
 |---|---|---:|---:|---:|
-| 0.00 | Hit@1 | 0.604 ± 0.064 | 0.604 ± 0.064 | +0.0000 |
-| | Hit@5 | 0.877 ± 0.019 | 0.877 ± 0.019 | +0.0000 |
-| | MRR | 0.720 ± 0.040 | 0.720 ± 0.040 | +0.0000 |
-| 0.25 | Hit@1 | 0.606 ± 0.037 | 0.593 ± 0.042 | −0.0128 |
-| | Hit@5 | 0.872 ± 0.043 | 0.875 ± 0.064 | +0.0030 |
-| | MRR | 0.719 ± 0.036 | 0.717 ± 0.038 | −0.0024 |
-| 0.50 | Hit@1 | 0.498 ± 0.075 | 0.501 ± 0.088 | +0.0034 |
-| | Hit@5 | 0.891 ± 0.039 | 0.874 ± 0.042 | −0.0170 |
-| | MRR | 0.665 ± 0.055 | 0.666 ± 0.062 | +0.0007 |
-| 0.75 | Hit@1 | 0.354 ± 0.110 | 0.348 ± 0.091 | −0.0060 |
-| | Hit@5 | 0.779 ± 0.077 | 0.788 ± 0.060 | +0.0091 |
-| | MRR | 0.538 ± 0.087 | 0.539 ± 0.069 | +0.0003 |
-| 1.00 | Hit@1 | 0.267 ± 0.096 | 0.292 ± 0.087 | +0.0252 |
-| | Hit@5 | 0.648 ± 0.085 | 0.650 ± 0.066 | +0.0023 |
-| | MRR | 0.442 ± 0.079 | 0.459 ± 0.071 | +0.0171 |
+| 0.00 | Hit@1 | 0.628 ± 0.035 | 0.628 ± 0.035 | +0.0000 |
+| | Hit@5 | 0.882 ± 0.044 | 0.882 ± 0.044 | +0.0000 |
+| | MRR | 0.734 ± 0.033 | 0.734 ± 0.033 | +0.0000 |
+| 0.25 | Hit@1 | 0.618 ± 0.052 | 0.614 ± 0.048 | −0.0042 |
+| | Hit@5 | 0.907 ± 0.040 | 0.890 ± 0.038 | −0.0170 |
+| | MRR | 0.738 ± 0.031 | 0.736 ± 0.030 | −0.0024 |
+| 0.50 | Hit@1 | 0.497 ± 0.033 | 0.480 ± 0.046 | −0.0173 |
+| | Hit@5 | 0.894 ± 0.032 | 0.885 ± 0.058 | −0.0086 |
+| | MRR | 0.659 ± 0.032 | 0.646 ± 0.039 | −0.0124 |
+| 0.75 | Hit@1 | 0.341 ± 0.054 | 0.354 ± 0.073 | +0.0129 |
+| | Hit@5 | 0.780 ± 0.048 | 0.784 ± 0.068 | +0.0040 |
+| | MRR | 0.534 ± 0.051 | 0.544 ± 0.062 | +0.0098 |
+| 1.00 | Hit@1 | 0.253 ± 0.035 | 0.278 ± 0.065 | +0.0247 |
+| | Hit@5 | 0.646 ± 0.052 | 0.625 ± 0.060 | −0.0209 |
+| | MRR | 0.429 ± 0.031 | 0.445 ± 0.058 | +0.0158 |
 
 *Δ values are computed from unrounded means.*
 
 **Observations:**
 
 - **DINOv2 (α=0.0):** Results remain unchanged, as expected.
-- **Hybrid (α=0.25):** Hit@1 decreases by 0.0128, while Hit@5 improves marginally (+0.0030) and MRR decreases slightly.
-- **Hybrid (α=0.50–0.75):** Mixed results, with small changes in Hit@1 and MRR. Hit@5 decreases at α=0.50 (−0.0170) but improves at α=0.75 (+0.0091).
-- **Geometry-only (α=1.0):** Hit@1 improves by 0.0252 and MRR by 0.0171, although absolute performance remains substantially below DINOv2-only retrieval.
+- **Hybrid (α=0.25):** All three retrieval metrics decrease slightly, with the largest reduction in Hit@5 (−0.0170).
+- **Hybrid (α=0.50):** Performance decreases across Hit@1, Hit@5, and MRR.
+- **Hybrid (α=0.75):** Small improvements appear across all three metrics, although absolute performance remains below the lower-α configurations.
+- **Geometry-only (α=1.0):** Hit@1 improves by 0.0247 and MRR by 0.0158, while Hit@5 decreases by 0.0209.
 
-Overall, the radius descriptor produces **mixed retrieval effects**, without consistent improvements across hybrid configurations. The strongest overall Hit@1 gain occurs in geometry-only retrieval, but this does not translate into improved performance at the primary Hybrid α=0.25 configuration.
+Overall, radius augmentation produces **mixed retrieval effects**, with modest improvements at higher geometric weights but no consistent benefit under the primary Hybrid α=0.25 configuration.
 
-### 2.2 Target-Class Retrieval: `eight_pointed_star` (52 Queries)
+### 2.2 Target-Class Retrieval: `eight_pointed_star` (54 Queries)
 
 | α | Metric | Baseline (Mean ± SD) | Radius (Mean ± SD) | Δ |
 |---|---|---:|---:|---:|
-| 0.00 | Hit@1 | 0.753 ± 0.059 | 0.753 ± 0.059 | +0.0000 |
-| | Hit@5 | 0.960 ± 0.049 | 0.960 ± 0.049 | +0.0000 |
-| | MRR | 0.829 ± 0.044 | 0.829 ± 0.044 | +0.0000 |
-| 0.25 | Hit@1 | 0.746 ± 0.086 | 0.728 ± 0.078 | −0.0182 |
-| | Hit@5 | 0.938 ± 0.051 | 0.958 ± 0.052 | +0.0200 |
-| | MRR | 0.834 ± 0.075 | 0.830 ± 0.065 | −0.0041 |
-| 0.50 | Hit@1 | 0.667 ± 0.076 | 0.668 ± 0.067 | +0.0018 |
-| | Hit@5 | 0.960 ± 0.080 | 0.980 ± 0.040 | +0.0200 |
-| | MRR | 0.787 ± 0.056 | 0.801 ± 0.050 | +0.0143 |
-| 0.75 | Hit@1 | 0.458 ± 0.118 | 0.478 ± 0.096 | +0.0200 |
-| | Hit@5 | 0.825 ± 0.076 | 0.879 ± 0.081 | +0.0541 |
-| | MRR | 0.623 ± 0.079 | 0.658 ± 0.063 | +0.0353 |
-| 1.00 | Hit@1 | 0.363 ± 0.043 | 0.332 ± 0.090 | −0.0308 |
-| | Hit@5 | 0.684 ± 0.119 | 0.722 ± 0.106 | +0.0382 |
-| | MRR | 0.522 ± 0.049 | 0.517 ± 0.083 | −0.0046 |
+| 0.00 | Hit@1 | 0.763 ± 0.125 | 0.763 ± 0.125 | +0.0000 |
+| | Hit@5 | 0.945 ± 0.045 | 0.945 ± 0.045 | +0.0000 |
+| | MRR | 0.830 ± 0.091 | 0.830 ± 0.091 | +0.0000 |
+| 0.25 | Hit@1 | 0.708 ± 0.152 | 0.728 ± 0.153 | +0.0197 |
+| | Hit@5 | 0.982 ± 0.036 | 0.982 ± 0.036 | +0.0000 |
+| | MRR | 0.822 ± 0.095 | 0.839 ± 0.091 | +0.0172 |
+| 0.50 | Hit@1 | 0.575 ± 0.085 | 0.558 ± 0.104 | −0.0167 |
+| | Hit@5 | 0.912 ± 0.092 | 0.947 ± 0.069 | +0.0348 |
+| | MRR | 0.719 ± 0.073 | 0.720 ± 0.079 | +0.0012 |
+| 0.75 | Hit@1 | 0.389 ± 0.063 | 0.372 ± 0.101 | −0.0167 |
+| | Hit@5 | 0.802 ± 0.148 | 0.870 ± 0.100 | +0.0682 |
+| | MRR | 0.571 ± 0.078 | 0.582 ± 0.083 | +0.0111 |
+| 1.00 | Hit@1 | 0.315 ± 0.096 | 0.317 ± 0.056 | +0.0018 |
+| | Hit@5 | 0.669 ± 0.137 | 0.708 ± 0.128 | +0.0382 |
+| | MRR | 0.472 ± 0.085 | 0.495 ± 0.068 | +0.0235 |
 
 *Δ values are computed from unrounded means.*
 
 **Observations:**
 
-- **Hybrid (α=0.25):** Hit@1 decreases by 0.0182, while Hit@5 improves by 0.0200. MRR decreases slightly, indicating no improvement in first-ranked retrieval.
-- **Hybrid (α=0.50):** Hit@5 reaches 0.9800 (+0.0200), with a modest MRR improvement (+0.0143) and nearly unchanged Hit@1.
-- **Hybrid (α=0.75):** The strongest target-class improvements occur here, with Hit@5 increasing by 0.0541 and MRR by 0.0353. However, absolute Hit@1 remains relatively low (0.4783).
-- **Geometry-only (α=1.0):** Hit@5 improves by 0.0382, but Hit@1 decreases by 0.0308, indicating inconsistent ranking benefits.
+- **Hybrid (α=0.25):** Hit@1 improves by 0.0197 and MRR by 0.0172, while Hit@5 remains unchanged.
+- **Hybrid (α=0.50):** Hit@5 improves by 0.0348, but Hit@1 decreases by 0.0167.
+- **Hybrid (α=0.75):** The largest Hit@5 improvement occurs here (+0.0682), accompanied by a small reduction in Hit@1.
+- **Geometry-only (α=1.0):** Hit@5 and MRR improve, while Hit@1 remains nearly unchanged.
 
-For the primary eight-pointed-star class, the radius descriptor improves Hit@5 across all nonzero geometric weights, but its effect on Hit@1 and MRR varies substantially.
+For the primary eight-pointed-star class, radius augmentation provides **positive retrieval signals**, particularly at α=0.25, where both Hit@1 and MRR improve. At higher geometric weights, improvements are more pronounced in Hit@5 than Hit@1.
 
 ### 2.3 Retrieval Assessment
 
-The radial radius-ratio descriptor provides **mixed overall retrieval performance but potentially useful improvements in eight-pointed-star candidate retrieval**.
+The radial radius-ratio descriptor produces mixed overall retrieval performance but shows potentially useful improvements for eight-pointed-star retrieval.
 
-At the primary Hybrid α=0.25 configuration, overall Hit@1 decreases by 0.0128 and target Hit@1 decreases by 0.0182, despite a 0.0200 improvement in target Hit@5.
+At the primary Hybrid α=0.25 configuration, overall Hit@1 decreases slightly (−0.0042), while target-class Hit@1 improves (+0.0197) and MRR increases (+0.0172).
 
-Higher geometric weights produce stronger target-class Hit@5 gains, particularly at α=0.75 (+0.0541), but do not establish consistent Top-1 improvements.
+**Fold-level consistency (overall Hit@1):**
 
-These results suggest that relative radial indentation depth can influence candidate rankings, but its standalone contribution to fine-grained discrimination remains uncertain.
+| α | Improved folds | Worsened folds | Unchanged folds | Mean Δ Hit@1 |
+|---|---:|---:|---:|---:|
+| 0.00 | 0 | 0 | 5 | +0.0000 |
+| 0.25 | 1 | 2 | 2 | −0.0042 |
+| 0.50 | 0 | 3 | 2 | −0.0173 |
+| 0.75 | 4 | 1 | 0 | +0.0129 |
+| 1.00 | 3 | 2 | 0 | +0.0247 |
 
-Further per-class confusion and neighborhood-voting analysis is needed to determine whether the additional retrieved candidates contribute to more accurate motif classification.
+**Key observations:**
+
+- **Hybrid α=0.25:** Overall Hit@1 improves in only one fold, with two regressions and two unchanged folds.
+- **Hybrid α=0.50:** No folds improve; three worsen and two remain unchanged.
+- **Hybrid α=0.75:** Four of five folds improve, providing the most consistent positive direction among the evaluated geometric weights.
+- **Geometry-only α=1.0:** Three folds improve, but the variation across folds remains substantial.
+
+The results suggest that radial indentation depth can influence retrieval rankings and may provide useful information for distinguishing eight-pointed stars. However, the effects are configuration-dependent and do not establish a consistent overall retrieval improvement.
+
+These findings are exploratory development-set observations and have not been established as statistically significant.
 
 ## 3. Multi-Class Discrimination Analysis
 
@@ -129,23 +145,46 @@ This section compares **pooled Top-1 predictions across all five folds (237 quer
 
 | Motif class | Support | Baseline F1 | Radius F1 | Δ F1 |
 |---|---:|---:|---:|---:|
-| eight_petal_rosette | 34 | 0.6567 | 0.6471 | −0.0097 |
-| eight_pointed_star | 52 | 0.6555 | 0.6441 | −0.0114 |
-| five_pointed_star | 42 | 0.5783 | 0.5783 | +0.0000 |
-| rosette_other | 31 | 0.6000 | 0.5902 | −0.0098 |
-| six_pointed_star | 41 | 0.5263 | 0.5067 | −0.0196 |
-| sunburst | 37 | 0.6774 | 0.6667 | −0.0108 |
+| eight_petal_rosette | 34 | 0.6176 | 0.5970 | −0.0206 |
+| eight_pointed_star | 54 | 0.6552 | 0.6667 | +0.0115 |
+| five_pointed_star | 40 | 0.6173 | 0.6250 | +0.0077 |
+| rosette_other | 31 | 0.6557 | 0.6250 | −0.0307 |
+| six_pointed_star | 41 | 0.5455 | 0.5333 | −0.0121 |
+| sunburst | 37 | 0.7097 | 0.7097 | +0.0000 |
+| **Macro avg** | **237** | **0.6335** | **0.6261** | **−0.0074** |
+| **Micro avg** | **237** | **0.6323** | **0.6280** | **−0.0043** |
+| **Weighted avg** | **237** | **0.6330** | **0.6278** | **−0.0052** |
 
-*Δ F1 = Radius − Baseline, calculated from unrounded values.*
+*Δ F1 = Radius − Baseline, calculated from unrounded values. DINOv2 (α=0.0) per-class results remain unchanged.*
 
 **Observations:**
 
-- **Eight-pointed star:** Recall decreases from 0.7500 to 0.7308, with F1 declining by 0.0114, indicating weaker Top-1 discrimination for the primary target class.
-- **Rosette motifs:** `eight_petal_rosette` and `rosette_other` show F1 decreases of 0.0097 and 0.0098, respectively, primarily due to reduced precision.
-- **Other star classes:** `five_pointed_star` remains unchanged, while `six_pointed_star` exhibits the largest F1 regression (−0.0196), driven by reduced recall.
-- **Sunburst:** Precision improves slightly (+0.0296), but recall decreases (−0.0270), resulting in a lower F1 (−0.0108).
+- **Overall discrimination:** Macro F1 decreases slightly from 0.6335 to 0.6261, indicating no aggregate improvement in Top-1 classification.
+- **Eight-pointed star:** F1 improves by 0.0115, with recall increasing from 70.4% to 72.2%, corresponding to one additional correctly classified query.
+- **Five-pointed star:** F1 improves slightly (+0.0077), driven by increased precision while recall remains unchanged.
+- **Six-pointed star:** F1 decreases by 0.0121, primarily due to reduced recall (51.2% → 48.8%).
+- **Rosette motifs:** Both rosette classes regress, particularly `rosette_other` (−0.0307).
+- **Sunburst:** Precision, recall, and F1 remain unchanged.
 
-Overall, radius augmentation produces **small but consistently non-positive F1 changes** across all six motif classes. No class demonstrates improved Top-1 F1 at Hybrid α=0.25.
+Overall, radius augmentation produces **class-dependent effects**, with localized improvements for five- and eight-pointed stars but regressions among rosette classes and six-pointed stars.
+
+### 3.2 Star-Class Discrimination: The Point-Counting Problem
+
+To assess whether the radius-ratio descriptor improves discrimination between five-, six-, and eight-pointed stars, we examine changes in precision, recall, and F1 independently under Hybrid Top-1 classification (α=0.25).
+
+| Star class | Δ Precision | Δ Recall | Δ F1 |
+|---|---:|---:|---:|
+| five_pointed_star | +0.0152 | +0.0000 | +0.0077 |
+| six_pointed_star | +0.0049 | −0.0244 | −0.0121 |
+| eight_pointed_star | +0.0061 | +0.0185 | +0.0115 |
+
+**Key observations:**
+
+- **`five_pointed_star`:** Precision increases from 0.6098 to 0.6250, while recall remains unchanged at 62.5%. The improvement reflects fewer false-positive assignments to this class.
+- **`six_pointed_star`:** Recall decreases from 51.2% to 48.8%, corresponding to one fewer correct prediction among 41 queries.
+- **`eight_pointed_star`:** Recall increases from 70.4% to 72.2%, corresponding to one additional correct prediction among 54 queries. Precision also improves slightly.
+
+**Radius provides limited improvements for five- and eight-pointed stars, but does not consistently resolve the point-counting problem.** The regression in six-pointed-star recall and decrease in overall macro F1 indicate that the feature does not provide a general improvement in fine-grained star discrimination under Hybrid Top-1 classification.
 
 ## 4. Confusion Pattern Analysis
 
@@ -157,22 +196,24 @@ The confusion-matrix difference is **Radius − Baseline** for Hybrid Top-1 (α=
 
 ### 4.2 Key Observations
 
-- **Eight-pointed stars:** One previously correct prediction is reassigned to `rosette_other`, reducing target-class recall. No improvement is observed in direct eight-pointed-star versus eight-petal-rosette discrimination.
-- **Rosette motifs:** The `eight_petal_rosette` row remains unchanged, while `rosette_other` predictions are redistributed toward `eight_petal_rosette` and `eight_pointed_star`. These changes increase false-positive assignments without improving rosette classification.
-- **Six-pointed stars:** One previously correct prediction is reassigned to `negative_control`, contributing to the largest per-class F1 regression.
-- **Sunburst:** One previously correct prediction becomes incorrect, while other errors are redistributed among `five_pointed_star`, `eight_pointed_star`, and `negative_control`. Precision increases, but recall and F1 decline.
+- **Eight-pointed stars:** Correct predictions increase from 38 to 39 / 54. Misclassifications as `five_pointed_star` and `six_pointed_star` each decrease by one, while assignments to `rosette_other` increase by one. This provides a small positive signal for star-class discrimination.
+- **Six-pointed stars:** Correct predictions decrease from 21 to 20 / 41, with one additional query misclassified as `five_pointed_star`.
+- **Eight-petal rosettes:** Correct predictions decrease from 21 to 20 / 34. Two additional queries are assigned to `rosette_other`, while assignments to `five_pointed_star` decrease by one.
+- **Five-pointed stars:** Correct predictions remain unchanged at 25 / 40. Precision improves slightly because fewer eight-pointed-star queries are incorrectly assigned to this class.
+- **Other motif classes:** The confusion-matrix rows for `rosette_other` and `sunburst` remain unchanged.
+- **Negative controls:** No changes occur in assignments to `negative_control`.
 
 Negative controls are retrieval candidates but not evaluation queries, explaining the all-zero `negative_control` row.
 
 ### 4.3 Confusion Assessment
 
-The confusion-matrix delta shows **three fewer correct Top-1 predictions** across 237 queries.
+The confusion-matrix delta shows **one fewer correct Top-1 prediction** across 237 queries.
 
-Radius augmentation does not improve correct classification for any motif class at Hybrid α=0.25. Instead, the observed changes primarily redistribute errors, including additional misclassifications of star and sunburst motifs as negative controls.
+Radius augmentation reduces some direct star-to-star confusions involving eight-pointed stars, producing one additional correct prediction for the primary target class. However, this improvement is offset by regressions in six-pointed stars and eight-petal rosettes.
 
-These findings indicate that relative radial indentation depth does not provide a standalone improvement in fine-grained Top-1 discrimination under the evaluated configuration.
+The changes indicate **localized benefits for eight-pointed-star discrimination rather than a consistent improvement across motif classes**.
 
-However, the target-class Hit@5 improvements observed in Section 2 suggest that the descriptor may still influence neighborhood composition in ways that could benefit Top-K class voting. This possibility is examined in Section 5.
+Combined with the target-class retrieval improvements observed in Section 2, these results provide a reason to examine whether radial indentation depth contributes complementary information in Phase B feature-combination experiments. However, its standalone classification benefit remains unconfirmed.
 
 ## 5. Class Voting Performance Comparison
 
@@ -184,50 +225,82 @@ Results are reported as **mean ± standard deviation across five cross-validatio
 
 | Strategy | K | Baseline Accuracy | Radius Accuracy | Δ Accuracy | Baseline Macro F1 | Radius Macro F1 | Δ Macro F1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Top-1 | 1 | 0.6058 ± 0.0374 | 0.5929 ± 0.0415 | −0.0128 | 0.6089 ± 0.0358 | 0.5984 ± 0.0414 | −0.0105 |
-| Majority | 3 | 0.5944 ± 0.0559 | 0.6162 ± 0.0679 | +0.0217 | 0.5913 ± 0.0581 | 0.6142 ± 0.0742 | +0.0230 |
-| Majority | 5 | 0.6076 ± 0.0131 | 0.6195 ± 0.0240 | +0.0120 | 0.6067 ± 0.0217 | 0.6169 ± 0.0255 | +0.0102 |
-| Majority | 7 | 0.6187 ± 0.0447 | 0.6228 ± 0.0420 | +0.0042 | 0.6184 ± 0.0467 | 0.6210 ± 0.0411 | +0.0027 |
-| Weighted | 3 | 0.5944 ± 0.0559 | 0.6162 ± 0.0679 | +0.0217 | 0.5913 ± 0.0581 | 0.6142 ± 0.0742 | +0.0230 |
-| Weighted | 5 | 0.6076 ± 0.0131 | 0.6152 ± 0.0273 | +0.0076 | 0.6067 ± 0.0217 | 0.6108 ± 0.0349 | +0.0041 |
-| Weighted | 7 | 0.6185 ± 0.0443 | 0.6228 ± 0.0420 | +0.0043 | 0.6214 ± 0.0425 | 0.6221 ± 0.0403 | +0.0008 |
+| Top-1 | 1 | 0.6183 ± 0.0522 | 0.6142 ± 0.0483 | −0.0042 | 0.6227 ± 0.0426 | 0.6134 ± 0.0415 | −0.0093 |
+| Majority | 3 | 0.6196 ± 0.0355 | 0.6071 ± 0.0264 | −0.0125 | 0.6151 ± 0.0294 | 0.5980 ± 0.0256 | −0.0170 |
+| Majority | 5 | 0.6117 ± 0.0525 | 0.6242 ± 0.0208 | +0.0125 | 0.6065 ± 0.0457 | 0.6170 ± 0.0194 | +0.0105 |
+| Majority | 7 | 0.6415 ± 0.0339 | 0.6081 ± 0.0440 | −0.0334 | 0.6364 ± 0.0341 | 0.5973 ± 0.0447 | −0.0392 |
+| Weighted | 3 | 0.6196 ± 0.0355 | 0.6071 ± 0.0264 | −0.0125 | 0.6151 ± 0.0294 | 0.5980 ± 0.0256 | −0.0170 |
+| Weighted | 5 | 0.6117 ± 0.0525 | 0.6198 ± 0.0315 | +0.0081 | 0.6075 ± 0.0463 | 0.6154 ± 0.0233 | +0.0079 |
+| Weighted | 7 | 0.6334 ± 0.0364 | 0.6041 ± 0.0488 | −0.0293 | 0.6284 ± 0.0364 | 0.5939 ± 0.0480 | −0.0345 |
 
-*Δ values are computed from unrounded means.*
+*Δ values are calculated from unrounded means.*
 
 **Key observations:**
 
-- **Top-1 performance:** Accuracy decreases by 0.0128 and Macro F1 by 0.0105, consistent with the observed multi-class discrimination regressions.
-- **Neighborhood voting:** All evaluated majority and weighted voting configurations improve over their corresponding baselines, despite weaker Top-1 performance.
-- **Largest relative improvement:** Both Majority and Weighted K=3 increase accuracy by 0.0217 and Macro F1 by 0.0230.
-- **Best experimental configuration:** Weighted K=7 achieves the highest Macro F1 (0.6221), but improves only marginally over its baseline (0.6214).
-- **Neighborhood size:** Relative gains generally decrease as K increases, suggesting that the descriptor's contribution may be more pronounced in smaller retrieval neighborhoods.
+- **Top-1 performance:** Accuracy decreases slightly (−0.0042), while macro F1 declines by 0.0093.
+- **K=3 voting:** Both majority and weighted voting regress, with macro F1 decreasing by 0.0170.
+- **K=5 voting:** Small improvements appear under both strategies, particularly Majority K=5 (Δ Macro F1 = +0.0105).
+- **K=7 voting:** Both strategies exhibit substantial regressions. Majority K=7 macro F1 decreases by 0.0392, while Weighted K=7 decreases by 0.0345.
+- **Best experimental macro F1:** Majority K=5 achieves 0.6170, remaining below the strongest baseline configuration (Majority K=7, 0.6364).
 
 ### 5.2 Voting Performance Assessment
 
-Radius augmentation improves neighborhood voting despite reducing Top-1 classification performance.
+Radius augmentation produces **configuration-dependent voting changes**, with limited improvements at K=5 but substantial regressions at K=7.
 
-The strongest relative improvement occurs at K=3, suggesting that changes in nearest-neighbor composition or ranking may benefit class aggregation. However, the underlying mechanism remains unverified without per-query or neighbor-level analysis.
+Under Weighted K=7, per-class performance changes are:
 
-Although voting improvements are consistently positive, the strongest baseline Macro F1 is only marginally exceeded.
+| Motif class | Δ Precision | Δ Recall | Δ F1 |
+|---|---:|---:|---:|
+| `eight_pointed_star` | −0.0192 | +0.0000 | −0.0117 |
+| `five_pointed_star` | +0.0000 | +0.0000 | +0.0000 |
+| `six_pointed_star` | +0.0000 | +0.0000 | +0.0000 |
+| `eight_petal_rosette` | −0.0576 | −0.0882 | −0.0704 |
+| `rosette_other` | −0.1071 | −0.0645 | −0.0845 |
+| `sunburst` | −0.0059 | −0.0541 | −0.0393 |
 
-**Assessment:** Radius shows greater promise through neighborhood voting than Top-1 discrimination, but its standalone contribution remains limited and requires further validation.
+The largest regressions occur for `rosette_other` (Δ F1 = −0.0845) and `eight_petal_rosette` (−0.0704). Eight-pointed-star F1 also decreases slightly despite unchanged recall.
+
+**Per-query prediction transitions (Hybrid α=0.25, Weighted K=7):**
+
+| Transition | Query crops |
+|---|---:|
+| Both correct | 143 |
+| Both wrong | 87 |
+| Rescued | 0 |
+| Regressed | 7 |
+
+Among the 237 evaluated queries, **seven previously correct predictions regress, while no previously incorrect predictions are corrected**. This produces a net loss of seven correctly classified crops.
+
+Regressions are distributed across:
+
+- `eight_petal_rosette`: 3 queries
+- `rosette_other`: 2 queries
+- `sunburst`: 2 queries
+
+No changes in prediction correctness occur for the three star classes under Weighted K=7.
+
+These results indicate that radius augmentation can alter neighborhood voting outcomes, but the observed changes predominantly degrade classification under the strongest baseline neighborhood size.
+
+**Assessment:** Radius shows limited positive effects at K=5, but its substantial K=7 regressions and absence of rescued predictions under Weighted K=7 do not support it as a standalone improvement for neighborhood voting.
 
 ## 6. Key Findings and Interpretation
 
-1. **Overall retrieval performance is mixed.** Radius augmentation produces small and inconsistent changes across hybrid configurations. At α=0.25, overall Hit@1 decreases by 0.0128, while geometry-only Hit@1 improves by 0.0252 but remains substantially below DINOv2-only performance.
+1. **Overall retrieval performance is mixed and configuration-dependent.** At Hybrid α=0.25, overall Hit@1 decreases slightly (0.6183 → 0.6142), while Hit@5 declines by 0.0170. Geometry-only Hit@1 improves by 0.0247, but its absolute performance remains substantially below DINOv2-only retrieval.
 
-2. **Eight-pointed-star candidate retrieval improves, but Top-1 discrimination does not.** Target Hit@5 increases across all nonzero geometric weights, with the largest gain at α=0.75 (+0.0541). However, at the primary Hybrid α=0.25 configuration, target Hit@1 decreases by 0.0182.
+2. **Eight-pointed-star retrieval and Top-1 discrimination show localized improvements.** At Hybrid α=0.25, target-class Hit@1 increases from 0.7079 to 0.7276 (+0.0197), while MRR improves by 0.0172. Under pooled Hybrid Top-1 classification, eight-pointed-star F1 increases from 0.6552 to 0.6667 (+0.0115), corresponding to one additional correct prediction among 54 queries. Target Hit@5 also improves at higher geometric weights, with the largest gain at α=0.75 (+0.0682).
 
-3. **Fine-grained Top-1 discrimination deteriorates.** Five of six motif classes exhibit F1 decreases, while `five_pointed_star` remains unchanged. The confusion-matrix delta shows three fewer correct predictions across 237 queries, including additional star and sunburst misclassifications as negative controls.
+3. **Multi-class Top-1 discrimination does not improve overall.** Pooled Macro F1 decreases from 0.6335 to 0.6261 (−0.0074). While `eight_pointed_star` and `five_pointed_star` improve slightly, `rosette_other` (−0.0307), `eight_petal_rosette` (−0.0206), and `six_pointed_star` (−0.0121) regress. The confusion-matrix delta shows one fewer correct Top-1 prediction across 237 queries.
 
-4. **Neighborhood voting provides consistent but limited improvements.** All evaluated Hybrid voting configurations improve relative to their corresponding baselines. K=3 yields the largest relative Macro F1 improvement (+0.0230), while the best absolute Macro F1 increases only marginally under Weighted K=7 (+0.0008). The mechanism behind these gains remains unverified.
+4. **Neighborhood voting shows substantial regressions at K=7.** Although Majority K=5 improves Macro F1 by 0.0105, Majority K=7 decreases by 0.0392 and Weighted K=7 decreases by 0.0345. Under Weighted K=7, seven previously correct predictions regress, with no rescued predictions. Improvements in target-class retrieval and Top-1 classification therefore do not translate into better neighborhood voting performance.
 
 ### Limitations
 
 These findings are exploratory development-set results from five artifact-grouped cross-validation folds. Multiple configurations were examined, and the observed improvements have not been established as statistically significant. The held-out test partition remains untouched.
 
-**Overall assessment:** The radial radius-ratio descriptor provides mixed retrieval performance, with improvements in eight-pointed-star Top-5 candidate retrieval and neighborhood voting, but weaker fine-grained Top-1 discrimination.
-The initial hypothesis is **not supported for Hybrid Top-1 fine-grained discrimination** and is **partially supported for target-class Top-5 retrieval and neighborhood voting**, with improvements dependent on geometric weighting and voting configuration.
-Radius captures relative radial indentation depth, a geometric property distinct from the angular peak breadth measured by pointedness. Its potential complementary value remains to be evaluated in combined-feature experiments.
+**Overall assessment:** The radial radius-ratio descriptor produces mixed retrieval and classification results, with localized improvements in eight-pointed-star retrieval and Top-1 discrimination but weaker overall multi-class performance and substantial regressions in K=7 neighborhood voting.
 
-**Decision:** Retain radius as a candidate for Phase B combined-feature ablations, but do not select it as a standalone improvement for the final v0.2 configuration.
+The initial hypothesis is **partially supported for eight-pointed-star retrieval and Top-1 discrimination**, but **not supported as a general improvement in fine-grained motif classification or neighborhood voting**.
+
+Radius captures relative radial indentation depth, a geometric property distinct from the angular peak breadth measured by pointedness. Whether this information provides complementary value when combined with other geometric descriptors remains unverified.
+
+**Decision:** Retain radius as a secondary candidate for Phase B combined-feature ablations, prioritizing radial peaks. Evaluate whether radius contributes additional eight-pointed-star discrimination without increasing rosette confusion or degrading neighborhood voting. Do not select it as a standalone improvement for the final v0.2 configuration.
