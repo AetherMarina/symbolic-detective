@@ -1,14 +1,29 @@
 {
+  "rejection_config": {
+    "title": "Baseline (DINOv2 Only, Maj K=3)",
+    "alpha": 0.0,
+    "strategy": "majority",
+    "k": 3,
+    "fallback": false,
+    "rejection_methods": [
+      "max_sim",
+      "weight_conf"
+    ]
+  },
+  "dev_extraction_failures": {
+    "dinov2": 0,
+    "shape": 0
+  },
   "max_sim": {
-    "threshold": 0.6977038974227299,
-    "calibration_trr": 0.88,
-    "calibration_frr": 0.32067510548523204,
-    "calibration_balanced_accuracy": 0.779662447257384
+    "threshold": 0.8331277370452881,
+    "calibration_trr": 0.9,
+    "calibration_frr": 0.2845188284518828,
+    "calibration_balanced_accuracy": 0.8077405857740586
   },
   "weight_conf": {
-    "threshold": 0.5670598525609368,
-    "calibration_trr": 0.72,
-    "calibration_frr": 0.3966244725738397,
-    "calibration_balanced_accuracy": 0.6616877637130801
+    "threshold": 0.673084176784414,
+    "calibration_trr": 0.8,
+    "calibration_frr": 0.506276150627615,
+    "calibration_balanced_accuracy": 0.6468619246861925
   }
 }

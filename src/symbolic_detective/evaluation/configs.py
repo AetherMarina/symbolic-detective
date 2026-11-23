@@ -72,5 +72,12 @@ EVALUATION_RETRIEVAL_CONFIGS = {
     },
 }
 
-# Calibrated on dev split, optimized for balanced accuracy
-# MAX_SIM_THRESHOLD = 0.6977038974227299
+# Post-evaluation engineering selection.
+# The original frozen Hybrid configuration remains unchanged for reproducibility of the v0.2 held-out experiment.
+SELECTED_INFERENCE_CONFIG = "dinov2_only"
+
+REJECTION_CONFIG = {
+    **EVALUATION_CLASSIFICATION_CONFIGS[SELECTED_INFERENCE_CONFIG],
+    "rejection_methods": ["max_sim", "weight_conf"],
+    "primary_rejection_method": "max_sim",
+}
