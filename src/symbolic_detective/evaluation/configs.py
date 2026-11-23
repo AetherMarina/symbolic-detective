@@ -30,7 +30,7 @@ INFERENCE_FALLBACK_CONFIG = {
 
 PRIMARY_EVALUATION_CONFIG = "hybrid_with_fallback"
 
-EVALUATION_CONFIGS = {
+EVALUATION_CLASSIFICATION_CONFIGS = {
     "dinov2_only": {
         "title": "Baseline (DINOv2 Only, Maj K=3)",
         "alpha": 0.0,
@@ -50,6 +50,24 @@ EVALUATION_CONFIGS = {
         "alpha": CLASSIFICATION_FROZEN_CONFIG["alpha"],
         "strategy": CLASSIFICATION_FROZEN_CONFIG["strategy"],
         "k": CLASSIFICATION_FROZEN_CONFIG["k"],
+        "fallback": True,
+    },
+}
+
+EVALUATION_RETRIEVAL_CONFIGS = {
+    "dinov2_only": {
+        "title": "Retrieval Baseline (DINOv2 Only)",
+        "alpha": 0.0,
+        "fallback": False,
+    },
+    "hybrid_without_fallback": {
+        "title": "Secondary: Hybrid Retrieval (No Fallback)",
+        "alpha": RETRIEVAL_FROZEN_CONFIG["alpha"],
+        "fallback": False,
+    },
+    "hybrid_with_fallback": {
+        "title": "Primary: Hybrid Retrieval (+ DINOv2 Fallback)",
+        "alpha": RETRIEVAL_FROZEN_CONFIG["alpha"],
         "fallback": True,
     },
 }

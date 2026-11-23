@@ -14,7 +14,8 @@ from symbolic_detective.evaluation.configs import (
     CLASSIFICATION_FROZEN_CONFIG,
     RETRIEVAL_FROZEN_CONFIG,
     INFERENCE_FALLBACK_CONFIG,
-    EVALUATION_CONFIGS,
+    EVALUATION_RETRIEVAL_CONFIGS,
+    EVALUATION_CLASSIFICATION_CONFIGS,
     PRIMARY_EVALUATION_CONFIG,
 )
 from symbolic_detective.evaluation.evaluation_metrics import build_confusion_matrix, calculate_metrics
@@ -167,7 +168,18 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
         if neg_dir.exists()
         else set()
     )
-    expected_query_aids = set(test_aids) - neg_test_aids
+    expected_query_aids = {
+        artifact_key_from_path(img)
+        for cls_dir in data_dir.iterdir()
+        if cls_dir.is_dir()
+           and cls_dir.name not in {"unclassified", "negative_control"}
+        for img in collect_images(cls_dir)
+        if artifact_key_from_path(img) in test_aids
+    }
+
+    overlapping_aids = neg_test_aids & query_aids
+    if overlapping_aids:
+        logger.warning(f"Artifacts present in both negative_control and target classes: {sorted(overlapping_aids)}")
 
     print(f"\nGallery (Dev corpus):        {len(gallery_scaled)} crops ({len(gallery_aids)} unique artifacts)")
     print(f"Queries (Test set):          {len(queries_scaled)} crops")
@@ -196,31 +208,20 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
 
     fallback_alpha = INFERENCE_FALLBACK_CONFIG["fallback_alpha"]
 
-    # 5A. Retrieval Evaluation Setup (independent of voting strategy)
-    retrieval_models = {
-        "dinov2_only": {
-            "title": "Retrieval Baseline (DINOv2 Only)",
-            "alpha": 0.0,
-            "fallback": False,
-            "h1": [], "h5": [], "mrr": [], "fallback_count": 0,
-        },
-        "hybrid_without_fallback": {
-            "title": "Secondary: Hybrid Retrieval (No Fallback)",
-            "alpha": RETRIEVAL_FROZEN_CONFIG["alpha"],
-            "fallback": False,
-            "h1": [], "h5": [], "mrr": [], "fallback_count": 0,
-        },
-        "hybrid_with_fallback": {
-            "title": "Primary: Hybrid Retrieval (+ DINOv2 Fallback)",
-            "alpha": RETRIEVAL_FROZEN_CONFIG["alpha"],
-            "fallback": True,
-            "h1": [], "h5": [], "mrr": [], "fallback_count": 0,
-        },
-    }
+    # 5A. Retrieval Evaluation Setup (from EVALUATION_RETRIEVAL_CONFIGS)
+    retrieval_models = {}
+    for mode_name, cfg in EVALUATION_RETRIEVAL_CONFIGS.items():
+        retrieval_models[mode_name] = {
+            **cfg,
+            "h1": [],
+            "h5": [],
+            "mrr": [],
+            "fallback_count": 0,
+        }
 
-    # 5B. Classification Evaluation Setup (from EVALUATION_CONFIGS)
+    # 5B. Classification Evaluation Setup (from EVALUATION_CLASSIFICATION_CONFIGS)
     classification_models = {}
-    for mode_name, cfg in EVALUATION_CONFIGS.items():
+    for mode_name, cfg in EVALUATION_CLASSIFICATION_CONFIGS.items():
         classification_models[mode_name] = {
             **cfg,
             "y_pred": [],
@@ -342,7 +343,7 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
     print("--- 1. Held-out Retrieval Performance (Independent Ranking) ---")
     print(f"{'Configuration':<46} | {'Alpha':<5} | {'Hit@1':<8} | {'Hit@5':<8} | {'MRR':<8} | {'Fallbacks':<10}")
     print("-" * 98)
-    for mode_name in ["dinov2_only", "hybrid_without_fallback", "hybrid_with_fallback"]:
+    for mode_name in EVALUATION_RETRIEVAL_CONFIGS:
         r = retrieval_models[mode_name]
         fb_str = f"{r['fallback_count']}/{total_queries}" if r["fallback"] else "-"
         print(
@@ -354,7 +355,7 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
     print("\n--- 2. Held-out Classification Performance (Voting) ---")
     print(f"{'Configuration':<46} | {'Alpha':<5} | {'K':<3} | {'Accuracy':<8} | {'Macro F1':<8} | {'Fallbacks':<10}")
     print("-" * 94)
-    for mode_name in ["dinov2_only", "hybrid_without_fallback", "hybrid_with_fallback"]:
+    for mode_name in EVALUATION_CLASSIFICATION_CONFIGS:
         c = classification_models[mode_name]
         fb_str = f"{c['fallback_count']}/{total_queries}" if c["fallback"] else "-"
         print(
