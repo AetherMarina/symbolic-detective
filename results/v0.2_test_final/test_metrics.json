@@ -1,9 +1,18 @@
 {
+  "split_file": "v0.2_split.json",
   "primary_configuration": "hybrid_with_fallback",
   "secondary_configuration": "hybrid_without_fallback",
   "total_test_queries": 61,
   "unique_test_query_artifacts": 54,
   "expected_non_ood_test_artifacts": 54,
+  "query_class_distribution": {
+    "eight_petal_rosette": 9,
+    "eight_pointed_star": 12,
+    "five_pointed_star": 11,
+    "rosette_other": 9,
+    "six_pointed_star": 9,
+    "sunburst": 11
+  },
   "extraction_failures": {
     "dinov2": 0,
     "shape_cls": 0,

@@ -1,0 +1,3962 @@
+[
+  {
+    "query_id": "eight_petal_rosette\\254779_primary_occ_01.jpg",
+    "artifact_id": "254779",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "452791",
+        "class": "eight_pointed_star",
+        "sim": 0.6874527345977277
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6732058657696017
+      },
+      {
+        "aid": "2911",
+        "class": "sunburst",
+        "sim": 0.6709716692780847
+      },
+      {
+        "aid": "247177",
+        "class": "negative_control",
+        "sim": 0.6604358890579812
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6577365136339474
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6577128125970283
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.656091159379125
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\383969_primary_occ_01.jpg",
+    "artifact_id": "383969",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.670359059128541
+      },
+      {
+        "aid": "323973",
+        "class": "rosette_other",
+        "sim": 0.6677406816509773
+      },
+      {
+        "aid": "682963",
+        "class": "eight_pointed_star",
+        "sim": 0.6650743946562131
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.6642198959141735
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6625894734818362
+      },
+      {
+        "aid": "549236",
+        "class": "negative_control",
+        "sim": 0.6548481444683982
+      },
+      {
+        "aid": "452893",
+        "class": "six_pointed_star",
+        "sim": 0.6513556513734459
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\39989_primary_occ_01.jpg",
+    "artifact_id": "39989",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.7491971037364319
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.7478834155933931
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7426434569698601
+      },
+      {
+        "aid": "456088",
+        "class": "rosette_other",
+        "sim": 0.7194250147452658
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7150894852085437
+      },
+      {
+        "aid": "256852",
+        "class": "eight_petal_rosette",
+        "sim": 0.7129710242536843
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.7089428945459875
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\40765_primary_occ_01.jpg",
+    "artifact_id": "40765",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.704695706318554
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.6996138976119475
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.6905361747366082
+      },
+      {
+        "aid": "194653",
+        "class": "eight_petal_rosette",
+        "sim": 0.6888154532676201
+      },
+      {
+        "aid": "324330",
+        "class": "rosette_other",
+        "sim": 0.6886797571252126
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6886219780397902
+      },
+      {
+        "aid": "29160",
+        "class": "eight_pointed_star",
+        "sim": 0.6857119019930851
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\464017_primary_occ_01.jpg",
+    "artifact_id": "464017",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6121297576089062
+      },
+      {
+        "aid": "europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_865523",
+        "class": "eight_pointed_star",
+        "sim": 0.6054626835365663
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.6030937855038966
+      },
+      {
+        "aid": "194653",
+        "class": "eight_petal_rosette",
+        "sim": 0.6023471342013307
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6013156777635916
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.5965302936472301
+      },
+      {
+        "aid": "545928",
+        "class": "five_pointed_star",
+        "sim": 0.5939857344810144
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\464237_primary_occ_01.jpg",
+    "artifact_id": "464237",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "29144",
+        "class": "eight_pointed_star",
+        "sim": 0.6937418158938755
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6838798076605698
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6826046147850698
+      },
+      {
+        "aid": "446104",
+        "class": "eight_petal_rosette",
+        "sim": 0.676942867907778
+      },
+      {
+        "aid": "653024",
+        "class": "eight_pointed_star",
+        "sim": 0.6737834077325386
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.6716140608432294
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.6707875175001761
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\464837_primary_occ_01.jpg",
+    "artifact_id": "464837",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.7438358564679776
+      },
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.7361193902264764
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.7022341172895006
+      },
+      {
+        "aid": "324411",
+        "class": "eight_petal_rosette",
+        "sim": 0.6853768006237538
+      },
+      {
+        "aid": "241735",
+        "class": "eight_petal_rosette",
+        "sim": 0.6849687692015244
+      },
+      {
+        "aid": "325201",
+        "class": "rosette_other",
+        "sim": 0.682857055499385
+      },
+      {
+        "aid": "241734",
+        "class": "eight_petal_rosette",
+        "sim": 0.6821082147252738
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\464841_primary_occ_01.jpg",
+    "artifact_id": "464841",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783",
+        "class": "eight_petal_rosette",
+        "sim": 0.6781331618984617
+      },
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.6737949723921723
+      },
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.6612538507934287
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6587490434323537
+      },
+      {
+        "aid": "25506",
+        "class": "six_pointed_star",
+        "sim": 0.6511651232351161
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.6468268919054342
+      },
+      {
+        "aid": "246095",
+        "class": "rosette_other",
+        "sim": 0.6431784706514421
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\465340_primary_occ_01.jpg",
+    "artifact_id": "465340",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.6963507293137663
+      },
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.6746531550032976
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6708146806946588
+      },
+      {
+        "aid": "europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783",
+        "class": "eight_petal_rosette",
+        "sim": 0.6681091145899087
+      },
+      {
+        "aid": "246095",
+        "class": "rosette_other",
+        "sim": 0.6625047033314021
+      },
+      {
+        "aid": "324411",
+        "class": "eight_petal_rosette",
+        "sim": 0.6497695516745036
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.6465964848749228
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\467121_primary_occ_01.jpg",
+    "artifact_id": "467121",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.6702507265901952
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.6268550532850774
+      },
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.6247921739337601
+      },
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.622232003528497
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.618567825266441
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6184502285375859
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6108021662226243
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\467189_primary_occ_01.jpg",
+    "artifact_id": "467189",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.7679168128553608
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.730250384979846
+      },
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.7296973538371518
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.7026567412296373
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.7015536394436235
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6957080296837768
+      },
+      {
+        "aid": "186246",
+        "class": "eight_pointed_star",
+        "sim": 0.690850276550443
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\503932_primary_occ_01.jpg",
+    "artifact_id": "503932",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.7048707523740287
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.6761836704463537
+      },
+      {
+        "aid": "219357",
+        "class": "sunburst",
+        "sim": 0.6661793928505784
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6621628369138388
+      },
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.6615569203048257
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6572837672969167
+      },
+      {
+        "aid": "642980",
+        "class": "sunburst",
+        "sim": 0.6505971172534085
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\550859_primary_occ_01.jpg",
+    "artifact_id": "550859",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.6861375918925545
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6783498420342299
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.6768149955270151
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6760779711209095
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6745270374560205
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.673439466363331
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.664390323048055
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\65011_primary_occ_01.jpg",
+    "artifact_id": "65011",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.73142307642909
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.7295273507803546
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.7084654507415671
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.7084053522501588
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.705687320736257
+      },
+      {
+        "aid": "256852",
+        "class": "eight_petal_rosette",
+        "sim": 0.7045776908367702
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6999690515531856
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\67825_primary_occ_01.jpg",
+    "artifact_id": "67825",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.7381257339136267
+      },
+      {
+        "aid": "458739",
+        "class": "eight_petal_rosette",
+        "sim": 0.7298326916563111
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6904137246421562
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.6768116196936919
+      },
+      {
+        "aid": "67301",
+        "class": "sunburst",
+        "sim": 0.6607716162175395
+      },
+      {
+        "aid": "europeana_2021802_LIMIS_1145533846",
+        "class": "five_pointed_star",
+        "sim": 0.6506553890931862
+      },
+      {
+        "aid": "448531",
+        "class": "eight_petal_rosette",
+        "sim": 0.6479983538128748
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\710784_primary_occ_01.jpg",
+    "artifact_id": "710784",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.6943903484284988
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6700121061959246
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.6695370609141783
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6650882192370511
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.665044175978281
+      },
+      {
+        "aid": "453400",
+        "class": "rosette_other",
+        "sim": 0.652548858988895
+      },
+      {
+        "aid": "682963",
+        "class": "eight_pointed_star",
+        "sim": 0.6508598928637227
+      }
+    ]
+  },
+  {
+    "query_id": "eight_petal_rosette\\710784_primary_occ_02.jpg",
+    "artifact_id": "710784",
+    "true_class": "eight_petal_rosette",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.7009333252854251
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6765479838775839
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6575865176381642
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6572422239436764
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.6555877067828982
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.6553087707318104
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6466999137125121
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\16294_primary_occ_01.jpg",
+    "artifact_id": "16294",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "13902",
+        "class": "eight_pointed_star",
+        "sim": 0.7157922816131483
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_843312",
+        "class": "eight_pointed_star",
+        "sim": 0.710980464730086
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.6831523414018478
+      },
+      {
+        "aid": "13906",
+        "class": "eight_pointed_star",
+        "sim": 0.67624690769333
+      },
+      {
+        "aid": "452817",
+        "class": "six_pointed_star",
+        "sim": 0.6624736741794894
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.6478271497035842
+      },
+      {
+        "aid": "854569",
+        "class": "eight_pointed_star",
+        "sim": 0.6466991978594633
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\2922_primary_occ_01.jpg",
+    "artifact_id": "2922",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "29144",
+        "class": "eight_pointed_star",
+        "sim": 0.7231714075950428
+      },
+      {
+        "aid": "452791",
+        "class": "eight_pointed_star",
+        "sim": 0.7163174729739001
+      },
+      {
+        "aid": "13902",
+        "class": "eight_pointed_star",
+        "sim": 0.7148334880990158
+      },
+      {
+        "aid": "653024",
+        "class": "eight_pointed_star",
+        "sim": 0.71416103518067
+      },
+      {
+        "aid": "europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696",
+        "class": "five_pointed_star",
+        "sim": 0.712159834804134
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.7077357620156584
+      },
+      {
+        "aid": "13623",
+        "class": "eight_pointed_star",
+        "sim": 0.7055105496246236
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\308079_primary_occ_01.jpg",
+    "artifact_id": "308079",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "448531",
+        "class": "eight_petal_rosette",
+        "sim": 0.7062802261345152
+      },
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.6996440369300119
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6882138793306074
+      },
+      {
+        "aid": "13623",
+        "class": "eight_pointed_star",
+        "sim": 0.6864209246506836
+      },
+      {
+        "aid": "22318",
+        "class": "five_pointed_star",
+        "sim": 0.6851338399617478
+      },
+      {
+        "aid": "458739",
+        "class": "eight_petal_rosette",
+        "sim": 0.6578356929002603
+      },
+      {
+        "aid": "europeana_2021802_LIMIS_1145533846",
+        "class": "five_pointed_star",
+        "sim": 0.6558546381663442
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\308120_primary_occ_01.jpg",
+    "artifact_id": "308120",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2021802_LIMIS_1145533846",
+        "class": "five_pointed_star",
+        "sim": 0.724042574693113
+      },
+      {
+        "aid": "13906",
+        "class": "eight_pointed_star",
+        "sim": 0.71455681344957
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.7100300848235216
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.7035935377385977
+      },
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.6873464795018495
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6853135263864486
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.678438211105265
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\308120_primary_occ_02.jpg",
+    "artifact_id": "308120",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.7307815403409228
+      },
+      {
+        "aid": "europeana_2021802_LIMIS_1145533846",
+        "class": "five_pointed_star",
+        "sim": 0.720373638134669
+      },
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.7199741771903044
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.6979427536051007
+      },
+      {
+        "aid": "13623",
+        "class": "eight_pointed_star",
+        "sim": 0.6896887622118939
+      },
+      {
+        "aid": "551503",
+        "class": "five_pointed_star",
+        "sim": 0.6872017948593244
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.6838181145037409
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\445273_primary_occ_01.jpg",
+    "artifact_id": "445273",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "25506",
+        "class": "six_pointed_star",
+        "sim": 0.7124299782825563
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.691433196352052
+      },
+      {
+        "aid": "445067",
+        "class": "six_pointed_star",
+        "sim": 0.6841729185578446
+      },
+      {
+        "aid": "452791",
+        "class": "eight_pointed_star",
+        "sim": 0.677062154846827
+      },
+      {
+        "aid": "452817",
+        "class": "six_pointed_star",
+        "sim": 0.67312310146209
+      },
+      {
+        "aid": "445072",
+        "class": "six_pointed_star",
+        "sim": 0.6548982171347759
+      },
+      {
+        "aid": "326849",
+        "class": "eight_pointed_star",
+        "sim": 0.6496854870240644
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\447168_primary_occ_01.jpg",
+    "artifact_id": "447168",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.7605388341368154
+      },
+      {
+        "aid": "europeana_15502_MK_GR_6984",
+        "class": "eight_pointed_star",
+        "sim": 0.687729790530963
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_153903",
+        "class": "five_pointed_star",
+        "sim": 0.6858683400600268
+      },
+      {
+        "aid": "445072",
+        "class": "six_pointed_star",
+        "sim": 0.6847843002888039
+      },
+      {
+        "aid": "25506",
+        "class": "six_pointed_star",
+        "sim": 0.6598776587374788
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.6508828749598075
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6487265095762123
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\449599_primary_occ_01.jpg",
+    "artifact_id": "449599",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7424456233715288
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.734988530264816
+      },
+      {
+        "aid": "545928",
+        "class": "five_pointed_star",
+        "sim": 0.7177769237302836
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.703475307081129
+      },
+      {
+        "aid": "456088",
+        "class": "rosette_other",
+        "sim": 0.7022042362484193
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.7021334619029056
+      },
+      {
+        "aid": "550248",
+        "class": "five_pointed_star",
+        "sim": 0.695840800000634
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\814560_primary_occ_01.jpg",
+    "artifact_id": "814560",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "13902",
+        "class": "eight_pointed_star",
+        "sim": 0.7604070559804497
+      },
+      {
+        "aid": "13906",
+        "class": "eight_pointed_star",
+        "sim": 0.7347917794020618
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_843312",
+        "class": "eight_pointed_star",
+        "sim": 0.7335044076943288
+      },
+      {
+        "aid": "854569",
+        "class": "eight_pointed_star",
+        "sim": 0.7010230872531985
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.6857275712252007
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.6839682864175332
+      },
+      {
+        "aid": "13620",
+        "class": "eight_pointed_star",
+        "sim": 0.6834652115132329
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\855674_primary_occ_01.jpg",
+    "artifact_id": "855674",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "13620",
+        "class": "eight_pointed_star",
+        "sim": 0.7664598477626008
+      },
+      {
+        "aid": "854569",
+        "class": "eight_pointed_star",
+        "sim": 0.7091585773883077
+      },
+      {
+        "aid": "13902",
+        "class": "eight_pointed_star",
+        "sim": 0.6775451354522385
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.6651804786860144
+      },
+      {
+        "aid": "europeana_15502_MK_GR_6984",
+        "class": "eight_pointed_star",
+        "sim": 0.6623875605349264
+      },
+      {
+        "aid": "13906",
+        "class": "eight_pointed_star",
+        "sim": 0.6578513155184416
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.6528610317684793
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\909995_primary_occ_01.jpg",
+    "artifact_id": "909995",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2022502__KAMRA_267099",
+        "class": "five_pointed_star",
+        "sim": 0.6812679343386688
+      },
+      {
+        "aid": "659646",
+        "class": "eight_pointed_star",
+        "sim": 0.677266875077324
+      },
+      {
+        "aid": "27901",
+        "class": "five_pointed_star",
+        "sim": 0.6768218007726534
+      },
+      {
+        "aid": "557847",
+        "class": "five_pointed_star",
+        "sim": 0.6714374921509909
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.6703319836518529
+      },
+      {
+        "aid": "europeana_2022502__KAMRA_267105",
+        "class": "five_pointed_star",
+        "sim": 0.6625125277567097
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_843312",
+        "class": "eight_pointed_star",
+        "sim": 0.6611033204879647
+      }
+    ]
+  },
+  {
+    "query_id": "eight_pointed_star\\941902_primary_occ_01.jpg",
+    "artifact_id": "941902",
+    "true_class": "eight_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_89_item_35PQX4WDUUBJHABTRZ6QCDK73DAXEXHT",
+        "class": "five_pointed_star",
+        "sim": 0.5791184917385476
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.5781420430284666
+      },
+      {
+        "aid": "452817",
+        "class": "six_pointed_star",
+        "sim": 0.5766586718246672
+      },
+      {
+        "aid": "europeana_2058632_df089c07_7a6a_8c31_bd8f_a85bf19a3f03_media_a3748c78_7263_025e_a404_287b6b0e5ea8",
+        "class": "five_pointed_star",
+        "sim": 0.5753095621454754
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.5742910316693295
+      },
+      {
+        "aid": "682963",
+        "class": "eight_pointed_star",
+        "sim": 0.5688110553102553
+      },
+      {
+        "aid": "445072",
+        "class": "six_pointed_star",
+        "sim": 0.5678831274132662
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\463214_primary_occ_01.jpg",
+    "artifact_id": "463214",
+    "true_class": "five_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "29160",
+        "class": "eight_pointed_star",
+        "sim": 0.7728774874892036
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.7635421392208436
+      },
+      {
+        "aid": "29144",
+        "class": "eight_pointed_star",
+        "sim": 0.7441171157414423
+      },
+      {
+        "aid": "325627",
+        "class": "eight_pointed_star",
+        "sim": 0.7425884298599909
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.7215834322390025
+      },
+      {
+        "aid": "667458",
+        "class": "eight_pointed_star",
+        "sim": 0.7130955577114759
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.70438571501815
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\463565_primary_occ_01.jpg",
+    "artifact_id": "463565",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.6997436531370518
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6944344824912918
+      },
+      {
+        "aid": "327227",
+        "class": "eight_pointed_star",
+        "sim": 0.6771302323712869
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6709685544179386
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6685409002840448
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.6677203340316047
+      },
+      {
+        "aid": "29160",
+        "class": "eight_pointed_star",
+        "sim": 0.6630803659628824
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\467946_primary_occ_01.jpg",
+    "artifact_id": "467946",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "252560",
+        "class": "eight_pointed_star",
+        "sim": 0.6711397426574177
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6670596336653439
+      },
+      {
+        "aid": "544559",
+        "class": "five_pointed_star",
+        "sim": 0.6632128672689787
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6542142507160515
+      },
+      {
+        "aid": "544560",
+        "class": "five_pointed_star",
+        "sim": 0.6510147849655644
+      },
+      {
+        "aid": "587619",
+        "class": "five_pointed_star",
+        "sim": 0.6484149067959446
+      },
+      {
+        "aid": "europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0",
+        "class": "six_pointed_star",
+        "sim": 0.6480732222244212
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\467946_primary_occ_02.jpg",
+    "artifact_id": "467946",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6669374666505601
+      },
+      {
+        "aid": "544559",
+        "class": "five_pointed_star",
+        "sim": 0.6651515045221024
+      },
+      {
+        "aid": "252560",
+        "class": "eight_pointed_star",
+        "sim": 0.6450775898094562
+      },
+      {
+        "aid": "554677",
+        "class": "five_pointed_star",
+        "sim": 0.6434514761405472
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6423668371184804
+      },
+      {
+        "aid": "551503",
+        "class": "five_pointed_star",
+        "sim": 0.64104692025831
+      },
+      {
+        "aid": "544560",
+        "class": "five_pointed_star",
+        "sim": 0.6408564917850874
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\502293_primary_occ_01.jpg",
+    "artifact_id": "502293",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.7274483756152967
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.7120256646482859
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6941739712987712
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.6937762316607652
+      },
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.6890372441994149
+      },
+      {
+        "aid": "325627",
+        "class": "eight_pointed_star",
+        "sim": 0.6812155168527549
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.6773397123720409
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\504623_primary_occ_01.jpg",
+    "artifact_id": "504623",
+    "true_class": "five_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.6101095576111528
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.5999857247283514
+      },
+      {
+        "aid": "europeana_318_marc_nli_004009657",
+        "class": "six_pointed_star",
+        "sim": 0.5978962849805085
+      },
+      {
+        "aid": "6058",
+        "class": "five_pointed_star",
+        "sim": 0.5968139056631003
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.5927009849334512
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.5873261284461184
+      },
+      {
+        "aid": "europeana_318_marc_nli_004023266",
+        "class": "six_pointed_star",
+        "sim": 0.5848047413436748
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\549494_primary_occ_01.jpg",
+    "artifact_id": "549494",
+    "true_class": "five_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_15502_MK_R__343",
+        "class": "eight_pointed_star",
+        "sim": 0.7396448404405124
+      },
+      {
+        "aid": "550248",
+        "class": "five_pointed_star",
+        "sim": 0.7227840600303135
+      },
+      {
+        "aid": "327228",
+        "class": "eight_pointed_star",
+        "sim": 0.7083960578442685
+      },
+      {
+        "aid": "327227",
+        "class": "eight_pointed_star",
+        "sim": 0.7065713528624274
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.7042731237679074
+      },
+      {
+        "aid": "europeana_15502_MK_9813a",
+        "class": "five_pointed_star",
+        "sim": 0.6972107498992927
+      },
+      {
+        "aid": "europeana_15502_MK_R__55462",
+        "class": "eight_pointed_star",
+        "sim": 0.6939910430492902
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\65933_primary_occ_01.jpg",
+    "artifact_id": "65933",
+    "true_class": "five_pointed_star",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "448531",
+        "class": "eight_petal_rosette",
+        "sim": 0.7143680911275386
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.7088248899983788
+      },
+      {
+        "aid": "454609",
+        "class": "eight_petal_rosette",
+        "sim": 0.7023863337677433
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.6873358370357325
+      },
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.6803844186778263
+      },
+      {
+        "aid": "458739",
+        "class": "eight_petal_rosette",
+        "sim": 0.6710638888233859
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6595657918483643
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\700485_primary_occ_01.jpg",
+    "artifact_id": "700485",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.6885837139539921
+      },
+      {
+        "aid": "240285",
+        "class": "negative_control",
+        "sim": 0.657510998362423
+      },
+      {
+        "aid": "452893",
+        "class": "six_pointed_star",
+        "sim": 0.6567759126450987
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.6460250076276267
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6439927774904209
+      },
+      {
+        "aid": "europeana_89_item_35PQX4WDUUBJHABTRZ6QCDK73DAXEXHT",
+        "class": "five_pointed_star",
+        "sim": 0.6412746695094247
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6397313500438957
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\923336_primary_occ_01.jpg",
+    "artifact_id": "923336",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.6802612080091323
+      },
+      {
+        "aid": "33779",
+        "class": "five_pointed_star",
+        "sim": 0.6758137589345293
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6541623716820657
+      },
+      {
+        "aid": "321628",
+        "class": "eight_pointed_star",
+        "sim": 0.6509092742310855
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6441107361161849
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6438658235401367
+      },
+      {
+        "aid": "323757",
+        "class": "eight_pointed_star",
+        "sim": 0.6399867146796296
+      }
+    ]
+  },
+  {
+    "query_id": "five_pointed_star\\923336_primary_occ_02.jpg",
+    "artifact_id": "923336",
+    "true_class": "five_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "33779",
+        "class": "five_pointed_star",
+        "sim": 0.7065125575704259
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.703839960263462
+      },
+      {
+        "aid": "222169",
+        "class": "eight_pointed_star",
+        "sim": 0.7006632929641501
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.6910685657919023
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6896318727232447
+      },
+      {
+        "aid": "327228",
+        "class": "eight_pointed_star",
+        "sim": 0.6885334894255271
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_153903",
+        "class": "five_pointed_star",
+        "sim": 0.6828434529406435
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\323531_primary_occ_01.jpg",
+    "artifact_id": "323531",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "256852",
+        "class": "eight_petal_rosette",
+        "sim": 0.7545056762722309
+      },
+      {
+        "aid": "241382",
+        "class": "eight_petal_rosette",
+        "sim": 0.7523814893319914
+      },
+      {
+        "aid": "241734",
+        "class": "eight_petal_rosette",
+        "sim": 0.7464147940625694
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7421985765850331
+      },
+      {
+        "aid": "241735",
+        "class": "eight_petal_rosette",
+        "sim": 0.7345609947817768
+      },
+      {
+        "aid": "241612",
+        "class": "eight_petal_rosette",
+        "sim": 0.7301383369534353
+      },
+      {
+        "aid": "324330",
+        "class": "rosette_other",
+        "sim": 0.7252954906239434
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\324781_primary_occ_01.jpg",
+    "artifact_id": "324781",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.7531870340939639
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.6875407481300414
+      },
+      {
+        "aid": "322352",
+        "class": "eight_pointed_star",
+        "sim": 0.6659987924234902
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6634550751802872
+      },
+      {
+        "aid": "327227",
+        "class": "eight_pointed_star",
+        "sim": 0.6595556177102901
+      },
+      {
+        "aid": "327228",
+        "class": "eight_pointed_star",
+        "sim": 0.6588530505676682
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6585172973636313
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\325561_primary_occ_01.jpg",
+    "artifact_id": "325561",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.7367838460160606
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6967909376424051
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6932894670615248
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6709581497182835
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6573469112001178
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.6449009326634763
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6420750829101024
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\325561_primary_occ_02.jpg",
+    "artifact_id": "325561",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.776467671482002
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6745382376387627
+      },
+      {
+        "aid": "194653",
+        "class": "eight_petal_rosette",
+        "sim": 0.6533934752433381
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6508088897555556
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.6440701333200173
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.637560273849665
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6363902691335048
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\326869_primary_occ_01.jpg",
+    "artifact_id": "326869",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.7449514934317295
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.7229344428445668
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.722594909194152
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7145281986681554
+      },
+      {
+        "aid": "europeana_199_item_36CUH2COXBD6RVAYPOYSGA7BZP66XU7P",
+        "class": "five_pointed_star",
+        "sim": 0.7094409624129042
+      },
+      {
+        "aid": "194653",
+        "class": "eight_petal_rosette",
+        "sim": 0.7015088193175566
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7010042444398381
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\327819_primary_occ_03.jpg",
+    "artifact_id": "327819",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.6774877875429507
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6748332623655235
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.6633970012829132
+      },
+      {
+        "aid": "39341",
+        "class": "eight_petal_rosette",
+        "sim": 0.6556512336219008
+      },
+      {
+        "aid": "558991",
+        "class": "sunburst",
+        "sim": 0.6551799268997497
+      },
+      {
+        "aid": "252144",
+        "class": "sunburst",
+        "sim": 0.6471489115448305
+      },
+      {
+        "aid": "322552",
+        "class": "eight_pointed_star",
+        "sim": 0.6409944520169284
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\328745_primary_occ_01.jpg",
+    "artifact_id": "328745",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324330",
+        "class": "rosette_other",
+        "sim": 0.7884931815173738
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.7754969891808945
+      },
+      {
+        "aid": "322613",
+        "class": "rosette_other",
+        "sim": 0.75342194895942
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7522930207453955
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.7452163295591782
+      },
+      {
+        "aid": "322488",
+        "class": "rosette_other",
+        "sim": 0.74157506797858
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7356543065885583
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\328745_primary_occ_02.jpg",
+    "artifact_id": "328745",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.8027775614395954
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.77499573593944
+      },
+      {
+        "aid": "251816",
+        "class": "eight_petal_rosette",
+        "sim": 0.7720151559722794
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7499301312254157
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7374100611651726
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7334918575507466
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.7307664185019486
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\444540_primary_occ_01.jpg",
+    "artifact_id": "444540",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.7941930018437948
+      },
+      {
+        "aid": "241735",
+        "class": "eight_petal_rosette",
+        "sim": 0.7724832879981219
+      },
+      {
+        "aid": "324411",
+        "class": "eight_petal_rosette",
+        "sim": 0.7395766847535684
+      },
+      {
+        "aid": "194653",
+        "class": "eight_petal_rosette",
+        "sim": 0.7378742230756544
+      },
+      {
+        "aid": "241734",
+        "class": "eight_petal_rosette",
+        "sim": 0.7330149800190107
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.7293048345139819
+      },
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.7239216116520619
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\444540_primary_occ_02.jpg",
+    "artifact_id": "444540",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.7632976929064988
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.7180781967747778
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7143912442410633
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.7106278109601248
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.7087875348280996
+      },
+      {
+        "aid": "europeana_2048221_europeana_fashion_153903",
+        "class": "five_pointed_star",
+        "sim": 0.7084457918102923
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.7077200101893197
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\468520_primary_occ_01.jpg",
+    "artifact_id": "468520",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.7464793845796938
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.7454642781028152
+      },
+      {
+        "aid": "452791",
+        "class": "eight_pointed_star",
+        "sim": 0.7415549291693592
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.7397558882962645
+      },
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.7365820227003664
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.735617177104186
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.7350595796040633
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\468658_primary_occ_01.jpg",
+    "artifact_id": "468658",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.7700054669430882
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.7292016507091782
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.7208451822160975
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7203625785004589
+      },
+      {
+        "aid": "327547",
+        "class": "rosette_other",
+        "sim": 0.713666044131066
+      },
+      {
+        "aid": "4636",
+        "class": "eight_petal_rosette",
+        "sim": 0.7118581358120408
+      },
+      {
+        "aid": "324609",
+        "class": "rosette_other",
+        "sim": 0.7089071994478805
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\547570_primary_occ_01.jpg",
+    "artifact_id": "547570",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.6885614995813546
+      },
+      {
+        "aid": "241734",
+        "class": "eight_petal_rosette",
+        "sim": 0.6787814965919401
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.6774845690785437
+      },
+      {
+        "aid": "241735",
+        "class": "eight_petal_rosette",
+        "sim": 0.6747967575107418
+      },
+      {
+        "aid": "241382",
+        "class": "eight_petal_rosette",
+        "sim": 0.6651206993114358
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.6650743862170088
+      },
+      {
+        "aid": "327547",
+        "class": "rosette_other",
+        "sim": 0.66442555978243
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\559079_primary_occ_01.jpg",
+    "artifact_id": "559079",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.709483567291268
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6967239776833108
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.684904937214361
+      },
+      {
+        "aid": "322488",
+        "class": "rosette_other",
+        "sim": 0.684132874477868
+      },
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.681351229350665
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.67784916667963
+      },
+      {
+        "aid": "323973",
+        "class": "rosette_other",
+        "sim": 0.6744313086650938
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\652168_primary_occ_01.jpg",
+    "artifact_id": "652168",
+    "true_class": "rosette_other",
+    "predicted_class": "rosette_other",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.7541437151353138
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7439942415833783
+      },
+      {
+        "aid": "322488",
+        "class": "rosette_other",
+        "sim": 0.7264444653584998
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7251794344700395
+      },
+      {
+        "aid": "322617",
+        "class": "eight_petal_rosette",
+        "sim": 0.7245256172073802
+      },
+      {
+        "aid": "323973",
+        "class": "rosette_other",
+        "sim": 0.7187029844239798
+      },
+      {
+        "aid": "322613",
+        "class": "rosette_other",
+        "sim": 0.7161229337014952
+      }
+    ]
+  },
+  {
+    "query_id": "rosette_other\\660344_primary_occ_01.jpg",
+    "artifact_id": "660344",
+    "true_class": "rosette_other",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.6954900243767157
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.6811162375511463
+      },
+      {
+        "aid": "europeana_2020738_3DICONS_8311",
+        "class": "eight_petal_rosette",
+        "sim": 0.6770462139102972
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.671202839635354
+      },
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.6579052929879147
+      },
+      {
+        "aid": "452893",
+        "class": "six_pointed_star",
+        "sim": 0.6550139568053885
+      },
+      {
+        "aid": "682963",
+        "class": "eight_pointed_star",
+        "sim": 0.649043921967497
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\287737_primary_occ_01.jpg",
+    "artifact_id": "287737",
+    "true_class": "six_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_318_marc_nli_004009657",
+        "class": "six_pointed_star",
+        "sim": 0.685088563008069
+      },
+      {
+        "aid": "europeana_318_marc_nli_004023266",
+        "class": "six_pointed_star",
+        "sim": 0.6652881429951171
+      },
+      {
+        "aid": "europeana_2022502__KAMRA_267105",
+        "class": "five_pointed_star",
+        "sim": 0.6632793884576069
+      },
+      {
+        "aid": "33779",
+        "class": "five_pointed_star",
+        "sim": 0.6594720405039944
+      },
+      {
+        "aid": "europeana_318_marc_nli_004023265",
+        "class": "six_pointed_star",
+        "sim": 0.6584467279783293
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6576621289293526
+      },
+      {
+        "aid": "europeana_89_item_MBCHJBNFV5QNUAKOXSET4ZPUOVETST4K",
+        "class": "six_pointed_star",
+        "sim": 0.642895804795379
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\2922_primary_occ_02.jpg",
+    "artifact_id": "2922",
+    "true_class": "six_pointed_star",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "325677",
+        "class": "eight_petal_rosette",
+        "sim": 0.7061424785711918
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.7049256398835375
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.7043623341711207
+      },
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.6976990426509958
+      },
+      {
+        "aid": "545928",
+        "class": "five_pointed_star",
+        "sim": 0.6968458005090771
+      },
+      {
+        "aid": "449617",
+        "class": "eight_petal_rosette",
+        "sim": 0.6935132782828131
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.693313046477088
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\315294_primary_occ_01.jpg",
+    "artifact_id": "315294",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "317466",
+        "class": "six_pointed_star",
+        "sim": 0.7697647367491661
+      },
+      {
+        "aid": "587619",
+        "class": "five_pointed_star",
+        "sim": 0.7315198628242714
+      },
+      {
+        "aid": "587618",
+        "class": "five_pointed_star",
+        "sim": 0.70695365740634
+      },
+      {
+        "aid": "587620",
+        "class": "five_pointed_star",
+        "sim": 0.6730940881108477
+      },
+      {
+        "aid": "557847",
+        "class": "five_pointed_star",
+        "sim": 0.6638780152912308
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6393420262985816
+      },
+      {
+        "aid": "326849",
+        "class": "eight_pointed_star",
+        "sim": 0.6344841885239723
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\322357_primary_occ_01.jpg",
+    "artifact_id": "322357",
+    "true_class": "six_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "327227",
+        "class": "eight_pointed_star",
+        "sim": 0.7543877438372149
+      },
+      {
+        "aid": "europeana_15502_MK_R__55462",
+        "class": "eight_pointed_star",
+        "sim": 0.7379758832370702
+      },
+      {
+        "aid": "europeana_15502_MK_R__343",
+        "class": "eight_pointed_star",
+        "sim": 0.7328526980868746
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.7226530699336535
+      },
+      {
+        "aid": "550248",
+        "class": "five_pointed_star",
+        "sim": 0.7090110628231814
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7064582739121926
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.7057339512915753
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\326793_primary_occ_01.jpg",
+    "artifact_id": "326793",
+    "true_class": "six_pointed_star",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "446122",
+        "class": "sunburst",
+        "sim": 0.7471891864063418
+      },
+      {
+        "aid": "europeana_199_item_36CUH2COXBD6RVAYPOYSGA7BZP66XU7P",
+        "class": "five_pointed_star",
+        "sim": 0.7449305318169497
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.7351508969384594
+      },
+      {
+        "aid": "241734",
+        "class": "eight_petal_rosette",
+        "sim": 0.7294020892278041
+      },
+      {
+        "aid": "444589",
+        "class": "rosette_other",
+        "sim": 0.7282864831283354
+      },
+      {
+        "aid": "29143",
+        "class": "eight_pointed_star",
+        "sim": 0.7252854784701016
+      },
+      {
+        "aid": "326870",
+        "class": "eight_petal_rosette",
+        "sim": 0.7252345653044351
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\446113_primary_occ_01.jpg",
+    "artifact_id": "446113",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "545928",
+        "class": "five_pointed_star",
+        "sim": 0.7687947778339989
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.7676111373578844
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.7547795957191759
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.7532440332809796
+      },
+      {
+        "aid": "323757",
+        "class": "eight_pointed_star",
+        "sim": 0.7523149400906558
+      },
+      {
+        "aid": "53505",
+        "class": "eight_pointed_star",
+        "sim": 0.7523018034976297
+      },
+      {
+        "aid": "europeana_15502_MK_9813a",
+        "class": "five_pointed_star",
+        "sim": 0.7457464508842344
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\448199_primary_occ_01.jpg",
+    "artifact_id": "448199",
+    "true_class": "six_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "553080",
+        "class": "five_pointed_star",
+        "sim": 0.6880831870433599
+      },
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.6857858712683301
+      },
+      {
+        "aid": "25506",
+        "class": "six_pointed_star",
+        "sim": 0.6773178165573945
+      },
+      {
+        "aid": "cma_167666",
+        "class": "six_pointed_star",
+        "sim": 0.6696060976857757
+      },
+      {
+        "aid": "445067",
+        "class": "six_pointed_star",
+        "sim": 0.6623660227112659
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.659811112543556
+      },
+      {
+        "aid": "europeana_15502_MK_9813a",
+        "class": "five_pointed_star",
+        "sim": 0.6574703068881369
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\456933_primary_occ_01.jpg",
+    "artifact_id": "456933",
+    "true_class": "six_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.6955104855356273
+      },
+      {
+        "aid": "241735",
+        "class": "eight_petal_rosette",
+        "sim": 0.6773420832736671
+      },
+      {
+        "aid": "767",
+        "class": "six_pointed_star",
+        "sim": 0.6687775305591134
+      },
+      {
+        "aid": "europeana_283_1216_C",
+        "class": "six_pointed_star",
+        "sim": 0.6685122042283214
+      },
+      {
+        "aid": "653024",
+        "class": "eight_pointed_star",
+        "sim": 0.666945241027532
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.6656995941399388
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6646485272174424
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\456933_primary_occ_02.jpg",
+    "artifact_id": "456933",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.7364877716525344
+      },
+      {
+        "aid": "767",
+        "class": "six_pointed_star",
+        "sim": 0.7085068487086164
+      },
+      {
+        "aid": "33779",
+        "class": "five_pointed_star",
+        "sim": 0.7055400862263403
+      },
+      {
+        "aid": "europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696",
+        "class": "five_pointed_star",
+        "sim": 0.7049663387061111
+      },
+      {
+        "aid": "453429",
+        "class": "six_pointed_star",
+        "sim": 0.701125466424714
+      },
+      {
+        "aid": "13623",
+        "class": "eight_pointed_star",
+        "sim": 0.6908566107848763
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.6902004944754124
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\463373_primary_occ_01.jpg",
+    "artifact_id": "463373",
+    "true_class": "six_pointed_star",
+    "predicted_class": "negative_control",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "317877",
+        "class": "negative_control",
+        "sim": 0.6992444608844636
+      },
+      {
+        "aid": "445365",
+        "class": "negative_control",
+        "sim": 0.6859282202397899
+      },
+      {
+        "aid": "545928",
+        "class": "five_pointed_star",
+        "sim": 0.6797937516568822
+      },
+      {
+        "aid": "242119",
+        "class": "rosette_other",
+        "sim": 0.6785788020210336
+      },
+      {
+        "aid": "323757",
+        "class": "eight_pointed_star",
+        "sim": 0.6718434988860094
+      },
+      {
+        "aid": "446104",
+        "class": "eight_petal_rosette",
+        "sim": 0.6583288403193065
+      },
+      {
+        "aid": "europeana_15502_MK_R__343",
+        "class": "eight_pointed_star",
+        "sim": 0.6573003087243059
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\466204_primary_occ_01.jpg",
+    "artifact_id": "466204",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "326849",
+        "class": "eight_pointed_star",
+        "sim": 0.6818364138703181
+      },
+      {
+        "aid": "551503",
+        "class": "five_pointed_star",
+        "sim": 0.6809878670909165
+      },
+      {
+        "aid": "324778",
+        "class": "rosette_other",
+        "sim": 0.6804963954432026
+      },
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.6712182095161183
+      },
+      {
+        "aid": "europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0",
+        "class": "six_pointed_star",
+        "sim": 0.6623142286460024
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.659758570556847
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6497825720243031
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\466549_primary_occ_01.jpg",
+    "artifact_id": "466549",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.7273437688727402
+      },
+      {
+        "aid": "587619",
+        "class": "five_pointed_star",
+        "sim": 0.7175428136526021
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.7141954418241183
+      },
+      {
+        "aid": "327667",
+        "class": "eight_pointed_star",
+        "sim": 0.7119450558192989
+      },
+      {
+        "aid": "europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0",
+        "class": "six_pointed_star",
+        "sim": 0.7105596166269512
+      },
+      {
+        "aid": "557847",
+        "class": "five_pointed_star",
+        "sim": 0.7098189749192176
+      },
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.7050772609153211
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\466549_primary_occ_02.jpg",
+    "artifact_id": "466549",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "326849",
+        "class": "eight_pointed_star",
+        "sim": 0.7034315412275884
+      },
+      {
+        "aid": "557711",
+        "class": "five_pointed_star",
+        "sim": 0.6985499938636904
+      },
+      {
+        "aid": "551575",
+        "class": "five_pointed_star",
+        "sim": 0.6985025166266381
+      },
+      {
+        "aid": "europeana_951_Culturalia_f2a3efdd_be91_4787_841a_ec7b93f5f0e0",
+        "class": "six_pointed_star",
+        "sim": 0.6923105467845116
+      },
+      {
+        "aid": "327667",
+        "class": "eight_pointed_star",
+        "sim": 0.6902611678809047
+      },
+      {
+        "aid": "560787",
+        "class": "five_pointed_star",
+        "sim": 0.6890518424587627
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.6846762638380183
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\467172_primary_occ_01.jpg",
+    "artifact_id": "467172",
+    "true_class": "six_pointed_star",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6974033855203576
+      },
+      {
+        "aid": "452893",
+        "class": "six_pointed_star",
+        "sim": 0.6948193951554507
+      },
+      {
+        "aid": "europeana_283_1216_C",
+        "class": "six_pointed_star",
+        "sim": 0.692826921713457
+      },
+      {
+        "aid": "156380",
+        "class": "eight_pointed_star",
+        "sim": 0.6921682384364493
+      },
+      {
+        "aid": "551503",
+        "class": "five_pointed_star",
+        "sim": 0.6852913805751677
+      },
+      {
+        "aid": "324329",
+        "class": "eight_petal_rosette",
+        "sim": 0.6818796399644875
+      },
+      {
+        "aid": "557155",
+        "class": "negative_control",
+        "sim": 0.6816721019089569
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\469006_primary_occ_01.jpg",
+    "artifact_id": "469006",
+    "true_class": "six_pointed_star",
+    "predicted_class": "six_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "cma_124775",
+        "class": "six_pointed_star",
+        "sim": 0.7292807115037641
+      },
+      {
+        "aid": "cma_167666",
+        "class": "six_pointed_star",
+        "sim": 0.7015907923791954
+      },
+      {
+        "aid": "326858",
+        "class": "eight_pointed_star",
+        "sim": 0.6912264425952591
+      },
+      {
+        "aid": "246095",
+        "class": "rosette_other",
+        "sim": 0.653805772688804
+      },
+      {
+        "aid": "326849",
+        "class": "eight_pointed_star",
+        "sim": 0.6478018826930078
+      },
+      {
+        "aid": "europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783",
+        "class": "eight_petal_rosette",
+        "sim": 0.642704954156959
+      },
+      {
+        "aid": "25506",
+        "class": "six_pointed_star",
+        "sim": 0.6421579345672066
+      }
+    ]
+  },
+  {
+    "query_id": "six_pointed_star\\503047_primary_occ_01.jpg",
+    "artifact_id": "503047",
+    "true_class": "six_pointed_star",
+    "predicted_class": "eight_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "667458",
+        "class": "eight_pointed_star",
+        "sim": 0.7205177547467738
+      },
+      {
+        "aid": "europeana_437_item_FINSUS2QFP36IFVVLN2HDNNISTVAGU5S",
+        "class": "six_pointed_star",
+        "sim": 0.7072068764914834
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.7030953912895834
+      },
+      {
+        "aid": "447371",
+        "class": "six_pointed_star",
+        "sim": 0.6998212692347223
+      },
+      {
+        "aid": "europeana_2022502__KAMRA_267105",
+        "class": "five_pointed_star",
+        "sim": 0.6962085947644076
+      },
+      {
+        "aid": "13902",
+        "class": "eight_pointed_star",
+        "sim": 0.6902089184897322
+      },
+      {
+        "aid": "325627",
+        "class": "eight_pointed_star",
+        "sim": 0.6894342898204477
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\209183_primary_occ_01.jpg",
+    "artifact_id": "209183",
+    "true_class": "sunburst",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "13627",
+        "class": "eight_pointed_star",
+        "sim": 0.6400282571440679
+      },
+      {
+        "aid": "europeana_2021802_LIMIS_1145533846",
+        "class": "five_pointed_star",
+        "sim": 0.6314663354819889
+      },
+      {
+        "aid": "839896",
+        "class": "negative_control",
+        "sim": 0.6172539392015686
+      },
+      {
+        "aid": "448531",
+        "class": "eight_petal_rosette",
+        "sim": 0.6056396751155019
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6039693700044122
+      },
+      {
+        "aid": "458739",
+        "class": "eight_petal_rosette",
+        "sim": 0.5912438639477477
+      },
+      {
+        "aid": "6176",
+        "class": "five_pointed_star",
+        "sim": 0.5899296574019779
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\2924_primary_occ_01.jpg",
+    "artifact_id": "2924",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "2911",
+        "class": "sunburst",
+        "sim": 0.7512109632981829
+      },
+      {
+        "aid": "653024",
+        "class": "eight_pointed_star",
+        "sim": 0.7156121915012977
+      },
+      {
+        "aid": "325517",
+        "class": "rosette_other",
+        "sim": 0.6808269466274879
+      },
+      {
+        "aid": "europeana_317_e1fa4882_6f04_4b15_ac3d_9e8740917696",
+        "class": "five_pointed_star",
+        "sim": 0.6780317352940369
+      },
+      {
+        "aid": "549461",
+        "class": "sunburst",
+        "sim": 0.6680569566803666
+      },
+      {
+        "aid": "53505",
+        "class": "eight_pointed_star",
+        "sim": 0.6662932725292343
+      },
+      {
+        "aid": "241382",
+        "class": "eight_petal_rosette",
+        "sim": 0.6658114370996462
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\444856_primary_occ_01.jpg",
+    "artifact_id": "444856",
+    "true_class": "sunburst",
+    "predicted_class": "negative_control",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "453435",
+        "class": "sunburst",
+        "sim": 0.7509453337207099
+      },
+      {
+        "aid": "313626",
+        "class": "negative_control",
+        "sim": 0.6610215899285778
+      },
+      {
+        "aid": "559117",
+        "class": "sunburst",
+        "sim": 0.6556383314785309
+      },
+      {
+        "aid": "554786",
+        "class": "negative_control",
+        "sim": 0.6477278463417716
+      },
+      {
+        "aid": "554785",
+        "class": "negative_control",
+        "sim": 0.6474816518998261
+      },
+      {
+        "aid": "325201",
+        "class": "rosette_other",
+        "sim": 0.6455073598235791
+      },
+      {
+        "aid": "251702",
+        "class": "rosette_other",
+        "sim": 0.6347120376587128
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\45235_primary_occ_01.jpg",
+    "artifact_id": "45235",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_168_item_AIUX42XP2HXUCFKZAFJE4YTCN6TQU32F",
+        "class": "sunburst",
+        "sim": 0.6107337856035272
+      },
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.5984955349320616
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.5608024381917945
+      },
+      {
+        "aid": "europeana_168_item_KEMZ2VQYCPJ5UL7JOP7GUKAJBGG6NT75",
+        "class": "sunburst",
+        "sim": 0.5560206144687313
+      },
+      {
+        "aid": "europeana_168_item_7REV2L32DJFZEIVZNGPYJB5IMZ7XXFPA",
+        "class": "sunburst",
+        "sim": 0.5544921028297335
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.5499347645833359
+      },
+      {
+        "aid": "241382",
+        "class": "eight_petal_rosette",
+        "sim": 0.5445001399124941
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\45595_primary_occ_01.jpg",
+    "artifact_id": "45595",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.6811886107410634
+      },
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.6433880902484488
+      },
+      {
+        "aid": "europeana_168_item_I32PIH6VQ3SPVHCD4VOCV3GRBFRBRU2W",
+        "class": "sunburst",
+        "sim": 0.6077181442623256
+      },
+      {
+        "aid": "221631",
+        "class": "sunburst",
+        "sim": 0.6049523119264321
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.6034074491661978
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.5989363008707412
+      },
+      {
+        "aid": "67301",
+        "class": "sunburst",
+        "sim": 0.589469160232396
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\54792_primary_occ_01.jpg",
+    "artifact_id": "54792",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.6523198912473073
+      },
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.6417132469803314
+      },
+      {
+        "aid": "europeana_168_item_I32PIH6VQ3SPVHCD4VOCV3GRBFRBRU2W",
+        "class": "sunburst",
+        "sim": 0.6139672589606484
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.6045643041062247
+      },
+      {
+        "aid": "2911",
+        "class": "sunburst",
+        "sim": 0.6011254257075052
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.5965373314922036
+      },
+      {
+        "aid": "europeana_168_item_7REV2L32DJFZEIVZNGPYJB5IMZ7XXFPA",
+        "class": "sunburst",
+        "sim": 0.5951805055587598
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\54794_primary_occ_01.jpg",
+    "artifact_id": "54794",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.7189601665436042
+      },
+      {
+        "aid": "2911",
+        "class": "sunburst",
+        "sim": 0.688792357434826
+      },
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.6813008130282883
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.6726455578771057
+      },
+      {
+        "aid": "244092",
+        "class": "rosette_other",
+        "sim": 0.67166223729586
+      },
+      {
+        "aid": "323973",
+        "class": "rosette_other",
+        "sim": 0.6536163844677922
+      },
+      {
+        "aid": "europeana_168_item_I32PIH6VQ3SPVHCD4VOCV3GRBFRBRU2W",
+        "class": "sunburst",
+        "sim": 0.648580465484023
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\60248_primary_occ_01.jpg",
+    "artifact_id": "60248",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "324609",
+        "class": "rosette_other",
+        "sim": 0.6566371234780548
+      },
+      {
+        "aid": "243105",
+        "class": "rosette_other",
+        "sim": 0.6549973119446604
+      },
+      {
+        "aid": "21949",
+        "class": "sunburst",
+        "sim": 0.6546033260733666
+      },
+      {
+        "aid": "29160",
+        "class": "eight_pointed_star",
+        "sim": 0.6544437663650545
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.6541977702829334
+      },
+      {
+        "aid": "653024",
+        "class": "eight_pointed_star",
+        "sim": 0.6519038254185847
+      },
+      {
+        "aid": "252144",
+        "class": "sunburst",
+        "sim": 0.6496032150366339
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\60253_primary_occ_01.jpg",
+    "artifact_id": "60253",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_826_https___www_searchculture_gr_aggregator_edm_mnam_000150_684783",
+        "class": "eight_petal_rosette",
+        "sim": 0.6737726123558267
+      },
+      {
+        "aid": "cma_124775",
+        "class": "six_pointed_star",
+        "sim": 0.6608072970175773
+      },
+      {
+        "aid": "25850",
+        "class": "sunburst",
+        "sim": 0.6497630500002057
+      },
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.6417557418232613
+      },
+      {
+        "aid": "389602",
+        "class": "sunburst",
+        "sim": 0.6386947495248978
+      },
+      {
+        "aid": "europeana_2064107_Museu_ProvidedCHO_Museum_of_English_Rural_Life__University_of_Reading_859",
+        "class": "sunburst",
+        "sim": 0.6357251711304162
+      },
+      {
+        "aid": "21949",
+        "class": "sunburst",
+        "sim": 0.6292578809858245
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\60353_primary_occ_01.jpg",
+    "artifact_id": "60353",
+    "true_class": "sunburst",
+    "predicted_class": "five_pointed_star",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "453435",
+        "class": "sunburst",
+        "sim": 0.697177995435773
+      },
+      {
+        "aid": "6058",
+        "class": "five_pointed_star",
+        "sim": 0.6671125744297799
+      },
+      {
+        "aid": "313626",
+        "class": "negative_control",
+        "sim": 0.657447519477016
+      },
+      {
+        "aid": "29144",
+        "class": "eight_pointed_star",
+        "sim": 0.6540621945652334
+      },
+      {
+        "aid": "europeana_2048128_252820",
+        "class": "five_pointed_star",
+        "sim": 0.6535661199209268
+      },
+      {
+        "aid": "322489",
+        "class": "rosette_other",
+        "sim": 0.6512581576235122
+      },
+      {
+        "aid": "454361",
+        "class": "six_pointed_star",
+        "sim": 0.6467824835651947
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\69248_primary_occ_01.jpg",
+    "artifact_id": "69248",
+    "true_class": "sunburst",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.7187900743126197
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.6696922742336291
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.6662721052709445
+      },
+      {
+        "aid": "25114",
+        "class": "sunburst",
+        "sim": 0.6585383608329057
+      },
+      {
+        "aid": "29160",
+        "class": "eight_pointed_star",
+        "sim": 0.6507059470404195
+      },
+      {
+        "aid": "642980",
+        "class": "sunburst",
+        "sim": 0.6477181668380785
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6451292821704578
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\69248_primary_occ_02.jpg",
+    "artifact_id": "69248",
+    "true_class": "sunburst",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.672749099083324
+      },
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.661096868978595
+      },
+      {
+        "aid": "europeana_168_item_7REV2L32DJFZEIVZNGPYJB5IMZ7XXFPA",
+        "class": "sunburst",
+        "sim": 0.6609017537958034
+      },
+      {
+        "aid": "66500",
+        "class": "six_pointed_star",
+        "sim": 0.6576329023552281
+      },
+      {
+        "aid": "451103",
+        "class": "rosette_other",
+        "sim": 0.6463818599656571
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.6455066837182268
+      },
+      {
+        "aid": "25114",
+        "class": "sunburst",
+        "sim": 0.6369563496904092
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\70019_primary_occ_01.jpg",
+    "artifact_id": "70019",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_168_item_7REV2L32DJFZEIVZNGPYJB5IMZ7XXFPA",
+        "class": "sunburst",
+        "sim": 0.6783491625399523
+      },
+      {
+        "aid": "24007",
+        "class": "sunburst",
+        "sim": 0.6768930674713354
+      },
+      {
+        "aid": "25114",
+        "class": "sunburst",
+        "sim": 0.6705635622141228
+      },
+      {
+        "aid": "240078",
+        "class": "negative_control",
+        "sim": 0.6521096519083027
+      },
+      {
+        "aid": "324183",
+        "class": "rosette_other",
+        "sim": 0.6498190799892987
+      },
+      {
+        "aid": "642980",
+        "class": "sunburst",
+        "sim": 0.6474812014892373
+      },
+      {
+        "aid": "21948",
+        "class": "sunburst",
+        "sim": 0.646650079744292
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\70019_primary_occ_02.jpg",
+    "artifact_id": "70019",
+    "true_class": "sunburst",
+    "predicted_class": "eight_petal_rosette",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "13876",
+        "class": "eight_petal_rosette",
+        "sim": 0.6981346622120268
+      },
+      {
+        "aid": "452208",
+        "class": "eight_petal_rosette",
+        "sim": 0.6930898125957143
+      },
+      {
+        "aid": "658923",
+        "class": "eight_petal_rosette",
+        "sim": 0.6912687271716526
+      },
+      {
+        "aid": "445111",
+        "class": "six_pointed_star",
+        "sim": 0.6842170594051347
+      },
+      {
+        "aid": "642980",
+        "class": "sunburst",
+        "sim": 0.6726781420540784
+      },
+      {
+        "aid": "324683",
+        "class": "rosette_other",
+        "sim": 0.6691533161874228
+      },
+      {
+        "aid": "322613",
+        "class": "rosette_other",
+        "sim": 0.6685487229437115
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\786761_primary_occ_01.jpg",
+    "artifact_id": "786761",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.6999063677471871
+      },
+      {
+        "aid": "221631",
+        "class": "sunburst",
+        "sim": 0.6592994907896571
+      },
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.6512722264607244
+      },
+      {
+        "aid": "67301",
+        "class": "sunburst",
+        "sim": 0.644892321251433
+      },
+      {
+        "aid": "europeana_168_item_KEMZ2VQYCPJ5UL7JOP7GUKAJBGG6NT75",
+        "class": "sunburst",
+        "sim": 0.6306415831754035
+      },
+      {
+        "aid": "europeana_168_item_I32PIH6VQ3SPVHCD4VOCV3GRBFRBRU2W",
+        "class": "sunburst",
+        "sim": 0.6183377426970942
+      },
+      {
+        "aid": "443098",
+        "class": "sunburst",
+        "sim": 0.6101943151849448
+      }
+    ]
+  },
+  {
+    "query_id": "sunburst\\890456_primary_occ_01.jpg",
+    "artifact_id": "890456",
+    "true_class": "sunburst",
+    "predicted_class": "sunburst",
+    "dino_failed": false,
+    "fallback_used": false,
+    "neighbors": [
+      {
+        "aid": "europeana_168_item_KEMZ2VQYCPJ5UL7JOP7GUKAJBGG6NT75",
+        "class": "sunburst",
+        "sim": 0.6632080768009558
+      },
+      {
+        "aid": "67301",
+        "class": "sunburst",
+        "sim": 0.6601107774732069
+      },
+      {
+        "aid": "europeana_168_item_B77OOSBQ46ZUQXIZO6JBB7ARMSUXRTBY",
+        "class": "sunburst",
+        "sim": 0.653871270396986
+      },
+      {
+        "aid": "54791",
+        "class": "sunburst",
+        "sim": 0.6312319278428229
+      },
+      {
+        "aid": "europeana_168_item_AIUX42XP2HXUCFKZAFJE4YTCN6TQU32F",
+        "class": "sunburst",
+        "sim": 0.6246322229330356
+      },
+      {
+        "aid": "453435",
+        "class": "sunburst",
+        "sim": 0.6188256307982533
+      },
+      {
+        "aid": "313697",
+        "class": "negative_control",
+        "sim": 0.6091369463340698
+      }
+    ]
+  }
+]

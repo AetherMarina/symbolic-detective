@@ -1,0 +1,206 @@
+{
+  "n_artifacts": 76,
+  "n_crops": 88,
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "target_classes": [
+    "eight_petal_rosette",
+    "eight_pointed_star",
+    "five_pointed_star",
+    "rosette_other",
+    "six_pointed_star",
+    "sunburst"
+  ],
+  "resamples_with_missing_class": 2,
+  "macro_f1": {
+    "hybrid_observed": 0.4988446336272423,
+    "hybrid_ci_95": [
+      0.37869823690797244,
+      0.5987341464177887
+    ],
+    "dinov2_observed": 0.4410351377018043,
+    "dinov2_ci_95": [
+      0.3258982629333388,
+      0.5412674864513946
+    ],
+    "delta_observed": 0.05780949592543799,
+    "delta_bootstrap_mean": 0.056385731359076055,
+    "delta_bootstrap_std": 0.04140962448388938,
+    "delta_ci_95": [
+      -0.02238521420544279,
+      0.1420662571481884
+    ],
+    "bootstrap_fraction_hybrid_better": 0.9171,
+    "bootstrap_fraction_tie": 0.0,
+    "bootstrap_fraction_dinov2_better": 0.0829,
+    "interpretation": "inconclusive_includes_zero"
+  },
+  "accuracy": {
+    "hybrid_observed": 0.5,
+    "hybrid_ci_95": [
+      0.3888888888888889,
+      0.6125100806451612
+    ],
+    "dinov2_observed": 0.4431818181818182,
+    "dinov2_ci_95": [
+      0.33695652173913043,
+      0.5542201414353064
+    ],
+    "delta_observed": 0.05681818181818182,
+    "delta_bootstrap_mean": 0.05666408901249407,
+    "delta_bootstrap_std": 0.04567756494847052,
+    "delta_ci_95": [
+      -0.033333333333333326,
+      0.14894839814135472
+    ],
+    "bootstrap_fraction_hybrid_better": 0.8725,
+    "bootstrap_fraction_tie": 0.0463,
+    "bootstrap_fraction_dinov2_better": 0.0812,
+    "interpretation": "inconclusive_includes_zero"
+  },
+  "per_class_f1": {
+    "eight_petal_rosette": {
+      "hybrid_observed": 0.5217391304347826,
+      "hybrid_ci_95": [
+        0.3125,
+        0.7
+      ],
+      "dinov2_observed": 0.5,
+      "dinov2_ci_95": [
+        0.2857142857142857,
+        0.6800212765957444
+      ],
+      "delta_observed": 0.021739130434782594,
+      "delta_bootstrap_mean": 0.02202527545115438,
+      "delta_bootstrap_std": 0.08584668792809223,
+      "delta_ci_95": [
+        -0.14646464646464646,
+        0.19568151147098517
+      ],
+      "bootstrap_fraction_hybrid_better": 0.5905,
+      "bootstrap_fraction_tie": 0.0225,
+      "bootstrap_fraction_dinov2_better": 0.387,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "eight_pointed_star": {
+      "hybrid_observed": 0.36363636363636365,
+      "hybrid_ci_95": [
+        0.09090909090909091,
+        0.6153846153846154
+      ],
+      "dinov2_observed": 0.3333333333333333,
+      "dinov2_ci_95": [
+        0.08695652173913043,
+        0.5517241379310345
+      ],
+      "delta_observed": 0.03030303030303033,
+      "delta_bootstrap_mean": 0.03024094344986344,
+      "delta_bootstrap_std": 0.04031494543323921,
+      "delta_ci_95": [
+        -0.040100250626566414,
+        0.12276214833759591
+      ],
+      "bootstrap_fraction_hybrid_better": 0.7184,
+      "bootstrap_fraction_tie": 0.1365,
+      "bootstrap_fraction_dinov2_better": 0.1451,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "five_pointed_star": {
+      "hybrid_observed": 0.4666666666666667,
+      "hybrid_ci_95": [
+        0.14285714285714285,
+        0.6957027300303329
+      ],
+      "dinov2_observed": 0.32,
+      "dinov2_ci_95": [
+        0.0,
+        0.5882352941176471
+      ],
+      "delta_observed": 0.14666666666666667,
+      "delta_bootstrap_mean": 0.1447870938733059,
+      "delta_bootstrap_std": 0.12407981484387372,
+      "delta_ci_95": [
+        -0.05570894622618756,
+        0.40909090909090906
+      ],
+      "bootstrap_fraction_hybrid_better": 0.8523,
+      "bootstrap_fraction_tie": 0.024,
+      "bootstrap_fraction_dinov2_better": 0.1237,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "rosette_other": {
+      "hybrid_observed": 0.5384615384615384,
+      "hybrid_ci_95": [
+        0.18181818181818182,
+        0.7741935483870968
+      ],
+      "dinov2_observed": 0.4444444444444444,
+      "dinov2_ci_95": [
+        0.14273399014778335,
+        0.6896551724137931
+      ],
+      "delta_observed": 0.09401709401709402,
+      "delta_bootstrap_mean": 0.08624664373180545,
+      "delta_bootstrap_std": 0.1296935272919552,
+      "delta_ci_95": [
+        -0.15172413793103445,
+        0.355632280987884
+      ],
+      "bootstrap_fraction_hybrid_better": 0.7274,
+      "bootstrap_fraction_tie": 0.0311,
+      "bootstrap_fraction_dinov2_better": 0.2415,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "six_pointed_star": {
+      "hybrid_observed": 0.3333333333333333,
+      "hybrid_ci_95": [
+        0.08695652173913043,
+        0.5555555555555556
+      ],
+      "dinov2_observed": 0.3076923076923077,
+      "dinov2_ci_95": [
+        0.07692307692307693,
+        0.526393188854488
+      ],
+      "delta_observed": 0.025641025641025605,
+      "delta_bootstrap_mean": 0.02365083958699419,
+      "delta_bootstrap_std": 0.032488308459961195,
+      "delta_ci_95": [
+        -0.030651340996168563,
+        0.0980392156862745
+      ],
+      "bootstrap_fraction_hybrid_better": 0.6925,
+      "bootstrap_fraction_tie": 0.1628,
+      "bootstrap_fraction_dinov2_better": 0.1447,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "sunburst": {
+      "hybrid_observed": 0.7692307692307693,
+      "hybrid_ci_95": [
+        0.5454545454545454,
+        0.9411764705882353
+      ],
+      "dinov2_observed": 0.7407407407407407,
+      "dinov2_ci_95": [
+        0.5185185185185185,
+        0.9090909090909091
+      ],
+      "delta_observed": 0.028490028490028574,
+      "delta_bootstrap_mean": 0.031363592061332886,
+      "delta_bootstrap_std": 0.07749513792883339,
+      "delta_ci_95": [
+        -0.11708412948184779,
+        0.19047619047619047
+      ],
+      "bootstrap_fraction_hybrid_better": 0.6025,
+      "bootstrap_fraction_tie": 0.1154,
+      "bootstrap_fraction_dinov2_better": 0.2821,
+      "interpretation": "inconclusive_includes_zero"
+    }
+  },
+  "sources": {
+    "hybrid": "results\\v0.2_independent_validation\\test_predictions.json",
+    "dinov2": "results\\v0.2_independent_validation\\dinov2_only_predictions.json"
+  },
+  "split_file": "v0.2_independent_validation_split.json"
+}

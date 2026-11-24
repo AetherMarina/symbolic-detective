@@ -1,3 +1,5 @@
+import argparse
+from collections import Counter
 import json
 import logging
 from pathlib import Path
@@ -33,7 +35,7 @@ logger = logging.getLogger(__name__)
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_DATA_DIR = PROJECT_ROOT / "data/crops"
 DEFAULT_SPLIT_FILE = PROJECT_ROOT / "data/splits/v0.2_split.json"
-RESULTS_DIR = PROJECT_ROOT / "results" / "v0.2_test_final"
+DEFAULT_RESULTS_DIR = PROJECT_ROOT / "results" / "v0.2_test_final"
 
 
 def extract_and_scale_test_queries(
@@ -93,11 +95,43 @@ def extract_and_scale_test_queries(
     return queries_scaled, extraction_failures
 
 
-def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFAULT_SPLIT_FILE):
+def _save_confusion_matrix(
+    y_true: List[str],
+    y_pred: List[str],
+    target_classes: List[str],
+    title: str,
+    output_path: Path,
+) -> None:
+    cm, cm_labels = build_confusion_matrix(y_true, y_pred, target_classes)
+    fig, ax = plt.subplots(figsize=(11, 9))
+    disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=cm_labels)
+    disp.plot(ax=ax, cmap="Blues", xticks_rotation=45, values_format="d")
+    ax.set_title(f"Test Set Confusion Matrix — {title}")
+    plt.tight_layout()
+    fig.savefig(output_path, dpi=300)
+    plt.close(fig)
+
+
+def evaluate_test_set(
+    data_dir: Path = DEFAULT_DATA_DIR,
+    split_file: Path = DEFAULT_SPLIT_FILE,
+    results_dir: Path = DEFAULT_RESULTS_DIR,
+):
+    if (
+        split_file.resolve() != DEFAULT_SPLIT_FILE.resolve()
+        and results_dir.resolve() == DEFAULT_RESULTS_DIR.resolve()
+    ):
+        raise ValueError(
+            "Refusing to write results for a non-default split into the default held-out directory "
+            f"({DEFAULT_RESULTS_DIR}). Pass a dedicated --results-dir."
+        )
+
     print("=== Running FINAL HELD-OUT Evaluation (v0.2) ===")
+    print(f"Split Manifest:                     {split_file}")
+    print(f"Results Directory:                  {results_dir}")
     print(f"Pre-selected Primary Configuration: {PRIMARY_EVALUATION_CONFIG}")
 
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    results_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Load Data Splits & Enforce Strict Partition Separation
     dev_aids, test_aids = load_split_manifest(split_file)
@@ -172,7 +206,7 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
         artifact_key_from_path(img)
         for cls_dir in data_dir.iterdir()
         if cls_dir.is_dir()
-           and cls_dir.name not in {"unclassified", "negative_control"}
+        and cls_dir.name not in {"unclassified", "negative_control"}
         for img in collect_images(cls_dir)
         if artifact_key_from_path(img) in test_aids
     }
@@ -228,9 +262,13 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
             "fallback_count": 0,
         }
 
+    logged_modes = [PRIMARY_EVALUATION_CONFIG]
+    if "dinov2_only" in classification_models and "dinov2_only" not in logged_modes:
+        logged_modes.append("dinov2_only")
+
     y_true = []
-    primary_predictions_log = []
-    error_analysis = []
+    predictions_logs = {m: [] for m in logged_modes}
+    error_analyses = {m: [] for m in logged_modes}
 
     # 6. Single-Pass Evaluation Loop over identical held-out queries
     for q in queries_scaled:
@@ -299,14 +337,14 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
 
             c_data["y_pred"].append(predicted_class)
 
-            if mode_name == PRIMARY_EVALUATION_CONFIG:
+            if mode_name in logged_modes:
                 deduped = deduplicate_rankings(sorted_cls)
                 top_neighbors = [
                     {"aid": n["aid"], "class": n["class"], "sim": float(n["s_hybrid"])}
                     for n in deduped[:c_data["k"]]
                 ]
                 query_rel_path = str(Path(q["path"]).relative_to(data_dir))
-                primary_predictions_log.append({
+                predictions_logs[mode_name].append({
                     "query_id": query_rel_path,
                     "artifact_id": q["aid"],
                     "true_class": q["class"],
@@ -316,7 +354,7 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
                     "neighbors": top_neighbors,
                 })
                 if q["class"] != predicted_class:
-                    error_analysis.append({
+                    error_analyses[mode_name].append({
                         "query": query_rel_path,
                         "artifact_id": q["aid"],
                         "true_class": q["class"],
@@ -328,6 +366,13 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
 
     # 7. Compute Classification Metrics exclusively across the 6 target classes
     target_classes = [c for c in class_names if c != "negative_control"]
+    query_class_counts = Counter(y_true)
+    missing_target_classes = [c for c in target_classes if query_class_counts.get(c, 0) == 0]
+    if missing_target_classes:
+        logger.warning(
+            f"Target classes with 0 test queries in {split_file.name}: {missing_target_classes}. "
+            "Macro F1 across all target_classes includes 0.0 for these classes."
+        )
 
     for mode_name, c_data in classification_models.items():
         report = classification_report(
@@ -391,23 +436,32 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
         f"MRR = {np.mean(sec_ret['mrr']):.4f} (Delta Primary vs Secondary: {np.mean(pri_ret['mrr']) - np.mean(sec_ret['mrr']):+.4f} MRR)"
     )
 
-    # 9. Confusion Matrix for Primary Configuration
-    cm, cm_labels = build_confusion_matrix(y_true, pri_cls["y_pred"], target_classes)
-    fig, ax = plt.subplots(figsize=(11, 9))
-    disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=cm_labels)
-    disp.plot(ax=ax, cmap="Blues", xticks_rotation=45, values_format="d")
-    ax.set_title(f"Test Set Confusion Matrix — {pri_cls['title']}")
-    plt.tight_layout()
-    fig.savefig(RESULTS_DIR / "test_confusion_matrix.png", dpi=300)
-    plt.close(fig)
+    # 9. Confusion Matrices (Primary + DINOv2-only)
+    _save_confusion_matrix(
+        y_true,
+        pri_cls["y_pred"],
+        target_classes,
+        pri_cls["title"],
+        results_dir / "test_confusion_matrix.png",
+    )
+    if "dinov2_only" in logged_modes and PRIMARY_EVALUATION_CONFIG != "dinov2_only":
+        _save_confusion_matrix(
+            y_true,
+            base_cls["y_pred"],
+            target_classes,
+            base_cls["title"],
+            results_dir / "dinov2_only_confusion_matrix.png",
+        )
 
     # 10. Export Structured JSON Artifacts
     final_metrics = {
+        "split_file": split_file.name,
         "primary_configuration": PRIMARY_EVALUATION_CONFIG,
         "secondary_configuration": "hybrid_without_fallback",
         "total_test_queries": total_queries,
         "unique_test_query_artifacts": len(query_aids),
         "expected_non_ood_test_artifacts": len(expected_query_aids),
+        "query_class_distribution": {c: query_class_counts.get(c, 0) for c in target_classes},
         "extraction_failures": extraction_failures,
         "retrieval_metrics": {
             mode_name: {
@@ -435,17 +489,42 @@ def evaluate_test_set(data_dir: Path = DEFAULT_DATA_DIR, split_file: Path = DEFA
         },
     }
 
-    with open(RESULTS_DIR / "test_metrics.json", "w", encoding="utf-8") as f:
+    with open(results_dir / "test_metrics.json", "w", encoding="utf-8") as f:
         json.dump(final_metrics, f, indent=2)
 
-    with open(RESULTS_DIR / "test_predictions.json", "w", encoding="utf-8") as f:
-        json.dump(primary_predictions_log, f, indent=2)
+    with open(results_dir / "test_predictions.json", "w", encoding="utf-8") as f:
+        json.dump(predictions_logs[PRIMARY_EVALUATION_CONFIG], f, indent=2)
 
-    with open(RESULTS_DIR / "test_error_analysis.json", "w", encoding="utf-8") as f:
-        json.dump(error_analysis, f, indent=2)
+    with open(results_dir / "test_error_analysis.json", "w", encoding="utf-8") as f:
+        json.dump(error_analyses[PRIMARY_EVALUATION_CONFIG], f, indent=2)
 
-    print(f"\nSaved {len(error_analysis)} misclassified queries to {RESULTS_DIR / 'test_error_analysis.json'}")
+    print(
+        f"\nSaved {len(error_analyses[PRIMARY_EVALUATION_CONFIG])} misclassified queries ({PRIMARY_EVALUATION_CONFIG}) "
+        f"to {results_dir / 'test_error_analysis.json'}"
+    )
+
+    if "dinov2_only" in logged_modes and PRIMARY_EVALUATION_CONFIG != "dinov2_only":
+        with open(results_dir / "dinov2_only_predictions.json", "w", encoding="utf-8") as f:
+            json.dump(predictions_logs["dinov2_only"], f, indent=2)
+
+        with open(results_dir / "dinov2_only_error_analysis.json", "w", encoding="utf-8") as f:
+            json.dump(error_analyses["dinov2_only"], f, indent=2)
+
+        print(
+            f"Saved {len(error_analyses['dinov2_only'])} misclassified queries (dinov2_only) "
+            f"to {results_dir / 'dinov2_only_error_analysis.json'}"
+        )
 
 
 if __name__ == "__main__":
-    evaluate_test_set()
+    parser = argparse.ArgumentParser(description="Evaluate Symbolic Detective on a held-out split.")
+    parser.add_argument("--data-dir", type=str, default=str(DEFAULT_DATA_DIR), help="Path to cropped images directory")
+    parser.add_argument("--split-file", type=str, default=str(DEFAULT_SPLIT_FILE), help="Path to split manifest JSON")
+    parser.add_argument("--results-dir", type=str, default=str(DEFAULT_RESULTS_DIR), help="Directory to export evaluation results")
+    args = parser.parse_args()
+
+    evaluate_test_set(
+        data_dir=Path(args.data_dir),
+        split_file=Path(args.split_file),
+        results_dir=Path(args.results_dir),
+    )
