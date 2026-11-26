@@ -63,6 +63,9 @@ class MotifIndex:
         self.corpus_fingerprint = self.compute_fingerprint(image_paths)
 
         for path in image_paths:
+            if path.parent.name == "unclassified":
+                continue
+
             cv_img = preprocess_for_opencv(path)
             dino_img = preprocess_for_dinov2(path)
 
