@@ -12,6 +12,34 @@ The frozen Hybrid (DINOv2 + OpenCV geometry) remains the primary research config
 
 Higher-level reasoning, knowledge graphs, automatic detection, and claims about historical transmission remain outside the scope of v0.2.
 
+## Motivation: The Enigma of Symbols
+
+Throughout human history, symbols have served as powerful forms of representation, condensing complex ideas, beliefs, identities and experiences into recognizable visual structures.
+
+Across cultures and historical periods, certain geometric forms recur, persist and transform. Why do some patterns emerge repeatedly? What makes particular forms recognizable, memorable or meaningful? And what might these patterns reveal about the human mind?
+
+The central research question behind **Symbolic Detective** is:
+
+> **What can the evolution of human-made symbols reveal about the cognitive processes that generated them?**
+
+A related research question is:
+
+> **Can the visual properties of symbols, their historical and cultural contexts and their evolution over time provide clues about their possible meanings and functions?**
+
+The form of a symbol may reflect not only what humans intended to represent, but also how human perception, memory, abstraction and learning operate. 
+Understanding the cognitive processes behind symbolic evolution can be approached as an **inverse problem**:
+
+`Observed symbolic evolution  →  Hypotheses about cognitive processes`
+
+By examining how visual structures persist and transform across materials, cultures, and historical periods, the project's long-term research direction explores five interconnected dimensions:
+
+* **Recurring Structures:** Which geometric and visual patterns recur across historical periods, cultures, and materials?
+* **Transformation Rules:** Which visual properties remain stable or change over time? What becomes simpler, more regular, or more complex, and under which conditions?
+* **Cognitive Mechanisms:** Can recurring transformation patterns be explained by constraints of human perception, memory, and abstraction?
+* **Cultural Evolution:** How do we distinguish shared cognitive constraints from cultural transmission, independent invention, and material limitations?
+* **Symbolic Interpretation:** How can visual properties, archaeological context and documented historical uses inform hypotheses about a motif's possible meanings and functions?
+
+Visual resemblance alone, however, cannot establish shared symbolic identity, cultural transmission, or common cognitive origins. Investigating these relationships requires competing hypotheses, contextual evidence, and interdisciplinary research.
 
 ## The Core Premise: Investigation Over Assumption
 
@@ -57,6 +85,25 @@ graph TD
 
 The threshold was calibrated on development data; its false rejection rate on the original held-out set was approximately 28%. It is an exploratory rejection heuristic, not a calibrated probability or proof that a motif is historically unknown.
 
+## Research Direction: Toward Neuro-Symbolic Reasoning
+
+Symbolic Detective begins with computer vision, establishing a measurable foundation for comparing visual forms.
+
+In v0.1, the system combines DINOv2 visual embeddings with explicit OpenCV geometric descriptors through hybrid similarity scoring. This enables empirical investigation of how learned visual representations and handcrafted geometric features complement one another.
+The Hybrid approach remained a research configuration in v0.2, while DINOv2-only was selected for the final inference pipeline based on evaluation results, robustness and simplicity.
+
+The longer-term research direction explores **Neuro-Symbolic AI** as a framework for investigating possible symbolic meanings and functions through visual properties, historical and cultural context, and patterns of transformation.
+
+This approach aims to connect:
+
+1. **Neural perception:** Recognizing visual patterns and their variations across noisy material conditions.
+2. **Structured representation:** Describing geometric properties, motif relationships, and historical context.
+3. **Symbolic reasoning:** Formulating and evaluating hypotheses about relationships, transformations, and possible symbolic meanings and functions.
+4. **Evidence-based interpretation:** Evaluating hypotheses against archaeological and historical evidence, while distinguishing visual resemblance from historically supported symbolic interpretations.
+
+*Note: These high-level reasoning capabilities remain long-term research objectives and are not implemented in v0.2.*
+
+Ultimately, the goal is to move beyond identifying recurring visual motifs toward evidence-grounded hypotheses about their possible meanings, functions and historical relationships — and, in the longer term, to investigate what their evolution might reveal about human cognition and cultural evolution.
 
 ## 📂 Project Structure
 <details>
@@ -81,7 +128,8 @@ symbolic-detective/
 │   │   ├── v0.2_split.json               # Original artifact-disjoint development/test split
 │   │   └── v0.2_independent_validation_split.json  # New independent test artifacts
 │   ├── metadata.json                     # Provenance, period, material, museum IDs
-│   └── index.npz                         # Generated feature index (not committed)
+│   ├── index_ret.npz                     # Generated feature retrieval index (not committed)
+│   └── index_cls.npz                     # Generated feature classification index (not committed)
 │
 ├── notebooks/
 │   ├── v0.2_class_voting_analysis.ipynb
@@ -289,7 +337,7 @@ Harvest candidate artifacts from The Metropolitan Museum of Art Open Access API 
 ```bash
 python -m symbolic_detective.ingestion.met_api --query "star" --department 33 --limit 2
 ```
-Harvest candidate artifacts from Europeana REST API:
+Harvest candidate artifacts from the Europeana API:
 ```bash
 python -m symbolic_detective.ingestion.europeana_api --query "star" --limit 2
 ```
@@ -369,9 +417,9 @@ The Streamlit dashboard supports motif classification, experimental unknown-quer
 
 ### Cached Feature Index
 
-Symbolic Detective caches DINOv2 embeddings, OpenCV geometric features (for research configurations), and corpus-level standardization statistics in `data/index.npz`.
+Symbolic Detective maintains separate cached feature indices for retrieval (`data/index_ret.npz`) and classification (`data/index_cls.npz`). The classification index excludes negative controls to preserve the calibrated rejection configuration.
 
-The cache is validated against the current motif corpus and feature/model configuration. If images are added, removed, or modified—or the feature schema changes—the index is rebuilt automatically.
+The cache is validated against the current motif corpus and feature/model configuration. If images are added, removed or modified—or the feature schema changes—the index is rebuilt automatically.
 
 ## Developer Utilities
 
@@ -424,6 +472,12 @@ python -m symbolic_detective.pipeline.hybrid_search data/crops/eight_pointed_sta
 * **v0.7 — Evidence & Local RAG:** Grounded synthesis of scholarly sources using local LLMs.
 * **v1.0 — Symbolic Detective:** Full-stack computational iconography engine.
 
+### Beyond v1.0 — Cognitive Evolution of Symbols
+
+Investigate whether recurring visual structures and their historical transformations can provide insights into underlying cognitive mechanisms, including perception, memory, abstraction, and learning.
+This research direction will explore competing explanations for symbolic evolution, integrating computational motif analysis, cultural-historical evidence and findings from cognitive science.
+
 ## License
 
-This project is licensed under the Apache License 2.0 — see the LICENSE file for details. Third-party cultural heritage images and metadata remain subject to the rights and reuse terms specified by their respective source institutions. Source attribution and licensing information are retained in the dataset metadata.
+This project is licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for the full text.
+Third-party cultural heritage images and metadata remain subject to the rights and reuse terms specified by their respective source institutions. Source attribution and licensing information are retained in the dataset metadata.
