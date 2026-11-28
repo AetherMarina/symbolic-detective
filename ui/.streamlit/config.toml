@@ -2,7 +2,7 @@
 base = "dark"
 primaryColor = "#06b6d4"
 backgroundColor = "#0b131f"
-secondaryBackgroundColor = "#111c2b"
+secondaryBackgroundColor = "#080d15"
 textColor = "#e2e8f0"
 
 [client]

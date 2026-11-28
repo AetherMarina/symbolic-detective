@@ -1,0 +1,182 @@
+{
+  "frozen_config": {
+    "title": "Baseline (DINOv2 Only, Maj K=3)",
+    "alpha": 0.0,
+    "strategy": "majority",
+    "k": 3,
+    "fallback": false,
+    "rejection_methods": [
+      "max_sim",
+      "weight_conf"
+    ],
+    "primary_rejection_method": "max_sim"
+  },
+  "thresholds": {
+    "max_sim": 0.8331277370452881,
+    "weight_conf": 0.673084176784414
+  },
+  "test_extraction_failures": {
+    "dinov2": 0,
+    "shape": 0
+  },
+  "results": {
+    "max_sim": {
+      "trr": 0.7692307692307693,
+      "trr_definition": "Fraction of all OOD queries assigned 'unknown' (includes both threshold rejections and processing failures).",
+      "threshold_only_trr": 0.7692307692307693,
+      "frr": 0.2786885245901639,
+      "frr_definition": "Fraction of all Known queries assigned 'unknown' (includes both threshold rejections and processing failures).",
+      "threshold_only_frr": 0.2786885245901639,
+      "threshold_rejection_count": 27,
+      "processing_failure_count": 0,
+      "ood_breakdown": {
+        "total": 13,
+        "threshold_rejection_count": 10,
+        "processing_failure_count": 0
+      },
+      "known_breakdown": {
+        "total": 61,
+        "threshold_rejection_count": 17,
+        "processing_failure_count": 0
+      },
+      "open_set_macro_f1": 0.5262416077542128,
+      "unknown_f1": 0.5,
+      "classification_report": {
+        "eight_petal_rosette": {
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.4,
+          "support": 9.0
+        },
+        "eight_pointed_star": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.7407407407407407,
+          "support": 12.0
+        },
+        "five_pointed_star": {
+          "precision": 0.7142857142857143,
+          "recall": 0.45454545454545453,
+          "f1-score": 0.5555555555555556,
+          "support": 11.0
+        },
+        "rosette_other": {
+          "precision": 0.5,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.47058823529411764,
+          "support": 9.0
+        },
+        "six_pointed_star": {
+          "precision": 0.625,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.5882352941176471,
+          "support": 9.0
+        },
+        "sunburst": {
+          "precision": 1.0,
+          "recall": 0.2727272727272727,
+          "f1-score": 0.42857142857142855,
+          "support": 11.0
+        },
+        "unknown": {
+          "precision": 0.37037037037037035,
+          "recall": 0.7692307692307693,
+          "f1-score": 0.5,
+          "support": 13.0
+        },
+        "accuracy": 0.5405405405405406,
+        "macro avg": {
+          "precision": 0.6251889644746788,
+          "recall": 0.5233100233100233,
+          "f1-score": 0.5262416077542128,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.6256345631345632,
+          "recall": 0.5405405405405406,
+          "f1-score": 0.5316715875539405,
+          "support": 74.0
+        }
+      }
+    },
+    "weight_conf": {
+      "trr": 0.9230769230769231,
+      "trr_definition": "Fraction of all OOD queries assigned 'unknown' (includes both threshold rejections and processing failures).",
+      "threshold_only_trr": 0.9230769230769231,
+      "frr": 0.6065573770491803,
+      "frr_definition": "Fraction of all Known queries assigned 'unknown' (includes both threshold rejections and processing failures).",
+      "threshold_only_frr": 0.6065573770491803,
+      "threshold_rejection_count": 49,
+      "processing_failure_count": 0,
+      "ood_breakdown": {
+        "total": 13,
+        "threshold_rejection_count": 12,
+        "processing_failure_count": 0
+      },
+      "known_breakdown": {
+        "total": 61,
+        "threshold_rejection_count": 37,
+        "processing_failure_count": 0
+      },
+      "open_set_macro_f1": 0.4894938229446227,
+      "unknown_f1": 0.3870967741935484,
+      "classification_report": {
+        "eight_petal_rosette": {
+          "precision": 1.0,
+          "recall": 0.1111111111111111,
+          "f1-score": 0.2,
+          "support": 9.0
+        },
+        "eight_pointed_star": {
+          "precision": 0.8333333333333334,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.5555555555555556,
+          "support": 12.0
+        },
+        "five_pointed_star": {
+          "precision": 0.8,
+          "recall": 0.36363636363636365,
+          "f1-score": 0.5,
+          "support": 11.0
+        },
+        "rosette_other": {
+          "precision": 1.0,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.36363636363636365,
+          "support": 9.0
+        },
+        "six_pointed_star": {
+          "precision": 1.0,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.7142857142857143,
+          "support": 9.0
+        },
+        "sunburst": {
+          "precision": 1.0,
+          "recall": 0.5454545454545454,
+          "f1-score": 0.7058823529411765,
+          "support": 11.0
+        },
+        "unknown": {
+          "precision": 0.24489795918367346,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.3870967741935484,
+          "support": 13.0
+        },
+        "accuracy": 0.47297297297297297,
+        "macro avg": {
+          "precision": 0.8397473275024296,
+          "recall": 0.44824619824619827,
+          "f1-score": 0.4894938229446227,
+          "support": 74.0
+        },
+        "weighted avg": {
+          "precision": 0.8105901820187534,
+          "recall": 0.47297297297297297,
+          "f1-score": 0.4927693150653302,
+          "support": 74.0
+        }
+      }
+    }
+  }
+}

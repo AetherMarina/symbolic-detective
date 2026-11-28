@@ -1,0 +1,48 @@
+{
+  "rejection_config": {
+    "title": "Baseline (DINOv2 Only, Maj K=3)",
+    "alpha": 0.0,
+    "strategy": "majority",
+    "k": 3,
+    "fallback": false,
+    "rejection_methods": [
+      "max_sim",
+      "weight_conf"
+    ]
+  },
+  "dev_extraction_failures": {
+    "dinov2": 0,
+    "shape": 0
+  },
+  "calibration_query_count": 289,
+  "1D_independent_calibration": {
+    "max_sim": {
+      "threshold": 0.8331277370452881,
+      "calibration_trr": 0.9,
+      "calibration_frr": 0.2845188284518828,
+      "calibration_balanced_accuracy": 0.8077405857740586
+    },
+    "weight_conf": {
+      "threshold": 0.673084176784414,
+      "calibration_trr": 0.8,
+      "calibration_frr": 0.506276150627615,
+      "calibration_balanced_accuracy": 0.6468619246861925
+    }
+  },
+  "2D_joint_calibration": {
+    "reject_or": {
+      "threshold_max_sim": 0.8331277370452881,
+      "threshold_weight_conf": 0.3339972301759469,
+      "calibration_trr": 0.9,
+      "calibration_frr": 0.2845188284518828,
+      "calibration_balanced_accuracy": 0.8077405857740586
+    },
+    "reject_and": {
+      "threshold_max_sim": 0.8331277370452881,
+      "threshold_weight_conf": 1.0000000000000002,
+      "calibration_trr": 0.9,
+      "calibration_frr": 0.2845188284518828,
+      "calibration_balanced_accuracy": 0.8077405857740586
+    }
+  }
+}

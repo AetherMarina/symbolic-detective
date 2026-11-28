@@ -1,0 +1,206 @@
+{
+  "n_artifacts": 54,
+  "n_crops": 61,
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "target_classes": [
+    "eight_petal_rosette",
+    "eight_pointed_star",
+    "five_pointed_star",
+    "rosette_other",
+    "six_pointed_star",
+    "sunburst"
+  ],
+  "resamples_with_missing_class": 8,
+  "macro_f1": {
+    "hybrid_observed": 0.5829279080053075,
+    "hybrid_ci_95": [
+      0.4420508658008658,
+      0.7006491185560861
+    ],
+    "dinov2_observed": 0.6265055810587997,
+    "dinov2_ci_95": [
+      0.4838823540681126,
+      0.7418099634451937
+    ],
+    "delta_observed": -0.04357767305349225,
+    "delta_bootstrap_mean": -0.043616669216447336,
+    "delta_bootstrap_std": 0.049408076472779644,
+    "delta_ci_95": [
+      -0.14165399665229955,
+      0.052098937386623294
+    ],
+    "bootstrap_fraction_hybrid_better": 0.1821,
+    "bootstrap_fraction_tie": 0.0,
+    "bootstrap_fraction_dinov2_better": 0.8179,
+    "interpretation": "inconclusive_includes_zero"
+  },
+  "accuracy": {
+    "hybrid_observed": 0.5901639344262295,
+    "hybrid_ci_95": [
+      0.4603174603174603,
+      0.7213114754098361
+    ],
+    "dinov2_observed": 0.639344262295082,
+    "dinov2_ci_95": [
+      0.5087719298245614,
+      0.7636631016042777
+    ],
+    "delta_observed": -0.049180327868852514,
+    "delta_bootstrap_mean": -0.0491367927964015,
+    "delta_bootstrap_std": 0.04899285713945236,
+    "delta_ci_95": [
+      -0.14754098360655732,
+      0.048387096774193505
+    ],
+    "bootstrap_fraction_hybrid_better": 0.1144,
+    "bootstrap_fraction_tie": 0.0818,
+    "bootstrap_fraction_dinov2_better": 0.8038,
+    "interpretation": "inconclusive_includes_zero"
+  },
+  "per_class_f1": {
+    "eight_petal_rosette": {
+      "hybrid_observed": 0.35294117647058826,
+      "hybrid_ci_95": [
+        0.0,
+        0.6666666666666666
+      ],
+      "dinov2_observed": 0.42105263157894735,
+      "dinov2_ci_95": [
+        0.13333333333333333,
+        0.6666666666666666
+      ],
+      "delta_observed": -0.06811145510835909,
+      "delta_bootstrap_mean": -0.06568693324975129,
+      "delta_bootstrap_std": 0.15328234604908295,
+      "delta_ci_95": [
+        -0.35714285714285715,
+        0.24508253894443122
+      ],
+      "bootstrap_fraction_hybrid_better": 0.2952,
+      "bootstrap_fraction_tie": 0.0575,
+      "bootstrap_fraction_dinov2_better": 0.6473,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "eight_pointed_star": {
+      "hybrid_observed": 0.6666666666666666,
+      "hybrid_ci_95": [
+        0.42105263157894735,
+        0.8462121212121203
+      ],
+      "dinov2_observed": 0.7586206896551724,
+      "dinov2_ci_95": [
+        0.5454545454545454,
+        0.9090909090909091
+      ],
+      "delta_observed": -0.09195402298850575,
+      "delta_bootstrap_mean": -0.09391233409802832,
+      "delta_bootstrap_std": 0.10193488826607283,
+      "delta_ci_95": [
+        -0.30666666666666664,
+        0.09682641432641441
+      ],
+      "bootstrap_fraction_hybrid_better": 0.1478,
+      "bootstrap_fraction_tie": 0.0419,
+      "bootstrap_fraction_dinov2_better": 0.8103,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "five_pointed_star": {
+      "hybrid_observed": 0.5882352941176471,
+      "hybrid_ci_95": [
+        0.16666666666666666,
+        0.8571428571428571
+      ],
+      "dinov2_observed": 0.6,
+      "dinov2_ci_95": [
+        0.2222222222222222,
+        0.8461538461538461
+      ],
+      "delta_observed": -0.0117647058823529,
+      "delta_bootstrap_mean": -0.019096315712396297,
+      "delta_bootstrap_std": 0.10285912594447125,
+      "delta_ci_95": [
+        -0.2590618131868132,
+        0.1558441558441559
+      ],
+      "bootstrap_fraction_hybrid_better": 0.435,
+      "bootstrap_fraction_tie": 0.064,
+      "bootstrap_fraction_dinov2_better": 0.501,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "rosette_other": {
+      "hybrid_observed": 0.47619047619047616,
+      "hybrid_ci_95": [
+        0.13333333333333333,
+        0.7368421052631579
+      ],
+      "dinov2_observed": 0.47058823529411764,
+      "dinov2_ci_95": [
+        0.0,
+        0.7777777777777778
+      ],
+      "delta_observed": 0.0056022408963585235,
+      "delta_bootstrap_mean": 0.012168111785315423,
+      "delta_bootstrap_std": 0.09259519521323226,
+      "delta_ci_95": [
+        -0.16666666666666663,
+        0.21213219148001738
+      ],
+      "bootstrap_fraction_hybrid_better": 0.4932,
+      "bootstrap_fraction_tie": 0.077,
+      "bootstrap_fraction_dinov2_better": 0.4298,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "six_pointed_star": {
+      "hybrid_observed": 0.5714285714285714,
+      "hybrid_ci_95": [
+        0.26666666666666666,
+        0.8181818181818182
+      ],
+      "dinov2_observed": 0.6666666666666666,
+      "dinov2_ci_95": [
+        0.3333333333333333,
+        0.9090909090909091
+      ],
+      "delta_observed": -0.09523809523809523,
+      "delta_bootstrap_mean": -0.09534195606800941,
+      "delta_bootstrap_std": 0.07604306609359592,
+      "delta_ci_95": [
+        -0.2635294117647058,
+        0.0368421052631579
+      ],
+      "bootstrap_fraction_hybrid_better": 0.0467,
+      "bootstrap_fraction_tie": 0.0786,
+      "bootstrap_fraction_dinov2_better": 0.8747,
+      "interpretation": "inconclusive_includes_zero"
+    },
+    "sunburst": {
+      "hybrid_observed": 0.8421052631578947,
+      "hybrid_ci_95": [
+        0.6363636363636364,
+        1.0
+      ],
+      "dinov2_observed": 0.8421052631578947,
+      "dinov2_ci_95": [
+        0.6666666666666666,
+        1.0
+      ],
+      "delta_observed": 0.0,
+      "delta_bootstrap_mean": 0.0001694120441858427,
+      "delta_bootstrap_std": 0.10080152242683361,
+      "delta_ci_95": [
+        -0.19580419580419584,
+        0.1980952380952381
+      ],
+      "bootstrap_fraction_hybrid_better": 0.349,
+      "bootstrap_fraction_tie": 0.3058,
+      "bootstrap_fraction_dinov2_better": 0.3452,
+      "interpretation": "inconclusive_includes_zero"
+    }
+  },
+  "sources": {
+    "hybrid": "results\\v0.2_test_final\\test_predictions.json",
+    "dinov2": "results\\v0.2_test_final\\dinov2_only_predictions.json"
+  },
+  "split_file": "v0.2_split.json"
+}
