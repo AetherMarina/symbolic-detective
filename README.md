@@ -1,19 +1,16 @@
-<h1>
-  <img src="assets/rosette.jpg" alt="" width="42" height="42">
-  Symbolic Detective
-</h1>
-
-![A central motif connected to visual variants across artifacts](assets/motif-constellation-banner.jpg)
+![Symbolic Detective — Computational Iconography](assets/symbolic-detective-banner.jpg)
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/)
-[![Status: Experimental](https://img.shields.io/badge/status-v0.1--complete-brightgreen.svg)]()
+[![Status: Experimental](https://img.shields.io/badge/status-v0.2--complete-brightgreen.svg)]()
 
 **Symbolic Detective** is an open-source computational iconography project for discovering, comparing, and contextualizing visual motifs across cultural heritage collections. 
 
-Version `0.1` deliberately isolates the core computer vision and similarity retrieval problem: **given a cropped unknown motif from a historical artifact, can the system reliably retrieve visually related occurrences from a multi-material cultural heritage collection?**
+**v0.2 — Related Motif Discrimination** extends the original visual retrieval benchmark to classification across six closely related motif classes, robustness testing, and experimental unknown-query rejection. The selected inference pipeline uses **DINOv2-only similarity**, artifact-deduplicated **Majority KNN (K=3)** for classification, and an optional Maximum Similarity rejection rule.
 
-All higher-level reasoning layers (LLM-based explanation, knowledge graphs, automatic detection, and migration claims) are intentionally deferred. v0.1 evaluates visual retrieval alone.
+The frozen Hybrid (DINOv2 + OpenCV geometry) remains the primary research configuration evaluated in v0.2. Across two held-out sets, DINOv2-only achieved higher observed Hit@1 and MRR, while classification results were mixed and did not establish statistically conclusive superiority of either configuration.
+
+Higher-level reasoning, knowledge graphs, automatic detection, and claims about historical transmission remain outside the scope of v0.2.
 
 
 ## The Core Premise: Investigation Over Assumption
@@ -22,44 +19,43 @@ A central methodological risk in computational iconography is treating visual si
 
 $$\text{Visual Resemblance} \not\equiv \text{Shared Symbol} \not\equiv \text{Historical Transmission} \not\equiv \text{Identical Meaning}$$
 
-v0.1 provides the empirical visual baseline needed to answer two inverse questions in future releases:
+The visual benchmarks establish a foundation for two questions to investigate in future releases:
 1. **Visual homoplasy** (working term): visually similar motifs that arise independently or represent different symbolic identities.
 2. **Symbolic allomorphy** (working term): visually different forms that share a historically supported symbolic identity.
 
 
 ## Featured Investigation: Case 001 — The Eight-Pointed Star
 
-The primary test case for v0.1 is the **Eight-Pointed Star**:
+The original investigation focuses on the **Eight-Pointed Star**, expanded in v0.2 to discriminate six related motif classes:
 * **Challenge:** Eight-pointed geometries appear across ancient Mesopotamian glyptic art, Babylonian kudurrus, Roman mosaics, Islamic architectural tilework, and modern emblems.
-* **Objective:** Determine whether an ensemble of interpretable geometric descriptors and deep visual embeddings can retrieve related eight-pointed motifs across radically different substrates (weathered stone, glazed ceramic, seal impressions, bronze) while discriminating them from hard negative controls (five-pointed stars, rosettes) and generic negative controls (geometric cross-hatching).
+* **Objective:** Evaluate whether deep visual embeddings and interpretable geometric descriptors can retrieve and distinguish related eight-pointed motifs across radically different substrates (weathered stone, glazed ceramic, seal impressions, bronze) while discriminating them from hard negative controls (five-pointed stars, rosettes) and generic negative controls (geometric cross-hatching).
 
 
 ## Pipeline Architecture
 
+The **selected v0.2 inference path** uses DINOv2-only representations. The Hybrid geometry stream remains available for the documented research comparisons; it is not required for the selected inference path.
+
 ```mermaid
-%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 graph TD
-    Input["Input: Cropped Motif"] --> Norm["Dual-Stream Preprocessing<br/>OpenCV: CLAHE + Neutral Padding<br/>DINOv2: RGB Padding + 224×224 Resize"]
-
-    Norm --> OpenCV["OpenCV Geometric Features<br/>- Canny Edge Structure<br/>- Log Hu Moments<br/>- Edge Density<br/>- Radial Histogram<br/>- Angular Spectrum"]
-
-    Norm --> Encoder["Pretrained Visual Encoder<br/>- DINOv2 ViT-S/14<br/>- L2-Normalized Latent Embedding"]
-
-    OpenCV --> Hybrid["Hybrid Similarity Metric<br/>S<sub>hybrid</sub> = α(S<sub>shape</sub>) + (1 - α)(S<sub>embed</sub>)"]
-    Encoder --> Hybrid
-
-    Hybrid --> Retrieval["Top-K Retrieval"]
-
-    Retrieval --> UI["Streamlit Evaluation UI<br/>(Artifact Metadata & Similarity Scores)"]
+    Input["Input: Cropped Motif"] --> Prep["Aspect-ratio-preserving RGB preprocessing"]
+    Prep --> DINO["DINOv2 ViT-S/14 embeddings"]
+    DINO --> Rank["Similarity ranking over reference gallery"]
+    Rank --> Retrieval["Top-K related artifacts"]
+    Rank --> Vote["Artifact-deduplicated Majority KNN, K=3"]
+    Vote --> Reject{"Maximum similarity below threshold?"}
+    Reject -->|Yes| Unknown["Unknown / low-confidence motif"]
+    Reject -->|No| Class["Known motif class"]
+    Retrieval --> UI["Streamlit results and artifact provenance"]
+    Unknown --> UI
+    Class --> UI
 ```
 
-1. **Manual Crop**: Isolated motif input from an open-access museum artifact.
-2. **Normalization:** CLAHE enhancement and neutral padding for the OpenCV stream; aspect-ratio-preserving square padding and 224×224 resizing for DINOv2.
-3. **Dual-Feature Extraction**:
-   * **Geometric Features:** OpenCV extracts edge-based geometry using Canny edges, log-transformed Hu moments, edge density, radial distribution, and a rotation-invariant angular Fourier spectrum.
-   * **Dense Latent Embeddings:** DINOv2 ViT-S/14 generates an L2-normalized learned visual representation using inference only.
-4. **Hybrid Scoring**: Convert shape distance and embedding similarity into normalized similarity scores, then combine them using a weighted linear ensemble ($S_{shape} \in [0, 1]$, $S_{embed} \in [0, 1]$). 
-5. **Top-K Retrieval**: Ranked search over a persisted local feature index. The index is automatically rebuilt when the motif corpus or feature configuration changes.
+- **Retrieval:** DINOv2 embedding similarity with artifact-aware ranking.
+- **Classification:** Majority KNN over the known motif classes (K=3; artifact-deduplicated).
+- **Experimental rejection:** Mark a prediction as `unknown` when maximum similarity to the known-class rejection gallery is below **0.8331277370452881**. Retrieval results remain available even when a classification is rejected.
+- **Research comparison:** The frozen Hybrid combines embedding and OpenCV geometric similarity at α=0.25, with a DINOv2 fallback if geometric extraction fails.
+
+The threshold was calibrated on development data; its false rejection rate on the original held-out set was approximately 28%. It is an exploratory rejection heuristic, not a calibrated probability or proof that a motif is historically unknown.
 
 
 ## 📂 Project Structure
@@ -82,7 +78,8 @@ symbolic-detective/
 │   │   ├── unclassified/                 # Excluded from evaluation
 │   │   └── crops.json                    # Crop metadata and source references
 │   ├── splits/
-│   │   └── v0.2_split.json               # Artifact-grouped 80/20 dev/test split
+│   │   ├── v0.2_split.json               # Original artifact-disjoint development/test split
+│   │   └── v0.2_independent_validation_split.json  # New independent test artifacts
 │   ├── metadata.json                     # Provenance, period, material, museum IDs
 │   └── index.npz                         # Generated feature index (not committed)
 │
@@ -118,18 +115,16 @@ symbolic-detective/
 │   │   ├── exp05_central_structure/
 │   │   └── phase_b_combinations/         # Feature combinations and final selection
 │   │
-│   ├── v0.2_dev_rejection/               # Rejection threshold calibration
-│   │
-│   └── v0.2_test_final/                  # Final held-out test evaluation
-│       ├── evaluation.md
-│       ├── test_confusion_matrix.png
-│       ├── test_error_analysis.json
-│       ├── test_metrics.json
-│       └── test_predictions.json
+│   ├── v0.2_dev_rejection/               # Development rejection experiments
+│   ├── v0.2_combined_rejection/          # Combined confidence strategy analysis
+│   ├── v0.2_test_rejection/              # Calibrated rejection + held-out results
+│   ├── v0.2_test_final/                  # Original held-out evaluation + bootstrap
+│   └── v0.2_independent_validation/      # New-artifact evaluation + bootstrap
 │
 ├── scripts/
 │   ├── compare_phase_b.py                # Compare Phase B metrics
 │   ├── create_split.py                   # Stratified artifact-grouped splitting
+│   ├── create_independent_validation_split.py  # Independent evaluation manifest
 │   ├── data_stats.py                     # Dataset and crop statistics
 │   ├── crops_update.py                   # Crop class reassignment
 │   ├── plot_evaluation.py                # Benchmark visualizations
@@ -145,7 +140,9 @@ symbolic-detective/
 │       │   ├── evaluation_metrics.py     # Hit@K, MRR, confusion matrix
 │       │   ├── evaluate.py               # Artifact-grouped retrieval benchmark
 │       │   ├── evaluate_rejection.py     # Negative-query rejection benchmark
-│       │   ├── evaluate_test.py          # Final held-out evaluation
+│       │   ├── evaluate_combined_rejection.py  # Joint confidence strategies
+│       │   ├── evaluate_test.py          # Held-out / independent evaluation
+│       │   ├── evaluate_statistical_uncertainty.py  # Artifact-level bootstrap
 │       │   └── evaluate_robustness.py    # Synthetic degradation experiments
 │       │
 │       ├── ingestion/                    # Museum API harvesters
@@ -184,9 +181,31 @@ symbolic-detective/
 
 ## 📊 Benchmark & Evaluation
 
-v0.1 treats motif-family labels strictly as evaluation ground truth; they are never passed to the retrieval algorithms. Artifact metadata is retained for provenance and analysis but is not used in the v0.1 similarity ranking.
+Motif labels are used as ground truth for evaluation, not as input to similarity ranking. The evaluation uses artifact-disjoint splits to prevent the same artifact from appearing in both the development gallery and held-out queries.
 
-### v0.1 Experimental Setup & Results
+### v0.2 — Related Motif Discrimination
+
+The original held-out set contained **61 known-class query crops from 54 artifacts**. An additional independent evaluation used **88 known-class query crops from 76 previously unseen artifacts**, with the same development gallery. Negative controls were excluded from these retrieval/classification queries and evaluated separately for unknown-query rejection.
+
+| Metric | Original: DINOv2 | Original: Hybrid | Independent: DINOv2 | Independent: Hybrid |
+|---|---:|---:|---:|---:|
+| Retrieval Hit@1 | **0.7213** | 0.6230 | **0.5000** | 0.4432 |
+| Retrieval Hit@5 | **0.9508** | 0.9344 | 0.8295 | 0.8295 |
+| Retrieval MRR | **0.8171** | 0.7627 | **0.6362** | 0.6145 |
+| Classification Accuracy | **0.6393** | 0.5902 | 0.4432 | **0.5000** |
+| Classification Macro F1 | **0.6265** | 0.5829 | 0.4410 | **0.4988** |
+
+**Model selection:** DINOv2-only was retained for inference based on its consistently higher observed held-out Hit@1/MRR, simpler pipeline, robustness findings, and existing rejection calibration. Hybrid used α=0.25 and Majority K=7; DINOv2-only used α=0 and Majority K=3, so the classification comparison does not isolate geometry alone.
+
+**Statistical uncertainty:** Paired artifact-level bootstrap (10,000 resamples) found that the 95% confidence intervals for Hybrid − DINOv2 classification Macro F1 included zero on both the original held-out set (**[−0.1417, +0.0521]**) and the independent set (**[−0.0224, +0.1421]**). Neither configuration demonstrated statistically conclusive classification superiority.
+
+**Experimental unknown-query rejection:** Maximum Similarity rejected **10/13** negative-control queries while incorrectly rejecting **17/61** known-class queries on the original held-out set. Rejection was not retested on the independent set.
+
+**Detailed results:** [Original held-out evaluation](results/v0.2_test_final/evaluation.md) · [Independent validation](results/v0.2_independent_validation/evaluation.md) · [Unknown-query rejection](results/v0.2_test_rejection/evaluation.md)
+
+### v0.1 — Historical Baseline
+
+#### v0.1 Experimental Setup & Results
 
 - **Methodology:** 5-Fold Artifact-Grouped Cross-Validation
 - **Dataset:** 127 manually verified motif crops (98 valid distinct artifacts)
@@ -208,7 +227,7 @@ Per-query analysis shows that geometric features correct four DINOv2
 retrieval errors while introducing three new errors. The net improvement
 is modest and does not establish statistically significant superiority.
 
-### Robustness Under Synthetic Degradation
+#### v0.1 Robustness Under Synthetic Degradation
 
 We evaluated DINOv2 (α=0.0) and Hybrid (α=0.25) against synthetic
 image degradations using clean reference images and corrupted queries.
@@ -239,7 +258,7 @@ These findings suggest that geometric features can provide complementary robustn
 
 Results are exploratory and limited to the evaluated dataset and synthetic degradation settings.
 
-### Full Evaluation Report
+#### Full v0.1 Evaluation Report
 
 👉 **[v0.1 Benchmark, Error Analysis & Robustness Evaluation](results/v0.1/evaluation.md)**
 
@@ -278,9 +297,7 @@ python -m symbolic_detective.ingestion.europeana_api --query "star" --limit 2
 
 ### 3. Run Benchmark Evaluation
 
-Evaluate DINOv2, OpenCV, and hybrid retrieval using artifact-grouped
-5-fold cross-validation on the **v0.2 development split**.
-The held-out test set remains reserved for final evaluation.
+The development experiments use artifact-grouped five-fold cross-validation. The original held-out and independent validation sets are evaluated separately; neither is used to tune the frozen research configurations.
 
 #### Development Evaluation
 
@@ -307,19 +324,28 @@ Calibrate rejection thresholds using development queries only.
 
 ```bash
 python -m symbolic_detective.evaluation.evaluate_rejection --mode calibrate
+
+# Evaluate combined rejection strategies REJECT_OR and REJECT_AND
+python -m symbolic_detective.evaluation.evaluate_combined_rejection
 ```
 
 #### Final Held-Out Evaluation
 
-After selecting the representation and freezing rejection thresholds,
-evaluate on the untouched held-out test split.
+Reproduce the original held-out evaluation, the additional independent validation, and rejection results without tuning on either held-out set.
 
 ```bash
 # Final retrieval and classification evaluation
 python -m symbolic_detective.evaluation.evaluate_test
 
+# Additional retrieval and classification evaluation on second held-out set
+python -m symbolic_detective.evaluation.evaluate_test --split-file data/splits/v0.2_independent_validation_split.json --results-dir results/v0.2_independent_validation
+
 # Held-out negative-query rejection evaluation (no threshold tuning)
 python -m symbolic_detective.evaluation.evaluate_rejection --mode test
+
+# Paired artifact-level bootstrap on both held-out sets
+python -m symbolic_detective.evaluation.evaluate_statistical_uncertainty --results-dir results/v0.2_test_final
+python -m symbolic_detective.evaluation.evaluate_statistical_uncertainty --results-dir results/v0.2_independent_validation
 ```
 
 #### Results
@@ -327,8 +353,11 @@ python -m symbolic_detective.evaluation.evaluate_rejection --mode test
 Evaluation outputs are organized under:
 - `results/v0.2_dev_baseline/` — Initial development baseline
 - `results/v0.2_dev/` — Feature ablations and final representation selection
-- `results/v0.2_dev_rejection/` — Rejection threshold calibration
-- `results/v0.2_test_final/` — Final held-out evaluation
+- `results/v0.2_dev_rejection/` — Development rejection experiments
+- `results/v0.2_combined_rejection/` — Combined rejection strategies
+- `results/v0.2_test_rejection/` — Threshold calibration and held-out rejection evaluation
+- `results/v0.2_test_final/` — Original held-out results and bootstrap uncertainty
+- `results/v0.2_independent_validation/` — Independent results and bootstrap uncertainty
 
 For methodology details, see [Evaluation Protocol](docs/research/evaluation_protocol.md).
 
@@ -336,11 +365,11 @@ For methodology details, see [Evaluation Protocol](docs/research/evaluation_prot
 ```bash
 streamlit run ui/app.py
 ```
-The Streamlit dashboard allows you to upload an arbitrary motif crop, inspect its extracted edge representation, and examine the top retrieved artifacts alongside similarity scores, artifact metadata, and source provenance.
+The Streamlit dashboard supports motif classification, experimental unknown-query rejection, and artifact-aware visual retrieval. It displays related artifacts, similarity scores, metadata, and source provenance; retrieval remains available for rejected queries.
 
 ### Cached Feature Index
 
-Symbolic Detective caches OpenCV geometric features, DINOv2 embeddings and  corpus-level standardization statistics in `data/index.npz`.
+Symbolic Detective caches DINOv2 embeddings, OpenCV geometric features (for research configurations), and corpus-level standardization statistics in `data/index.npz`.
 
 The cache is validated against the current motif corpus and feature/model configuration. If images are added, removed, or modified—or the feature schema changes—the index is rebuilt automatically.
 
@@ -351,16 +380,16 @@ Replace the path below with a valid crop from your `data/crops/` directory:
 
 ```bash
 # 1. Test OpenCV normalization (CLAHE + Padding)
-python -m symbolic_detective.pipeline.preprocess data/crops/eight_pointed/YOUR_IMAGE.jpg
+python -m symbolic_detective.pipeline.preprocess data/crops/eight_pointed_star/YOUR_IMAGE.jpg
 
 # 2. Extract interpretable geometric features and save an edge debug image
-python -m symbolic_detective.pipeline.shape_features data/crops/eight_pointed/YOUR_IMAGE.jpg
+python -m symbolic_detective.pipeline.shape_features data/crops/eight_pointed_star/YOUR_IMAGE.jpg
 
 # 3. Extract the DINOv2 dense latent representation
-python -m symbolic_detective.pipeline.embeddings data/crops/eight_pointed/YOUR_IMAGE.jpg
+python -m symbolic_detective.pipeline.embeddings data/crops/eight_pointed_star/YOUR_IMAGE.jpg
 
 # 4. Build the local motif index and retrieve the Top-K matches
-python -m symbolic_detective.pipeline.hybrid_search data/crops/eight_pointed/IMAGE_1.jpg 0.5
+python -m symbolic_detective.pipeline.hybrid_search data/crops/eight_pointed_star/IMAGE_1.jpg 0.5
 ```
 
 ## Roadmap
@@ -371,7 +400,7 @@ python -m symbolic_detective.pipeline.hybrid_search data/crops/eight_pointed/IMA
 - Streamlit exploration interface
 - Robustness evaluation and published benchmark results
 
-### v0.2 — Related Motif Discrimination 🚧 In Progress
+### v0.2 — Related Motif Discrimination ✅ Completed
 - [x] Establish baseline confusion matrices on the v0.1 dataset
 - [x] Expand and rebalance related motif classes
 - [x] Establish artifact-grouped development/test split
@@ -380,10 +409,11 @@ python -m symbolic_detective.pipeline.hybrid_search data/crops/eight_pointed/IMA
 - [x] Investigate improved geometric representations (harmonics, peaks, pointedness, radius)
 - [x] Select and freeze the final configuration using development-set results
 - [x] Run final evaluation on the untouched held-out test set
+- [x] Evaluate on additional independent artifacts and report paired bootstrap uncertainty
 - [x] Evaluate negative-query rejection
 - [x] Run robustness experiments
-- [ ] Extend the Streamlit UI to visualize motif discrimination, comparing top-ranked candidates, geometric feature differences, and similarity-score contributions to explain why one motif class is preferred over another.
-- [ ] Publish v0.2 evaluation results
+- [x] Extend the Streamlit UI with six-class motif classification, related-artifact retrieval, and experimental unknown-query rejection.
+- [x] Publish v0.2 evaluation results
 
 ## Future Horizons
 
