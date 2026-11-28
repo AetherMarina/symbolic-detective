@@ -249,7 +249,9 @@ The original held-out set contained **61 known-class query crops from 54 artifac
 
 **Experimental unknown-query rejection:** Maximum Similarity rejected **10/13** negative-control queries while incorrectly rejecting **17/61** known-class queries on the original held-out set. Rejection was not retested on the independent set.
 
-**Detailed results:** [Original held-out evaluation](results/v0.2_test_final/evaluation.md) · [Independent validation](results/v0.2_independent_validation/evaluation.md) · [Unknown-query rejection](results/v0.2_test_rejection/evaluation.md)
+**Detailed results:** [Original held-out evaluation](results/v0.2_test_final/evaluation.md) · [Independent validation](results/v0.2_independent_validation/evaluation.md) · [Unknown-query rejection](results/v0.2_test_rejection/evaluation.md) 
+
+**Research summary:** [v0.2 Final Research Summary](results/v0.2_final_summary.md)
 
 ### v0.1 — Historical Baseline
 
